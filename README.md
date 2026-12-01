@@ -44,11 +44,11 @@ hostname
 hostname -I
 ```
 
-Record the Pi 5 and Pi 4 addresses separately. Then, on your Mac, replace the two placeholders below. Keep using this Mac terminal for transfer commands; shell variables are not automatically shared with a newly opened terminal.
+Record the Pi 5 and Pi 4 addresses separately. Start with Pi 5; fill in the Pi 4 address when its networking is restored. On the Mac, use the working Pi 5 hostname below or replace it with its IP address. Keep using this Mac terminal for transfer commands; shell variables are not automatically shared with a newly opened terminal.
 
 ```sh
 cd /Users/greatadams/Desktop/dev/verifiable-ADAM
-PI5='ben@REPLACE_WITH_PI5_IP'
+PI5='ben@evidra.local'
 PI4='ben@REPLACE_WITH_PI4_IP'
 ssh "$PI5" 'hostname; uname -m'
 ssh "$PI4" 'hostname; uname -m'
@@ -56,68 +56,78 @@ ssh "$PI4" 'hostname; uname -m'
 
 Expected: the correct hostnames and `aarch64`. Verify the SSH host fingerprint on first connection. If either address fails, resolve connectivity before continuing; do not substitute guessed addresses or disable host-key checking.
 
-### 3. Copy the same source to both Pis — Mac terminal
+### 3. Clone from GitHub on Pi 5; pin the same commit on Pi 4 later
 
-Use a dedicated `~/verifiable-ADAM` directory. If it already contains work, inspect/preserve it before copying; choose a fresh directory and adjust the commands if necessary. Do not overwrite the older Elsevier project. Copy source rather than the Mac's compiled binaries: Linux/aarch64 needs a native build.
+GitHub is the primary source-installation path. Start with Pi 5 while Pi 4 networking is unresolved. Run the following **in Pi 5's SSH terminal**:
 
 ```sh
-mkdir -p runs/pi-setup
-
-git rev-parse HEAD > runs/pi-setup/source-commit.txt
-git status --short > runs/pi-setup/source-working-tree.txt
-
-python3 - <<'PY'
-from pathlib import Path
-import hashlib
-roots = ['Cargo.toml', 'Cargo.lock', 'rust-toolchain.toml',
-         'crates', 'scripts', 'tests', 'workloads', 'infra']
-files = set()
-for name in roots:
-    root = Path(name)
-    candidates = root.rglob('*') if root.is_dir() else [root]
-    for path in candidates:
-        if (path.is_file() and '__pycache__' not in path.parts
-                and path.name != '.DS_Store' and path.suffix != '.pyc'):
-            files.add(path)
-with open('runs/pi-setup/source.sha256', 'w') as output:
-    for path in sorted(files):
-        output.write(hashlib.sha256(path.read_bytes()).hexdigest()
-                     + '  ' + path.as_posix() + '\n')
-PY
-
-for PI in "$PI5" "$PI4"; do
-  ssh "$PI" 'mkdir -p ~/verifiable-ADAM/setup'
-  rsync -az \
-    --exclude='.git/' --exclude='target/' --exclude='runs/' \
-    --exclude='private-keys/' --exclude='.env*' --exclude='.venv/' \
-    --exclude='.codex/' --exclude='.agents/' --exclude='__pycache__/' \
-    --exclude='.DS_Store' --exclude='output/' \
-    ./ "$PI:verifiable-ADAM/"
-  scp runs/pi-setup/source-commit.txt runs/pi-setup/source-working-tree.txt \
-    runs/pi-setup/source.sha256 "$PI:verifiable-ADAM/setup/"
-done
+sudo apt update
+sudo apt install --no-install-recommends git ca-certificates
+cd ~
+git clone --branch master https://github.com/CryptoGuy1/verifiable-ADAM.git verifiable-ADAM
+cd ~/verifiable-ADAM
+git rev-parse HEAD
 ```
 
-The manifest records the transferred runtime/test source, including local changes; a commit ID alone does not describe a dirty checkout. The repository contains public test fixtures, but this procedure excludes private key directories and environment files. Current connected runs generate new ephemeral keys; persistent device key provisioning is still unfinished.
+Record the full commit hash printed by the last command. It identifies the exact downloaded source. Do not copy the Mac's `target/` directory: each Pi needs a native Linux/aarch64 build.
+
+If the repository is private, authenticate using GitHub access available to that Pi. For HTTPS, GitHub may request your username and a personal access token as the password; an account password is not a substitute. Do not put a token in the clone URL or paste it into chat. Alternatively, after configuring a read-only GitHub deploy key **belonging to that Pi**, use this clone command instead of the HTTPS command:
+
+```sh
+git clone --branch master git@github.com:CryptoGuy1/verifiable-ADAM.git verifiable-ADAM
+```
+
+Do not copy your Mac's private SSH key to the Pis. If `~/verifiable-ADAM` already exists, inspect it first; do not delete it or clone over existing work to clear an error. Do not overwrite the older Elsevier project.
+
+On **each Pi when ready**, set `TEST_COMMIT` to the **same full hash recorded from Pi 5**, then pin the checkout before building:
+
+```sh
+cd ~/verifiable-ADAM
+TEST_COMMIT='REPLACE_WITH_FULL_COMMIT_HASH_RECORDED_FROM_PI5'
+git fetch origin
+git status --short
+git switch --detach "$TEST_COMMIT"
+git rev-parse HEAD
+```
+
+Stop if there are local changes to preserve, the commit is unavailable, or the printed commit differs from the chosen hash. Detached HEAD is intentional: a moving branch should not silently change the code during an experiment. When Pi 4 networking works, clone the repository there and use this same hash even if `master` has advanced meanwhile.
+
+**What cloning includes:** committed source, frozen test fixtures, dependency lock files and documentation. It does not include uncommitted/unpushed Mac edits, ignored `runs/`, downloaded model files, `target/`, environment secrets or private device keys. The original copying procedure could include local unpublished source changes; a Git clone only gets published commits. Commit/push the intended version through your normal workflow before expecting a Pi to receive it. This documentation change does not itself publish anything.
+
+Fresh ephemeral role keys are generated when the connected test runs; cloning does not provision permanent device identities. Qwen and the historical service can continue running on the Mac as described in step 9. Test output/packages still move between machines through the explicit transfer steps below.
+
+For a **later code update**, preserve any local work, fetch GitHub, select one new full commit hash, and check out that same hash on both Pis before repeating the build/tests in step 4:
+
+```sh
+cd ~/verifiable-ADAM
+git status --short
+git fetch origin
+git log -1 --format='%H %s' origin/master
+```
+
+Fetching alone does not change the pinned working tree. Update `TEST_COMMIT` explicitly and run `git switch --detach "$TEST_COMMIT"` when ready. Use a new result directory for the new version and retain the old run's recorded commit and artifacts.
 
 ### 4. Install and build — repeat in an SSH session on each Pi
 
-Start with `ssh "$PI5"` or `ssh "$PI4"` from the Mac terminal. Run the following **on the Pi**, not on the Mac:
+Start with `ssh "$PI5"` from the Mac terminal; repeat on Pi 4 after its networking is restored. Run the following **on the Pi**, not on the Mac:
 
 ```sh
 cd ~/verifiable-ADAM
 mkdir -p runs/setup runs/measurements
-sha256sum -c setup/source.sha256 > runs/setup/source-check.txt
+git rev-parse HEAD > runs/setup/source-commit.txt
+git status --short > runs/setup/source-working-tree.txt
+git diff --exit-code
+git diff --cached --exit-code
 python3 scripts/pi_inventory.py > runs/setup/inventory-before.json
 ```
 
-Stop if the source check reports `FAILED` or missing files. The inventory is read-only: it records hardware/software, clock status, I2C device files and power/thermal flags; it does not probe a sensor or claim acquisition works.
+Confirm the recorded commit equals `TEST_COMMIT` and `source-working-tree.txt` is empty. Stop to preserve/investigate any tracked or untracked source changes; do not run a destructive reset to make the checkout appear clean. The inventory is read-only: it records hardware/software, clock status, I2C device files and power/thermal flags; it does not probe a sensor or claim acquisition works.
 
 Install the compiler prerequisites and the repository's pinned Rust toolchain:
 
 ```sh
 sudo apt update
-sudo apt install --no-install-recommends build-essential curl ca-certificates python3 rsync time
+sudo apt install --no-install-recommends build-essential git curl ca-certificates python3 rsync time
 
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
   -o /tmp/veri-adam-rustup.sh
@@ -390,7 +400,7 @@ python3 scripts/pi_inventory.py > runs/measurements/pi4-rules-after.json
 
 Relay its private package through the Mac to Pi 5 and repeat steps 6–7 with the roles, run names, trusted roots and result directories swapped. Register the **new run's** trust/checkpoint/requests; ephemeral keys differ, so Pi 5-run trust files do not authorize a Pi 4-generated run. For a Qwen crossover, open equivalent reverse tunnels from the Mac to Pi 4 and record that inference remains on the Mac.
 
-Keep the source manifest, commit/dirty status, before/after inventories, test/build logs, whole-process time/RSS, complete internal runs, public exports, operator-retained roots/checkpoints and checker JSON. Copy results back to the Mac into distinct Pi/run directories. Preserve rejected, failed and timed-out attempts as well as successful ones.
+Keep the pinned source commit, clean/dirty status, before/after inventories, test/build logs, whole-process time/RSS, complete internal runs, public exports, operator-retained roots/checkpoints and checker JSON. Copy results back to the Mac into distinct Pi/run directories. Preserve rejected, failed and timed-out attempts as well as successful ones.
 
 `/usr/bin/time -v` measures whole-process wall/CPU time and maximum resident memory; it is not direct energy or per-proof timing. Use release builds, the same transferred packets, comparable load and recorded power/thermal conditions when comparing devices. Run one producer at a time for the initial baseline; concurrent inference/load belongs in separately labelled tests. Each new verifier process is cold; repeated command launches are **not warm B2/B3 cache measurements**. `verification-work.json` reports in-process development counters, not a demonstrated speedup. B2 and B3 must keep equivalent assurance, and equivalence/negative findings are valid results. A held-out/scaled v2 benchmark and the confirmatory experiment are still future work.
 

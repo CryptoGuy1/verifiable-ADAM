@@ -10,7 +10,7 @@ This checklist records concerns to resolve during implementation. Unchecked item
 
 ## Pi testing instructions
 
-The [README runbook](README.md#using-the-two-raspberry-pis-for-tests-now) explains how to test the current build on the owned Pi 5/Pi 4: copy identical source, install the pinned toolchain, run native checks, generate on one Pi, independently verify on the other, optionally tunnel existing Mac model/history services, and archive test evidence. It distinguishes operator-trusted replay inputs from production provisioning and records live sensing/peer transport as unfinished. Documentation is not a completed hardware milestone.
+The [README runbook](README.md#using-the-two-raspberry-pis-for-tests-now) explains how to test the current build on the owned Pi 5/Pi 4: clone from GitHub and pin the same source commit, install the pinned toolchain, run native checks, generate on one Pi, independently verify on the other, optionally tunnel existing Mac model/history services, and archive test evidence. It distinguishes operator-trusted replay inputs from production provisioning and records live sensing/peer transport as unfinished. Documentation is not a completed hardware milestone.
 
 ## Connected-agent continuation
 

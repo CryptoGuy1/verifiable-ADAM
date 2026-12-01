@@ -69,3 +69,7 @@ The corrected real Qwen run received 0–4 verified prior events without repair/
 ## Pi runbook documentation, 26 November 2026
 
 At the user's request, the README now gives the current-code Pi testing procedure for REQ-02/04/06/07/08/09: native pinned builds, a local producer and separate file verifier, operator-retained trust/replay requests/checkpoints, restricted versus authorized disclosure, rejection/expiry tests, Mac-service tunnels, crossover and evidence collection. This is a documented route to device pilot evidence, not acceptance evidence for Pi deployment, sensor acquisition, protected provisioning, live peer transport or research novelty. README examples use existing command contracts; hardware execution remains outstanding. No purchases or UI changes are added.
+
+## GitHub-first Pi setup, 1 December 2026
+
+The user selected GitHub cloning instead of copying the Mac working tree. The README now uses the configured `CryptoGuy1/verifiable-ADAM` repository and a shared pinned commit, beginning with Pi 5 while Pi 4 networking is unresolved. It distinguishes published commits from unpublished local edits and keeps generated data, model files and device credentials outside source installation. No repository push, Pi installation or experimental assurance change is implied by this documentation update.
