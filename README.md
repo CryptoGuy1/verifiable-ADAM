@@ -17,9 +17,141 @@ cargo run --locked --offline -- adam-agent-run runs/OTHER ollama
 
 This path connects actual inbox-driven workers to the weighted signed pipeline, v2 B1/B2/B3 checks, a real two-reading weighted private proof and a durable advisory-authorization gate. Use `private-export/` for the restricted auditor package; full round/disclosure files contain private readings and model text. See [the runtime contract and remaining gates](specs/weighted-agent-runtime.md), including optional Weaviate/MiniLM history setup. The UI is unchanged at the user’s request. These are synthetic local runs, not deployed Pis, physical actuation or demonstrated novelty.
 
+## Pi 5 preferred runtime: llama.cpp (2 December 2026)
+
+Use **one CPU-only `llama-server` process with Qwen3 0.6B Q4_K_M**, instead of installing Ollama for the Pi pilot. This is the user's current runtime choice. Direct execution removes the need for Ollama's service/model management; lower total RAM or faster inference has **not** been demonstrated on the Pi. The model, KV cache and inference still consume resources. No Docker, Python ML framework, GPU accelerator or new equipment is required for inference. The small Python adapter uses only the standard library.
+
+The new commands are `adam-agent-run NEW_DIRECTORY llama [MODEL_ALIAS]` and `llama-history [MODEL_ALIAS]`, default alias `qwen3:0.6b`. Ollama remains an explicit comparison backend. The complete seven-field recommendation, weighted/temporal logic, voting, governance, repair/fallback, 30-second event deadline, ZKP and audit/authorization gates remain in the agreed engine. `llama` excludes semantic retrieval; `llama-history` uses the authenticated history service and still requires its recording acknowledgment. That service has its own resource/placement budget; do not describe a Mac-hosted store as Pi-only execution.
+
+First publish/check out the updated project commit and rebuild the Rust CLI as described in the Pi runbook. These working-tree changes are not automatically on GitHub or your Pi. The commands below are for **Pi 5's SSH terminal**; no Mac inference tunnel is used.
+
+### Build the native runtime once
+
+Based on the [llama.cpp source and server documentation](https://github.com/ggml-org/llama.cpp/tree/b1b770d90/tools/server), pin the runtime to the development-tested build before comparing results. Stop and inspect an existing `~/tools/llama.cpp` rather than overwriting it.
+
+```sh
+sudo apt update
+sudo apt install --no-install-recommends build-essential cmake git curl ca-certificates libcurl4-openssl-dev time
+mkdir -p ~/tools
+cd ~/tools
+git clone https://github.com/ggml-org/llama.cpp.git
+cd ~/tools/llama.cpp
+git checkout --detach b1b770d90
+git rev-parse HEAD
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=ON -DGGML_CUDA=OFF -DGGML_VULKAN=OFF -DLLAMA_BUILD_TESTS=OFF
+cmake --build build --config Release --target llama-server -j 2
+build/bin/llama-server --version
+```
+
+### Download and verify the model once
+
+This pilot selects the approximately **397 MB** [Unsloth Qwen3 0.6B Q4_K_M GGUF](https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/blob/main/Qwen3-0.6B-Q4_K_M.gguf), a third-party quantization of Qwen's model. It is a different file from the earlier Ollama package; changes in file/quantization must be reported when comparing quality or performance. Pin/check the published SHA-256 rather than trusting a moving model alias.
+
+```sh
+mkdir -p ~/models
+curl --proto '=https' --tlsv1.2 -fL --retry 3 https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/main/Qwen3-0.6B-Q4_K_M.gguf -o ~/models/Qwen3-0.6B-Q4_K_M.gguf
+export VERI_ADAM_GGUF="$HOME/models/Qwen3-0.6B-Q4_K_M.gguf"
+export VERI_ADAM_MODEL_SHA256=ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a
+python3 - <<'PYMODEL'
+import hashlib, os
+from pathlib import Path
+p = Path(os.environ['VERI_ADAM_GGUF'])
+h = hashlib.sha256()
+with p.open('rb') as f:
+    for block in iter(lambda: f.read(1024*1024), b''):
+        h.update(block)
+assert h.hexdigest() == os.environ['VERI_ADAM_MODEL_SHA256'], 'Model checksum mismatch: stop'
+print('GGUF checksum verified:', h.hexdigest())
+PYMODEL
+```
+
+Stop on any download/checksum failure. The application never downloads, replaces or substitutes a model itself.
+
+### Start inference — first Pi SSH terminal
+
+Run in the foreground; leave this terminal open. Use the absolute model path so preparation can compare it with the server's loaded-file metadata. Three CPU threads leave some scheduling capacity for signing/proof work; they are a starting setting, not a measured optimum. One slot and 4,096 context tokens bound allocation without silently dropping history. Default file memory mapping is retained; do not request locked memory.
+
+```sh
+export VERI_ADAM_GGUF="$HOME/models/Qwen3-0.6B-Q4_K_M.gguf"
+mkdir -p ~/Documents/verifiable-ADAM/runs/measurements
+/usr/bin/time -v -o ~/Documents/verifiable-ADAM/runs/measurements/llama-server-process.txt ~/tools/llama.cpp/build/bin/llama-server -m "$VERI_ADAM_GGUF" --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs '{"enable_thinking":false}' --no-context-shift --no-ui
+```
+
+If an old Ollama service is already running, it is not used by `llama`. To avoid overlapping model loads during measurements, stop that service with `sudo systemctl stop ollama` if you no longer need it; no uninstall or deletion is required. Do not change unrelated services on the Mac.
+
+### Run the agents — second Pi SSH terminal
+
+Environment variables are per-terminal; set them again. Use a new run directory each time. The GGUF SHA is checked during preparation, before observations. A loaded-path/alias check is repeated before inference. These are honest-local-runtime provenance checks, not remote attestation or proof that the model's advice is correct.
+
+```sh
+cd ~/Documents/verifiable-ADAM
+export VERI_ADAM_GGUF="$HOME/models/Qwen3-0.6B-Q4_K_M.gguf"
+export VERI_ADAM_MODEL_SHA256=ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a
+curl --fail http://127.0.0.1:8081/health
+cargo build --release --locked --offline -p veri-adam-cli -j 2
+python3 scripts/pi_inventory.py > runs/measurements/pi5-llama-before.json
+/usr/bin/time -v -o runs/measurements/pi5-llama-agents-process.txt target/release/veri-adam adam-agent-run runs/pi5-llama-first llama
+python3 scripts/pi_inventory.py > runs/measurements/pi5-llama-after.json
+```
+
+Inspect the actual attempts/errors/fallbacks and verification/authorization files, not just exit 0. Preparation saves the file SHA-256/size, server build/properties and model alias in authorized internal `model-preparation.json`; requests retain schema, disabled thinking, token bound, response usage/timings and runtime identity. Connection failure, context overflow and truncated responses stay explicit failures, handled only by the existing engine repair/fallback/deadline rules. A completed fallback does not count as successful AI inference. Oversized semantic context must fail rather than silently discard required history.
+
+Measure **both processes**: the agents' `/usr/bin/time` result does not include the long-running server's CPU/RAM. Inspect server RSS during runs (`ps -C llama-server -o pid,rss,pcpu,args`); its separate `/usr/bin/time` report is written when you stop it with Ctrl+C. Compare equal model files, prompts, context, thread settings and completed/attempted events before claiming a runtime advantage. Keep temperature/throttling inventories and runtime/project commit IDs. On-Pi memory, deadline feasibility, sustained thermal conditions and model quality remain acceptance gates.
+
+Development acceptance: 30 Rust tests and 11 Python tests pass. A real CPU-only Mac run using the existing 522 MB GGUF passed independent record/proof/audit checks, with five actual responses, four authorizations and the expected withholding cases. The separately specified 397 MB candidate has not yet been run; it is not covered by that result. Neither result validates Pi performance or accuracy. See [runtime evidence and remaining gates](specs/weighted-agent-runtime.md#pi-first-llamacpp-backend--2-december-2026).
+
+## Optional Ollama comparison on Pi 5
+
+The connected `adam-agent-run` modes `ollama` and `ollama-history` now default to **`qwen3:0.6b`**. An optional final positional `MODEL` selects an explicit comparison model:
+
+```sh
+target/release/veri-adam adam-agent-run runs/pi5-small-model ollama qwen3:0.6b
+# Explicitly reproduce the previous model choice in a separate run:
+target/release/veri-adam adam-agent-run runs/pi5-model-comparison ollama qwen3:1.7b
+```
+
+This changes the language model used by the Decision worker, not the weighted fusion, seven-field recommendation, eligible-role quorum, repair/fallback, 30-second event budget, private proof or authorization checks. Older `adam-run`, `adam-auth-run` and legacy browser commands retain their previous explicit 1.7B selection. `rules` rejects a model argument. No automatic model download or substitution occurs inside the application; missing models fail preparation before observations. `run-config.json` records selection even if preparation fails; `model-preparation.json` records the installed model digest, and actual requests/responses remain in authorized internal evidence. Keep these when comparing models; model tags alone are not immutable version pins.
+
+After this change has been published to GitHub, fetch and select its full commit on the Pi using step 3; fetching alone does not update a pinned checkout. Rebuild in `~/Documents/verifiable-ADAM`:
+
+```sh
+cd ~/Documents/verifiable-ADAM
+cargo build --release --locked --offline -p veri-adam-cli -j 2
+```
+
+Install Ollama **inside the Pi 5 SSH session**, using the [official Linux installer](https://docs.ollama.com/linux). The [Qwen3 0.6B model](https://ollama.com/library/qwen3:0.6b) download is about 523 MB; actual RAM usage includes runtime and context overhead.
+
+```sh
+curl --proto '=https' --tlsv1.2 -fL --retry 3 https://ollama.com/install.sh -o /tmp/veri-adam-ollama-install.sh
+sh /tmp/veri-adam-ollama-install.sh
+sudo systemctl enable --now ollama
+ollama --version
+ollama pull qwen3:0.6b
+ollama list
+```
+
+Do not open the old Mac-to-Pi reverse tunnel for port 11434 during this test: Pi-local Ollama must own that endpoint. Leave Ollama bound to loopback; no public listener is needed. Confirm execution placement and run a new measured test:
+
+```sh
+hostname
+curl --fail http://127.0.0.1:11434/api/tags
+cd ~/Documents/verifiable-ADAM
+mkdir -p runs/measurements
+python3 scripts/pi_inventory.py > runs/measurements/pi5-small-before.json
+/usr/bin/time -v -o runs/measurements/pi5-small-process.txt target/release/veri-adam adam-agent-run runs/pi5-small-model ollama qwen3:0.6b
+python3 scripts/pi_inventory.py > runs/measurements/pi5-small-after.json
+ollama ps
+```
+
+Use a fresh output directory for each attempt. `ollama` has **no semantic history**; it is a model-integration test, not complete historical ADAM validation. `ollama-history qwen3:0.6b` selects the same Pi-local model but additionally requires the authenticated history service. If that service remains on the Mac, forward only its port 8091 and report that contribution separately; do not forward 11434 over the Pi-local model.
+
+Inspect `model-preparation.json`, `agent-run.json`, individual rounds' attempts/errors/fallbacks, private verification reports and advisory-authorization/withholding files. Command exit 0 means the run reports were produced, not that every advisory was authorized or the model met its deadline. A successful deterministic fallback is not a successful model response. Measure schema validity, repair/fallback frequency, latency/deadline misses, peak RAM and thermal/throttling conditions; do not extend the deadline or reduce quorum to make the smaller model pass. The user reports the Pi 5 rules run succeeded; its artifacts have not yet been independently inspected here. On-Pi model quality and performance remain unmeasured.
+
+Local software acceptance: 13 CLI tests and Clippy pass. The real Mac 0.6B synthetic run returned five structured responses without repair/fallback, authorized four valid cases and withheld the missing-ballot/tampered-source cases; separate serialized record/proof and audit checks passed. Its retained report is `runs/weighted-agents-qwen06-mac-pilot/integration-validation.json`. This does not establish Pi model performance or validate the smaller model with semantic history.
+
 ## Using the two Raspberry Pis for tests now
 
-This is the **current-code testing procedure**, updated 26 November 2026. Start with software-only tests; no sensor purchase or wiring is needed for these steps. The commands below are instructions for you to run, not a record that deployment has already happened. Previous checks from this computer could not resolve `evidra.local` or `gateway.local`.
+This is the **current-code testing procedure**, updated 1 December 2026. Start with software-only tests; no sensor purchase or wiring is needed for these steps. The commands below are instructions for you to run, not a record that deployment has already happened. Previous checks from this computer could not resolve `evidra.local` or `gateway.local`.
 
 ### 1. Understand the test arrangement
 
@@ -29,7 +161,7 @@ This is the **current-code testing procedure**, updated 26 November 2026. Start 
 | Pi 4, `gateway`, approximately 8 GB RAM | Independent checking | Native Rust public/private verification and audit/authorization checks on files produced by Pi 5 |
 | Your Mac | Orchestration; optional model/history host | Source transfer, retained trust/checkpoint copies, and the already installed Qwen/Ollama and Weaviate/MiniLM services when requested |
 
-First use `rules`, which needs neither Ollama nor Weaviate. Afterwards use the optional SSH tunnels below for `ollama` or `ollama-history`.
+First use `rules`, which needs neither Ollama nor Weaviate. Then use the preferred llama.cpp procedure above; Ollama is an optional comparison. The SSH tunnels in step 9 are an optional hybrid alternative, not required for on-Pi inference.
 
 **Scope:** all voting workers in a producer run are still on that producer Pi. Transferring the resulting files to the other Pi does not implement a live distributed crew or the unfinished peer service. Generated registry labels `local-a`/`local-b` are logical labels, not proof of physical placement. Three logical votes on two owned Pis do not establish three independent physical voters.
 
@@ -63,9 +195,10 @@ GitHub is the primary source-installation path. Start with Pi 5 while Pi 4 netwo
 ```sh
 sudo apt update
 sudo apt install --no-install-recommends git ca-certificates
-cd ~
+mkdir -p ~/Documents
+cd ~/Documents
 git clone --branch master https://github.com/CryptoGuy1/verifiable-ADAM.git verifiable-ADAM
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 git rev-parse HEAD
 ```
 
@@ -77,12 +210,12 @@ If the repository is private, authenticate using GitHub access available to that
 git clone --branch master git@github.com:CryptoGuy1/verifiable-ADAM.git verifiable-ADAM
 ```
 
-Do not copy your Mac's private SSH key to the Pis. If `~/verifiable-ADAM` already exists, inspect it first; do not delete it or clone over existing work to clear an error. Do not overwrite the older Elsevier project.
+Do not copy your Mac's private SSH key to the Pis. If `~/Documents/verifiable-ADAM` already exists, inspect it first; do not delete it or clone over existing work to clear an error. Do not overwrite the older Elsevier project.
 
 On **each Pi when ready**, set `TEST_COMMIT` to the **same full hash recorded from Pi 5**, then pin the checkout before building:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 TEST_COMMIT='REPLACE_WITH_FULL_COMMIT_HASH_RECORDED_FROM_PI5'
 git fetch origin
 git status --short
@@ -99,7 +232,7 @@ Fresh ephemeral role keys are generated when the connected test runs; cloning do
 For a **later code update**, preserve any local work, fetch GitHub, select one new full commit hash, and check out that same hash on both Pis before repeating the build/tests in step 4:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 git status --short
 git fetch origin
 git log -1 --format='%H %s' origin/master
@@ -112,7 +245,7 @@ Fetching alone does not change the pinned working tree. Update `TEST_COMMIT` exp
 Start with `ssh "$PI5"` from the Mac terminal; repeat on Pi 4 after its networking is restored. Run the following **on the Pi**, not on the Mac:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 mkdir -p runs/setup runs/measurements
 git rev-parse HEAD > runs/setup/source-commit.txt
 git status --short > runs/setup/source-working-tree.txt
@@ -145,7 +278,7 @@ If rustup is already installed, skip its installer and load the existing Cargo e
 Fetch dependencies once, then run the checks and native release build. Run each command in order and inspect failures before proceeding. `pipefail` preserves failed test/build exit status when saving output with `tee`.
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 set -o pipefail
 cargo fetch --locked
 cargo fmt --all -- --check
@@ -165,7 +298,7 @@ Two build jobs and serial test execution limit simultaneous work on the smaller-
 On Pi 5:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 mkdir -p runs/measurements
 python3 scripts/pi_inventory.py > runs/measurements/pi5-rules-before.json
 /usr/bin/time -v -o runs/measurements/pi5-rules-process.txt \
@@ -216,18 +349,18 @@ First, on the Mac, obtain and retain the operator-approved trust/configuration, 
 ```sh
 cd /Users/greatadams/Desktop/dev/verifiable-ADAM
 mkdir -p runs/pi5-roots/requests
-scp "$PI5:verifiable-ADAM/runs/pi5-rules/trust.json" runs/pi5-roots/trust.json
-scp "$PI5:verifiable-ADAM/runs/pi5-rules/latest-checkpoint.json" runs/pi5-roots/latest-checkpoint.json
+scp "$PI5:Documents/verifiable-ADAM/runs/pi5-rules/trust.json" runs/pi5-roots/trust.json
+scp "$PI5:Documents/verifiable-ADAM/runs/pi5-rules/latest-checkpoint.json" runs/pi5-roots/latest-checkpoint.json
 for CASE in weighted-normal weighted-anomaly temporal-spike degraded-crew missing-ballot; do
-  scp "$PI5:verifiable-ADAM/runs/pi5-rules/$CASE/request.json" \
+  scp "$PI5:Documents/verifiable-ADAM/runs/pi5-rules/$CASE/request.json" \
     "runs/pi5-roots/requests/$CASE.json"
 done
 shasum -a 256 runs/pi5-roots/trust.json runs/pi5-roots/latest-checkpoint.json
-ssh "$PI4" 'mkdir -p ~/verifiable-ADAM/trusted/pi5-rules ~/verifiable-ADAM/incoming'
-rsync -az runs/pi5-roots/ "$PI4:verifiable-ADAM/trusted/pi5-rules/"
+ssh "$PI4" 'mkdir -p ~/Documents/verifiable-ADAM/trusted/pi5-rules ~/Documents/verifiable-ADAM/incoming'
+rsync -az runs/pi5-roots/ "$PI4:Documents/verifiable-ADAM/trusted/pi5-rules/"
 
-scp -r "$PI5:verifiable-ADAM/runs/pi5-rules/private-export" runs/from-pi5-private
-scp -r runs/from-pi5-private "$PI4:verifiable-ADAM/incoming/"
+scp -r "$PI5:Documents/verifiable-ADAM/runs/pi5-rules/private-export" runs/from-pi5-private
+scp -r runs/from-pi5-private "$PI4:Documents/verifiable-ADAM/incoming/"
 ```
 
 Use a new local transfer directory if `runs/from-pi5-private` already exists. This is manual trust registration through an operator-controlled SSH path, **not** the unfinished automatic provisioning protocol. Do not automatically trust a registry, policy, request clock or checkpoint simply because it arrived in a candidate package. Retain the Mac checkpoint copy independently; copies beside an attacker-controlled log do not alone prevent whole-state rollback.
@@ -235,7 +368,7 @@ Use a new local transfer directory if `runs/from-pi5-private` already exists. Th
 On Pi 4:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 mkdir -p runs/pi4-private-checks
 PACKAGE=incoming/from-pi5-private
 TRUST=trusted/pi5-rules/trust.json
@@ -274,7 +407,7 @@ Interpret the reports correctly:
 Create damaged **copies**, leaving the original signed package and operator-approved files untouched. Continue on Pi 4:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 PACKAGE=incoming/from-pi5-private
 TRUST=trusted/pi5-rules/trust.json
 mkdir -p runs/pi4-private-checks
@@ -315,14 +448,14 @@ This is a **different disclosure mode**. Only perform it when Pi 4 is allowed to
 On the Mac, relay the full run into a separately named directory:
 
 ```sh
-scp -r "$PI5:verifiable-ADAM/runs/pi5-rules" runs/from-pi5-authorized
-scp -r runs/from-pi5-authorized "$PI4:verifiable-ADAM/incoming/"
+scp -r "$PI5:Documents/verifiable-ADAM/runs/pi5-rules" runs/from-pi5-authorized
+scp -r runs/from-pi5-authorized "$PI4:Documents/verifiable-ADAM/incoming/"
 ```
 
 On Pi 4:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 FULL=incoming/from-pi5-authorized
 TRUST=trusted/pi5-rules/trust.json
 target/release/veri-adam adam-check \
@@ -373,10 +506,10 @@ with opener.open('http://127.0.0.1:8091/v1/.well-known/ready', timeout=5) as res
     print('history HTTP status:', response.status)
 PY
 
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 python3 scripts/pi_inventory.py > runs/measurements/pi5-history-before.json
 /usr/bin/time -v -o runs/measurements/pi5-history-process.txt \
-  target/release/veri-adam adam-agent-run runs/pi5-qwen-history ollama-history
+  target/release/veri-adam adam-agent-run runs/pi5-qwen-history ollama-history qwen3:1.7b
 python3 scripts/pi_inventory.py > runs/measurements/pi5-history-after.json
 ```
 
@@ -391,7 +524,7 @@ The deliberate required-store fault runner is currently a **workstation developm
 After Pi 5 generation/Pi 4 checking works, run on Pi 4:
 
 ```sh
-cd ~/verifiable-ADAM
+cd ~/Documents/verifiable-ADAM
 python3 scripts/pi_inventory.py > runs/measurements/pi4-rules-before.json
 /usr/bin/time -v -o runs/measurements/pi4-rules-process.txt \
   target/release/veri-adam adam-agent-run runs/pi4-rules rules

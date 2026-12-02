@@ -46,11 +46,14 @@ impl Reasoner for RuleReasoner {
         })
     }
 }
-pub struct OllamaReasoner {
+pub struct LocalModelReasoner {
     pub model: String,
     pub adapter: std::path::PathBuf,
 }
-impl OllamaReasoner {
+// Preserve the old public name for legacy callers; transport is selected by the adapter.
+pub type OllamaReasoner = LocalModelReasoner;
+
+impl LocalModelReasoner {
     pub fn prepare(&self) -> Result<serde_json::Value, String> {
         let output = Command::new("python3")
             .arg(&self.adapter)
@@ -68,7 +71,7 @@ impl OllamaReasoner {
         serde_json::from_slice(&output.stdout).map_err(|e| e.to_string())
     }
 }
-impl Reasoner for OllamaReasoner {
+impl Reasoner for LocalModelReasoner {
     fn infer(
         &mut self,
         context: &ReasoningContext,

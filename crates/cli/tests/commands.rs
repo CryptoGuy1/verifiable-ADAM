@@ -30,6 +30,10 @@ fn connected_agents_private_claim_and_durable_authorization_are_real_and_ui_is_a
         "{}",
         String::from_utf8_lossy(&output.stderr)
     );
+    let config: serde_json::Value =
+        serde_json::from_slice(&fs::read(root.join("run-config.json")).unwrap()).unwrap();
+    assert_eq!(config["mode"], "rules");
+    assert!(config["model"].is_null());
     let rounds: serde_json::Value =
         serde_json::from_slice(&fs::read(root.join("agent-run.json")).unwrap()).unwrap();
     assert_eq!(rounds.as_array().unwrap().len(), 6);
@@ -569,4 +573,19 @@ fn invalid_simulation_arguments_fail_before_creating_a_run() {
         Some(2)
     );
     assert!(!root.exists());
+}
+
+#[test]
+fn invalid_agent_model_arguments_fail_before_creating_a_run() {
+    let root = std::env::temp_dir().join(format!("adam-invalid-model-{}", std::process::id()));
+    let _guard = Scratch(root.clone());
+    for (mode, model) in [
+        ("rules", "qwen3:0.6b"),
+        ("ollama", ""),
+        ("ollama-history", " "),
+    ] {
+        let out = cli(&["adam-agent-run", root.to_str().unwrap(), mode, model]);
+        assert_eq!(out.status.code(), Some(2));
+        assert!(!root.exists());
+    }
 }

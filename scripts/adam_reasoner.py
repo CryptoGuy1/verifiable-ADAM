@@ -3,6 +3,7 @@
 import hashlib
 import json
 import sys
+import time
 import urllib.request
 
 
@@ -11,9 +12,14 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         raise ValueError("Local model redirect refused")
 
 
-def main(history_enabled=False):
+def main(history_enabled=False, runtime="ollama"):
+    started = time.monotonic()
     model = sys.argv[1]
     if sys.argv[2:] == ["--warmup"]:
+        if runtime == "llama":
+            from llama_runtime import prepare
+            print(json.dumps(prepare(model)))
+            return
         # Reuse the existing loader only; its legacy recommendation prompt is never used.
         from ollama_agent import main as prepare
         prepare()
@@ -60,6 +66,13 @@ def main(history_enabled=False):
             {"role": "assistant", "content": data["repair_of"]},
             {"role": "user", "content": "Your response did not match the required seven-field schema. Return one valid JSON object matching the schema. Do not fabricate evidence."},
         ])
+    if runtime == "llama":
+        from llama_runtime import infer
+        remaining_ms = data["remaining_ms"] - (time.monotonic() - started) * 1000
+        result = infer(model, schema, messages, remaining_ms, data.get("repair_of") is not None)
+        result["metadata"]["retrieval"] = retrieval
+        print(json.dumps(result, separators=(",", ":")))
+        return
     request = {"model": model, "stream": False, "think": False, "format": schema,
                "options": {"temperature": 0.1, "num_predict": 512, "num_ctx": 4096}, "messages": messages}
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), NoRedirect())

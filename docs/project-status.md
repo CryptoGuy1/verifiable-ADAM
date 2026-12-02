@@ -10,6 +10,16 @@ The private checker proves the weighted numerical predicate and authenticates ba
 
 The [Pi testing runbook](../README.md#using-the-two-raspberry-pis-for-tests-now) now documents GitHub cloning with a pinned common commit, native builds, sensor-free producer/checker tests, restricted exports, rejection/expiry tests and optional tunneled Mac inference/history. It does not mark Pi deployment, live acquisition or secure peer services complete.
 
+## Pi-first runtime milestone — 2 December 2026
+
+REQ-01/03/04/09: the user selected direct llama.cpp inference for Pi 5. The connected runtime now supports `llama` and `llama-history` with the same seven-field schema, weighted logic, quorum, deadline, proof and authorization gates. The README prefers one CPU-only process, three threads, context 4096, one slot and batch/ubatch 128, with file checksum and loaded-model checks. Ollama is optional. Thirty Rust tests, eleven Python tests, formatting and Clippy pass. A real CPU-only Mac run using the existing 522 MB GGUF returned five responses without repair/fallback, authorized four cases and withheld missing-ballot/tampered-source cases; independent serialized record/proof/audit checks pass. The smaller 397 MB candidate's exact artifact, Pi feasibility/quality, live semantic history and matched efficiency remain unvalidated. See [runtime acceptance evidence](../specs/weighted-agent-runtime.md#pi-first-llamacpp-backend--2-december-2026) and [Pi instructions](../README.md#pi-5-preferred-runtime-llamacpp-2-december-2026). No policy deviation is introduced.
+
+## Smaller on-Pi model milestone — 1 December 2026
+
+The connected runtime now defaults to Qwen3 0.6B with an explicit model override for comparisons (REQ-01/03/04/09). The user reports that the Pi 5 rules run completed; its artifacts have not been inspected here. The [Pi-local model instructions](../README.md#optional-ollama-comparison-on-pi-5) retain the seven-field interface, quorum, deadlines, proof and governance, and distinguish Mac integration evidence from still-unmeasured Pi model feasibility. No UI changes, policy relaxation or physical-validation claim is added.
+
+Acceptance: 13 CLI tests, formatting and Clippy pass. A real synthetic Mac 0.6B run returned five structured responses without repair/fallback; four authorizations succeeded, the missing-ballot case was withheld and tampered evidence stopped before inference. Serialized record/proof and audit checks pass. A deliberately absent model fails preparation without substitution. Evidence is retained in `runs/weighted-agents-qwen06-mac-pilot/integration-validation.json` and `runs/weighted-agents-missing-model-pilot`. These are local ignored artifacts, not GitHub-distributed data. Pi model performance/quality and the smaller model's semantic-history run remain unvalidated.
+
 ## Working software
 
 - **Corrective ADAM decision stage:** a shared `decision` crate implements inverse-variance calibration, registered weighted fusion/dispersion, temporal Sensor voting, complete recommendations, selection, crew quorum, final assembly, repair/fallback and governance. It is exercised by `adam-run` and `adam-evaluate`; details and source boundaries are in [the decision-stage contract](../specs/adam-decision-stage.md).

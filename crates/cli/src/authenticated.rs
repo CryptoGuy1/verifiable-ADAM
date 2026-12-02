@@ -3,7 +3,7 @@ use std::{collections::BTreeMap, path::Path};
 use veri_adam_decision::{
     calibration::calibrate,
     fixtures,
-    reasoner::{OllamaReasoner, RuleReasoner},
+    reasoner::{LocalModelReasoner, OllamaReasoner, RuleReasoner},
     *,
 };
 use veri_adam_records::{canonical, checker, *};
@@ -231,11 +231,37 @@ pub fn run(output: &str, mode: &str) -> Result<bool, String> {
     Ok(true)
 }
 
-pub fn agent_run(output: &str, mode: &str) -> Result<bool, String> {
-    if !["rules", "ollama", "ollama-history"].contains(&mode) {
-        return Err("mode must be rules, ollama or ollama-history".into());
+fn agent_model(mode: &str, model: Option<&str>) -> Result<Option<String>, String> {
+    match mode {
+        "rules" if model.is_some() => Err("rules mode does not use a model; omit MODEL".into()),
+        "rules" => Ok(None),
+        "ollama" | "ollama-history" | "llama" | "llama-history" => {
+            let model = model.unwrap_or("qwen3:0.6b");
+            if model.is_empty() || model.chars().any(char::is_whitespace) {
+                return Err("MODEL must be a nonempty local model name without whitespace".into());
+            }
+            Ok(Some(model.into()))
+        }
+        _ => Err("mode must be rules, llama, llama-history, ollama or ollama-history".into()),
     }
+}
+
+pub fn agent_run(output: &str, mode: &str, model: Option<&str>) -> Result<bool, String> {
+    let model = agent_model(mode, model)?;
+    let history_enabled = mode.ends_with("-history");
+    let endpoint = if mode.starts_with("llama") {
+        Some("http://127.0.0.1:8081")
+    } else if mode.starts_with("ollama") {
+        Some("http://127.0.0.1:11434")
+    } else {
+        None
+    };
     let dir = new_directory(output)?;
+    write(
+        dir,
+        "run-config.json",
+        &serde_json::json!({"mode":mode,"model":model,"model_endpoint":endpoint,"data_kind":"synthetic"}),
+    )?;
     let (keys, registry) = Keyring::local()?;
     let calibration_input = fixtures::calibration_data();
     let trust = Trust {
@@ -259,23 +285,27 @@ pub fn agent_run(output: &str, mode: &str) -> Result<bool, String> {
         &serde_json::json!({"kind":"private-claim-development-package","data_kind":"synthetic","pi_deployment":false,"full_decision_processing_proved":false,"currentness":"saved requests are development replay inputs; a live verifier must supply its own trusted time, challenge and heads","trust":"registry/policy and latest checkpoint must be independently trusted; the copied checkpoint alone is not an independent rollback pin"}),
     )?;
     write(dir, "calibration-input.json", &calibration_input)?;
-    if mode == "ollama-history" {
+    if history_enabled {
         write(
             dir,
             "history-preparation.json",
             &history_call("init", None, 10000)?,
         )?;
     }
-    let reasoner: Box<dyn Reasoner + Send> = if mode.starts_with("ollama") {
-        let r = OllamaReasoner {
-            model: "qwen3:1.7b".into(),
-            adapter: Path::new(env!("CARGO_MANIFEST_DIR")).join(if mode == "ollama-history" {
-                "../../scripts/adam_reasoner_history.py"
-            } else {
-                "../../scripts/adam_reasoner.py"
+    let reasoner: Box<dyn Reasoner + Send> = if model.is_some() {
+        let r = LocalModelReasoner {
+            model: model.clone().ok_or("missing local model")?,
+            adapter: Path::new(env!("CARGO_MANIFEST_DIR")).join(match mode {
+                "llama" => "../../scripts/adam_reasoner_llama.py",
+                "llama-history" => "../../scripts/adam_reasoner_llama_history.py",
+                "ollama-history" => "../../scripts/adam_reasoner_history.py",
+                _ => "../../scripts/adam_reasoner.py",
             }),
         };
-        println!("Preparing local Qwen before agent evidence capture...");
+        println!(
+            "Preparing local {} before agent evidence capture...",
+            r.model
+        );
         write(dir, "model-preparation.json", &r.prepare()?)?;
         Box::new(r)
     } else {
@@ -388,8 +418,8 @@ pub fn agent_run(output: &str, mode: &str) -> Result<bool, String> {
             },
             checkpoint,
         };
-        let mut required_history_ack = mode != "ollama-history";
-        if mode == "ollama-history"
+        let mut required_history_ack = !history_enabled;
+        if history_enabled
             && round
                 .verification
                 .as_ref()
@@ -527,7 +557,7 @@ pub fn agent_run(output: &str, mode: &str) -> Result<bool, String> {
     write(
         dir,
         "manifest.json",
-        &serde_json::json!({"kind":"weighted-authenticated-agent-runtime","mode":mode,"data_kind":"synthetic","keys":"OS-random ephemeral; each role key owned by its worker","ui_updated":false,"pi_deployment":false,"action_released":false,"private_fusion_proof_implemented":true,"private_full_decision_processing_proved":false}),
+        &serde_json::json!({"kind":"weighted-authenticated-agent-runtime","mode":mode,"model":model,"data_kind":"synthetic","keys":"OS-random ephemeral; each role key owned by its worker","ui_updated":false,"pi_deployment":false,"action_released":false,"private_fusion_proof_implemented":true,"private_full_decision_processing_proved":false}),
     )?;
     Ok(true)
 }
@@ -605,4 +635,33 @@ fn history_call(
         return Err("history acknowledgment exceeded bounds".into());
     }
     serde_json::from_slice(&out).map_err(|e| e.to_string())
+}
+
+#[cfg(test)]
+mod model_selection_tests {
+    use super::agent_model;
+
+    #[test]
+    fn small_model_default_and_explicit_comparison_model() {
+        for mode in ["ollama", "ollama-history", "llama", "llama-history"] {
+            assert_eq!(
+                agent_model(mode, None).unwrap().as_deref(),
+                Some("qwen3:0.6b")
+            );
+            assert_eq!(
+                agent_model(mode, Some("qwen3:1.7b")).unwrap().as_deref(),
+                Some("qwen3:1.7b")
+            );
+        }
+        assert_eq!(agent_model("rules", None).unwrap(), None);
+    }
+
+    #[test]
+    fn invalid_selection_is_rejected_without_fallback() {
+        assert!(agent_model("rules", Some("qwen3:0.6b")).is_err());
+        assert!(agent_model("unknown", None).is_err());
+        for model in ["", " ", "qwen3:0.6b\n"] {
+            assert!(agent_model("ollama", Some(model)).is_err());
+        }
+    }
 }
