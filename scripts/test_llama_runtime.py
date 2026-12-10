@@ -93,7 +93,13 @@ class LlamaTests(unittest.TestCase):
 
     def test_shared_adapter_keeps_seven_fields_and_authenticated_history_path(self):
         import adam_reasoner as adapter
-        raw = {"context": {"event_id": "synthetic-test"}, "remaining_ms": 1000,
+        context = {"event_id": "synthetic-test", "fusion": {
+            "fused_ppm": 820.0, "dispersion_ppm": 160.0,
+            "weighted_sum": 820000000, "weight_sum": 1000000},
+            "application_policy": {"event_budget_ms": 30000, "evidence_ttl_ms": 30000},
+            "readings": [{"source_id": "sensor-a", "co2_ppm": 900}],
+            "note": "CO₂ evidence: retain spaces, quotes \"and\"\nnewlines"}
+        raw = {"context": context, "remaining_ms": 1000,
                "repair_of": "original invalid response"}
         stdin = MagicMock()
         stdin.buffer = io.BytesIO(json.dumps(raw).encode())
@@ -105,10 +111,16 @@ class LlamaTests(unittest.TestCase):
             adapter.main(history_enabled=True, runtime='llama')
         retrieve.assert_called_once()
         model, schema, messages, budget, repair = infer.call_args.args
-        self.assertEqual(len(schema['required']), 7)
-        self.assertIn('recommended_action', schema['required'])
+        self.assertEqual(set(schema['required']), {
+            'classification', 'confidence', 'severity', 'reasoning',
+            'recommended_action', 'contributing_factors', 'requires_human_review'})
+        self.assertEqual(schema['properties']['reasoning']['maxLength'], 1200)
+        self.assertEqual(schema['properties']['contributing_factors']['maxItems'], 8)
         self.assertEqual(model, 'qwen3:0.6b')
-        self.assertIn('prior', messages[1]['content'])
+        expected_context = {**context, 'prior_resolved_events': [{"source_event_id": "prior"}],
+                            'retrieved_event_records': [],
+                            'semantic_retrieval_status': 'weaviate_resolved_history_retrieved'}
+        self.assertEqual(json.loads(messages[1]['content']), expected_context)
         self.assertEqual(messages[2]['content'], 'original invalid response')
         self.assertTrue(repair)
         self.assertLessEqual(budget, 1000)
