@@ -2,6 +2,7 @@
 """Seven-field ADAM reasoner adapter. Rust owns repair, fallback and governance."""
 import hashlib
 import json
+import os
 import sys
 import time
 import urllib.request
@@ -64,6 +65,10 @@ def main(history_enabled=False, runtime="ollama"):
         "or physical accuracy verification. Return the seven-field JSON object only, as compact "
         "single-line JSON without formatting whitespace outside strings."
     )
+    explanation_review = os.environ.get("VERI_ADAM_EXPLANATION_REVIEW") == "1"
+    if explanation_review:
+        from explanation_consistency import prompt_reference
+        system += prompt_reference(context)
     # Retain every evidence/policy/history field and every string verbatim; only
     # remove optional JSON separator whitespace from the model's input text.
     messages = [{"role": "system", "content": system},
@@ -78,6 +83,10 @@ def main(history_enabled=False, runtime="ollama"):
         remaining_ms = data["remaining_ms"] - (time.monotonic() - started) * 1000
         result = infer(model, schema, messages, remaining_ms, data.get("repair_of") is not None)
         result["metadata"]["retrieval"] = retrieval
+        if explanation_review:
+            from explanation_consistency import audit
+            result["metadata"]["explanation_review"] = audit(result["raw_response"], context)
+            result["metadata"]["prompt_variant"] = "arithmetic-reference/v1"
         print(json.dumps(result, separators=(",", ":")))
         return
     request = {"model": model, "stream": False, "think": False, "format": schema,
@@ -100,6 +109,10 @@ def main(history_enabled=False, runtime="ollama"):
                      "eval_count": response.get("eval_count"), "repair": data.get("repair_of") is not None,
                      "retrieval": retrieval},
     }
+    if explanation_review:
+        from explanation_consistency import audit
+        result["metadata"]["explanation_review"] = audit(result["raw_response"], context)
+        result["metadata"]["prompt_variant"] = "arithmetic-reference/v1"
     print(json.dumps(result, separators=(",", ":")))
 
 

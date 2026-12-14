@@ -1,0 +1,27 @@
+--- a/common/json-schema-to-grammar.cpp
++++ b/common/json-schema-to-grammar.cpp
+@@ -4,6 +4,7 @@
+ #include "unicode.h"
+ 
+ #include <algorithm>
++#include <cstdlib>
+ #include <limits>
+ #include <map>
+ #include <regex>
+@@ -226,7 +227,15 @@
+     throw std::runtime_error("At least one of min_value or max_value must be set");
+ }
+ 
+-const std::string SPACE_RULE = "| \" \" | \"\\n\"{1,2} [ \\t]{0,20}";
++// Opt-in veri-ADAM formatting experiment: string contents and schema constraints
++// are unchanged. An unset flag retains upstream formatting behaviour.
++const std::string SPACE_RULE = []() {
++    const char * compact = std::getenv("VERI_ADAM_COMPACT_JSON");
++    if (compact != nullptr && std::string(compact) == "1") {
++        return std::string("\"\"");
++    }
++    return std::string("| \" \" | \"\\n\"{1,2} [ \\t]{0,20}");
++}();
+ 
+ struct BuiltinRule {
+     std::string content;

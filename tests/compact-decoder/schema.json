@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "classification": {
+      "type": "string",
+      "enum": [
+        "NORMAL",
+        "ANOMALY"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "LOW",
+        "MODERATE",
+        "HIGH",
+        "CRITICAL"
+      ]
+    },
+    "reasoning": {
+      "type": "string",
+      "maxLength": 1200
+    },
+    "recommended_action": {
+      "type": "string"
+    },
+    "contributing_factors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8
+    },
+    "requires_human_review": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "classification",
+    "confidence",
+    "severity",
+    "reasoning",
+    "recommended_action",
+    "contributing_factors",
+    "requires_human_review"
+  ]
+}

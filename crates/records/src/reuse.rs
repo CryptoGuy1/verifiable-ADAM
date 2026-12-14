@@ -5,6 +5,7 @@ use crate::*;
 use std::collections::{BTreeMap, BTreeSet};
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
+#[serde(default)]
 pub struct Work {
     pub full_checks: u64,
     pub signatures_verified: u64,
@@ -15,17 +16,21 @@ pub struct Work {
     pub index_links_visited: u64,
     pub claims_invalidated: u64,
     pub expiry_claims_scanned: u64,
+    pub expiry_queue_pops: u64,
 }
 #[derive(Clone)]
 struct Entry {
     report: checker::Report,
     completed: u64,
     support: Vec<(String, String, u64)>,
+    expires: u64,
 }
 pub struct OrdinaryCache {
     entries: BTreeMap<String, Entry>,
     capacity: usize,
     pub work: Work,
+    signatures: checker::SignatureCache,
+    minimum_expiry: bool,
 }
 impl OrdinaryCache {
     pub fn new(capacity: usize) -> Self {
@@ -33,7 +38,23 @@ impl OrdinaryCache {
             entries: BTreeMap::new(),
             capacity,
             work: Work::default(),
+            signatures: checker::SignatureCache::new(0),
+            minimum_expiry: false,
         }
+    }
+    pub fn conventional(capacity: usize, signature_capacity: usize, minimum_expiry: bool) -> Self {
+        Self {
+            signatures: checker::SignatureCache::new(signature_capacity),
+            minimum_expiry,
+            ..Self::new(capacity)
+        }
+    }
+    pub fn signature_work(&self) -> (u64, u64, usize) {
+        (
+            self.signatures.hits,
+            self.signatures.bytes_hashed,
+            self.signatures.len(),
+        )
     }
     pub fn check(&mut self, r: &Record, d: &Disclosure, t: &Trust, q: &Request) -> checker::Report {
         let bytes = canonical::bytes(
@@ -50,11 +71,13 @@ impl OrdinaryCache {
             result.signatures_verified = 0;
             if q.current {
                 let mut changed = false;
-                let mut expired = false;
+                let mut expired = self.minimum_expiry && q.now_ms >= e.expires;
                 for (source, id, expiry) in &e.support {
                     self.work.head_comparisons += 1;
                     changed |= q.heads.get(source) != Some(id);
-                    expired |= q.now_ms >= *expiry;
+                    if !self.minimum_expiry {
+                        expired |= q.now_ms >= *expiry;
+                    }
                 }
                 if changed || expired {
                     result.outcome = "unconfirmed".into();
@@ -70,7 +93,7 @@ impl OrdinaryCache {
             }
             return result;
         }
-        let report = checker::check(r, Some(d), t, q);
+        let report = checker::check_with_signatures(r, Some(d), t, q, &mut self.signatures);
         self.work.full_checks += 1;
         self.work.signatures_verified += report.signatures_verified as u64;
         if report.outcome.starts_with("verified_") && self.capacity > 0 {
@@ -98,6 +121,7 @@ impl OrdinaryCache {
                     Entry {
                         report: report.clone(),
                         completed: r.proposal.payload.completed_at_ms,
+                        expires: support.iter().map(|v| v.2).min().unwrap_or(0),
                         support,
                     },
                 );
@@ -124,6 +148,8 @@ pub struct Dependencies {
     trust_id: Option<String>,
     capacity: usize,
     pub work: Work,
+    scheduled_expiry: bool,
+    deadlines: BTreeSet<(u64, String)>,
 }
 impl Dependencies {
     pub fn new(capacity: usize) -> Self {
@@ -135,10 +161,27 @@ impl Dependencies {
             trust_id: None,
             capacity,
             work: Work::default(),
+            scheduled_expiry: false,
+            deadlines: BTreeSet::new(),
+        }
+    }
+    /// Ordinary comparator variants; default B3 construction remains unchanged.
+    pub fn conventional(
+        capacity: usize,
+        signature_capacity: usize,
+        scheduled_expiry: bool,
+    ) -> Self {
+        Self {
+            cache: OrdinaryCache::conventional(capacity, signature_capacity, true),
+            scheduled_expiry,
+            ..Self::new(capacity)
         }
     }
     fn remove(&mut self, id: &str) {
         if let Some(s) = self.claims.remove(id) {
+            if self.scheduled_expiry {
+                self.deadlines.remove(&(s.expires, id.to_owned()));
+            }
             for source in s.heads.keys() {
                 self.work.index_links_visited += 1;
                 if let Some(ids) = self.reverse.get_mut(source) {
@@ -188,10 +231,22 @@ impl Dependencies {
         }
         // A bounded scan is counted explicitly; this is not claimed to be an
         // optimized expiry scheduler or incremental fusion implementation.
-        for (id, s) in &self.claims {
-            self.work.expiry_claims_scanned += 1;
-            if now >= s.expires {
-                affected.insert(id.clone(), "support expired".into());
+        if self.scheduled_expiry {
+            while self
+                .deadlines
+                .first()
+                .is_some_and(|(expiry, _)| *expiry <= now)
+            {
+                let (_, id) = self.deadlines.pop_first().unwrap();
+                self.work.expiry_queue_pops += 1;
+                affected.insert(id, "support expired".into());
+            }
+        } else {
+            for (id, s) in &self.claims {
+                self.work.expiry_claims_scanned += 1;
+                if now >= s.expires {
+                    affected.insert(id.clone(), "support expired".into());
+                }
             }
         }
         self.heads = heads.clone();
@@ -235,6 +290,9 @@ impl Dependencies {
                         self.work.index_links_visited += 1;
                     }
                 }
+                if self.scheduled_expiry {
+                    self.deadlines.insert((expires, claim.clone()));
+                }
                 self.claims.insert(claim, Support { heads, expires });
             }
         }
@@ -242,5 +300,11 @@ impl Dependencies {
     }
     pub fn active_claims(&self) -> usize {
         self.claims.len()
+    }
+    pub fn expiry_entries(&self) -> usize {
+        self.deadlines.len()
+    }
+    pub fn active_ids(&self) -> BTreeSet<String> {
+        self.claims.keys().cloned().collect()
     }
 }

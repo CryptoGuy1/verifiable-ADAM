@@ -1,0 +1,152 @@
+[
+  {
+    "name": "all-seven-fields-unicode-escaped-string-whitespace",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "formatting-newlines-only",
+    "text": "{\n  \"classification\": \"NORMAL\",\n  \"confidence\": 0.6,\n  \"severity\": \"NONE\",\n  \"reasoning\": \"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\n  \"recommended_action\": \"ContinueMonitoring\",\n  \"contributing_factors\": [\n    \"weighted mean\",\n    \"temporal evidence\"\n  ],\n  \"requires_human_review\": false\n}",
+    "default": true,
+    "compact": false
+  },
+  {
+    "name": "separator-spaces-only",
+    "text": "{\"classification\": \"NORMAL\", \"confidence\": 0.6, \"severity\": \"NONE\", \"reasoning\": \"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\", \"recommended_action\": \"ContinueMonitoring\", \"contributing_factors\": [\"weighted mean\", \"temporal evidence\"], \"requires_human_review\": false}",
+    "default": true,
+    "compact": false
+  },
+  {
+    "name": "NORMAL-confidence-0",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "NORMAL-confidence-1",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":1,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "NORMAL-confidence-0.35",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.35,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "ANOMALY-confidence-0",
+    "text": "{\"classification\":\"ANOMALY\",\"confidence\":0,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "ANOMALY-confidence-1",
+    "text": "{\"classification\":\"ANOMALY\",\"confidence\":1,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "ANOMALY-confidence-0.35",
+    "text": "{\"classification\":\"ANOMALY\",\"confidence\":0.35,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "empty-strings-and-factors",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"\",\"recommended_action\":\"\",\"contributing_factors\":[],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "reasoning-1200-and-eight-factors",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"a b\",\"a b\",\"a b\",\"a b\",\"a b\",\"a b\",\"a b\",\"a b\"],\"requires_human_review\":false}",
+    "default": true,
+    "compact": true
+  },
+  {
+    "name": "reasoning-1201-refused",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "nine-factors-refused",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"x\",\"x\",\"x\",\"x\",\"x\",\"x\",\"x\",\"x\",\"x\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "missing-classification",
+    "text": "{\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "missing-confidence",
+    "text": "{\"classification\":\"NORMAL\",\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "missing-severity",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "missing-reasoning",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "missing-recommended_action",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "missing-contributing_factors",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "missing-requires_human_review",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"]}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "extra-field-refused",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false,\"fabricated\":true}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "invalid-class-refused",
+    "text": "{\"classification\":\"OTHER\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "invalid-severity-refused",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"OTHER\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "wrong-review-type-refused",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO₂ value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":\"false\"}",
+    "default": false,
+    "compact": false
+  },
+  {
+    "name": "truncated-object-refused",
+    "text": "{\"classification\":\"NORMAL\",\"confidence\":0.6,\"severity\":\"NONE\",\"reasoning\":\"CO\\u2082 value 640 ppm; retain spaces, tabs\\tand escaped newline\\nwith \\\"quotes\\\" and a \\\\ slash.\",\"recommended_action\":\"ContinueMonitoring\",\"contributing_factors\":[\"weighted mean\",\"temporal evidence\"],\"requires_human_review\":false",
+    "default": false,
+    "compact": false
+  }
+]

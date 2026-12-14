@@ -21,8 +21,47 @@ pub fn check(
     trust: &Trust,
     request: &Request,
 ) -> Report {
+    check_with_signatures(
+        record,
+        disclosure,
+        trust,
+        request,
+        &mut SignatureCache::new(0),
+    )
+}
+
+/// Conventional bounded positive-only signature reuse. Cache keys bind the full
+/// signing bytes, signature and public key; role/configuration checks still run.
+#[derive(Default)]
+pub struct SignatureCache {
+    entries: BTreeSet<String>,
+    capacity: usize,
+    pub hits: u64,
+    pub bytes_hashed: u64,
+}
+impl SignatureCache {
+    pub fn new(capacity: usize) -> Self {
+        Self {
+            capacity,
+            ..Self::default()
+        }
+    }
+    pub fn len(&self) -> usize {
+        self.entries.len()
+    }
+    pub fn is_empty(&self) -> bool {
+        self.entries.is_empty()
+    }
+}
+pub fn check_with_signatures(
+    record: &Record,
+    disclosure: Option<&Disclosure>,
+    trust: &Trust,
+    request: &Request,
+    signatures: &mut SignatureCache,
+) -> Report {
     let mut count = 0;
-    let result = check_inner(record, disclosure, trust, request, &mut count);
+    let result = check_inner(record, disclosure, trust, request, &mut count, signatures);
     match result {
         Ok((outcome,fused,crew)) => Report{outcome:outcome.into(),reason:"independent public-disclosure checks passed; durable recording/release not implemented".into(),signatures_verified:count,fusion_classification:Some(fused),crew_classification:Some(crew),private_proof_verified:false,action_released:false},
         Err(reason) => Report{outcome:if reason.starts_with("unconfirmed:") {"unconfirmed"} else {"rejected"}.into(),reason,signatures_verified:count,fusion_classification:None,crew_classification:None,private_proof_verified:false,action_released:false}
@@ -36,9 +75,29 @@ fn signature<T: Serialize>(
     kind: &str,
     key: &str,
     count: &mut usize,
+    cache: &mut SignatureCache,
 ) -> Result<(), String> {
-    verify(&canonical::bytes(kind, &s.payload), &s.signature, key)?;
+    let bytes = canonical::bytes(kind, &s.payload);
+    let id = if cache.capacity > 0 {
+        let encoded = canonical::bytes("positive-signature-cache", &(key, &s.signature, &bytes));
+        cache.bytes_hashed += encoded.len() as u64;
+        let id = veri_adam_protocol::digest(&encoded);
+        if cache.entries.contains(&id) {
+            cache.hits += 1;
+            return Ok(());
+        }
+        Some(id)
+    } else {
+        None
+    };
+    verify(&bytes, &s.signature, key)?;
     *count += 1;
+    if let Some(id) = id {
+        if cache.entries.len() >= cache.capacity {
+            cache.entries.pop_first();
+        }
+        cache.entries.insert(id);
+    }
     Ok(())
 }
 fn check_inner(
@@ -47,6 +106,7 @@ fn check_inner(
     t: &Trust,
     q: &Request,
     count: &mut usize,
+    signatures: &mut SignatureCache,
 ) -> Result<(&'static str, Classification, Classification), String> {
     t.validate()?;
     q.context.validate()?;
@@ -68,6 +128,7 @@ fn check_inner(
         "proposal",
         t.registry.key(&p.coordinator_id, Role::Coordinator)?,
         count,
+        signatures,
     )?;
     require(
         p.quorum_rule == QUORUM_RULE
@@ -104,6 +165,7 @@ fn check_inner(
             "ballot",
             t.registry.key(&b.voter_id, b.role.into())?,
             count,
+            signatures,
         )?;
     }
     decode::<32>(&d.trace_salt)?;
@@ -198,6 +260,7 @@ fn check_inner(
             "observation",
             t.registry.key(&a.source_id, Role::Source)?,
             count,
+            signatures,
         )?;
         let opening = openings.get(&id).ok_or("missing commitment opening")?;
         require(
