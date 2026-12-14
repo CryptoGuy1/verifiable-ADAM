@@ -66,6 +66,8 @@ The strongest conventional implementation can depend on workload and memory budg
 
 **Stop further Pi runs aimed at proving B3 novelty.** Current C3 remains closed as mechanism equivalence; G3–G5 superiority/novelty gates cannot pass without a specified additional mechanism/property and the accepted evidence. C1/C2 protocol definition, reproducible independent verification and C4's limited weighted-fusion privacy/resource case remain engineering/experimental contributions to substantiate. Originality or publication suitability is not established, and these do not waive proposal §5. AM21/AM22 remain explicit completion blockers. Further required service engineering or physical/privacy validation has its own purpose and must not be represented as a route that automatically establishes cache novelty.
 
+An independent re-check of the code path, the raw artifacts and the re-executed tests is recorded in [the C3 novelty audit](../docs/contribution-novelty-audit-2026-12-14.md). It confirms this disposition, adds no new evidence and changes no claim status.
+
 Reproduction:
 
 ```sh

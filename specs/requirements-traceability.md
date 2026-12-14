@@ -39,6 +39,7 @@ When implementation details are absent from the sources, distinguish a routine t
 These are user-authorized local decisions, not statements that the external client has approved revised procurement or proof scope. Do not re-ask the user to authorize them during routine implementation.
 
 - **14 December 2026, explicit user instruction:** define the exact contribution and set up a matched comparison against the strongest ordinary indexed cache, with exit criteria to prevent repeated exploratory cycles. This authorizes research definition, local comparison infrastructure and documentation, not an assertion of novelty or external-client approval. See [the governing comparison contract](contribution-and-comparison.md).
+- **14 December 2026, explicit user instruction:** independently audit the claim that the project's novelty claim is unsupported, and record the result. The audit confirms the C3 disposition from code, artifacts and re-executed tests, records that the literature limb remains unestablished rather than refuted, and records that no candidate additional verification property is currently specified. See [the C3 novelty audit](../docs/contribution-novelty-audit-2026-12-14.md). The audit adds no evidence, no novelty claim and no external-client approval; it does not change REQ-08's position beyond sharpening the wording boundary.
 
 ## Handling known mismatches
 
