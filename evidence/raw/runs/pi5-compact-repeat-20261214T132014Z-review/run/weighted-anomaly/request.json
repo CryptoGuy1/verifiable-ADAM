@@ -1,0 +1,15 @@
+{
+  "context": {
+    "event_id": "weighted-anomaly",
+    "session_id": "synthetic-session",
+    "location_id": "synthetic-room",
+    "nonce": "7524b60325822893c53179e16330f4493861dc99236f5b59feaebedfcb1bf8ce",
+    "started_at_ms": 160000
+  },
+  "now_ms": 184592,
+  "current": true,
+  "heads": {
+    "sensor-a": "87bf8ab8ccc428190ef2234ebb2b95598c4fc54f52d615c8e17d02d2be07ec5f",
+    "sensor-b": "765aaf54d3cdb585b28c2c3343996b5476ced9d4f509fb281f664b55ffacb6cb"
+  }
+}

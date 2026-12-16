@@ -1,0 +1,80 @@
+{
+  "captured_at_utc": "2026-12-14T14:14:58.096510+00:00",
+  "monotonic_seconds": 9096.616095884,
+  "hostname": "evidra",
+  "architecture": "aarch64",
+  "model": "Raspberry Pi 5 Model B Rev 1.0",
+  "is_raspberry_pi": true,
+  "i2c_device_files": [
+    "/dev/i2c-13",
+    "/dev/i2c-14"
+  ],
+  "sensor_acquisition_tested": false,
+  "services_changed": false,
+  "os": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"",
+    "stderr": ""
+  },
+  "kernel": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "Linux evidra 6.18.50+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.18.50-1+rpt1 (2026-09-11) aarch64 GNU/Linux",
+    "stderr": ""
+  },
+  "cpu": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "Architecture:                            aarch64\nCPU op-mode(s):                          32-bit, 64-bit\nByte Order:                              Little Endian\nCPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nVendor ID:                               ARM\nModel name:                              Cortex-A76\nModel:                                   1\nThread(s) per core:                      1\nCore(s) per cluster:                     4\nSocket(s):                               -\nCluster(s):                              1\nStepping:                                r4p1\nFrequency boost:                         disabled\nCPU(s) scaling MHz:                      100%\nCPU max MHz:                             2400.0000\nCPU min MHz:                             1500.0000\nBogoMIPS:                                108.00\nFlags:                                   fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm lrcpc dcpop asimddp\nL1d cache:                               256 KiB (4 instances)\nL1i cache:                               256 KiB (4 instances)\nL2 cache:                                2 MiB (4 instances)\nL3 cache:                                2 MiB (1 instance)\nNUMA node(s):                            8\nNUMA node0 CPU(s):                       0-3\nNUMA node1 CPU(s):                       0-3\nNUMA node2 CPU(s):                       0-3\nNUMA node3 CPU(s):                       0-3\nNUMA node4 CPU(s):                       0-3\nNUMA node5 CPU(s):                       0-3\nNUMA node6 CPU(s):                       0-3\nNUMA node7 CPU(s):                       0-3\nVulnerability Gather data sampling:      Not affected\nVulnerability Ghostwrite:                Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Old microcode:             Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Not affected\nVulnerability Spec rstack overflow:      Not affected\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; CSV2, BHB\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Not affected",
+    "stderr": ""
+  },
+  "memory": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "total        used        free      shared  buff/cache   available\nMem:           4.0Gi       1.9Gi       780Mi        34Mi       1.4Gi       2.1Gi\nSwap:          2.0Gi          0B       2.0Gi",
+    "stderr": ""
+  },
+  "storage": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/mmcblk0p2   29G  9.7G   18G  36% /",
+    "stderr": ""
+  },
+  "temperature": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "temp=65.9'C",
+    "stderr": ""
+  },
+  "power_thermal_flags": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "throttled=0x0",
+    "stderr": ""
+  },
+  "clock_sync": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "Timezone=Africa/Lagos\nNTPSynchronized=yes",
+    "stderr": ""
+  },
+  "rust": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "rustc 1.98.1 (48a229cea 2026-09-01)",
+    "stderr": ""
+  },
+  "cargo": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "cargo 1.98.1 (797e8a9bc 2026-08-05)",
+    "stderr": ""
+  },
+  "python": {
+    "available": true,
+    "exit_code": 0,
+    "stdout": "Python 3.13.5",
+    "stderr": ""
+  }
+}

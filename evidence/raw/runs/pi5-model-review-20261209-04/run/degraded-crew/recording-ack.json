@@ -1,0 +1,9 @@
+{
+  "payload": {
+    "sequence": 6,
+    "tip": "96c1f604fec49950988dcae19e56e7290684d0ef0071ac4f3301e0ab72582353",
+    "registry_hash": "bf4f201bd4168788fa8ec961c872c76e3f25c440e15efa3728d8a5694b59b09b",
+    "coordinator_id": "coordinator"
+  },
+  "signature": "e416dc7d1bc6e8cca205bca6a81fc07bfaab9a384500bbc52a33d101bafdbb3d2e14a6204ec2bfe124069b2cde1a159f5153dc1c11ab98edfd559b0920c4000c"
+}

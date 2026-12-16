@@ -1,0 +1,104 @@
+{
+  "kind": "synthetic-compact-decoder-pilot",
+  "run": "/home/ben/Documents/verifiable-ADAM/runs/pi5-compact-pilot-20261211-01",
+  "model_sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+  "adapter_sha256": "7efdc110e309ef59137853ec010ce1226d25c06cdebfda5bebd15e8f71e960a5",
+  "decoder_build": {
+    "status": "passed",
+    "formatting_scope": "Optional whitespace outside JSON strings only",
+    "llama_source_commit": "b1b770d90d94cad9e9ea5b993bdbc383a522fb28",
+    "schema_converter_sha256": "32e0bb0730f29906e5d46e2f2c254871e9643c958826125917bd9d325d511c19",
+    "server": "/home/ben/tools/llama.cpp/build-veri-adam-compact/bin/llama-server",
+    "server_sha256": "3ca28d96c682ac120126d0b96a6afd516b55071716337aeb8849472ee4f89a8f",
+    "runtime_files_sha256": {
+      "libggml-base.so": "0a5d86193f7c4f093605a624c60c94861fd2267d36519ab8ccbc6b3d0b7b324f",
+      "libggml-base.so.1": "0a5d86193f7c4f093605a624c60c94861fd2267d36519ab8ccbc6b3d0b7b324f",
+      "libggml-base.so.1.0.0": "0a5d86193f7c4f093605a624c60c94861fd2267d36519ab8ccbc6b3d0b7b324f",
+      "libggml-cpu.so": "1a44b9dd7bb0e97627f9f3fc57d19350189bdbd37315c64fa29aa8d8bfb24e65",
+      "libggml-cpu.so.1": "1a44b9dd7bb0e97627f9f3fc57d19350189bdbd37315c64fa29aa8d8bfb24e65",
+      "libggml-cpu.so.1.0.0": "1a44b9dd7bb0e97627f9f3fc57d19350189bdbd37315c64fa29aa8d8bfb24e65",
+      "libggml.so": "d622c0ee9fe8a5c87fb57337473808f859e5a9e3f6145a666477799f66912ab1",
+      "libggml.so.1": "d622c0ee9fe8a5c87fb57337473808f859e5a9e3f6145a666477799f66912ab1",
+      "libggml.so.1.0.0": "d622c0ee9fe8a5c87fb57337473808f859e5a9e3f6145a666477799f66912ab1",
+      "libllama-common.so": "544935badfdfea0d80f71ad34d2771eeb1b2c147312c06391e74c96680c4be6c",
+      "libllama-common.so.1": "544935badfdfea0d80f71ad34d2771eeb1b2c147312c06391e74c96680c4be6c",
+      "libllama-common.so.1.0.0": "544935badfdfea0d80f71ad34d2771eeb1b2c147312c06391e74c96680c4be6c",
+      "libllama-server-impl.so": "6c1600b3432a24647069643f805dd4ae31f9c3b5e0fd58d22521e05b87c6e709",
+      "libllama.so": "b768e493294ed57df5b6296622d82e0d18e8961af73cef1ec27c11ec0b725b51",
+      "libllama.so.1": "b768e493294ed57df5b6296622d82e0d18e8961af73cef1ec27c11ec0b725b51",
+      "libllama.so.1.0.0": "b768e493294ed57df5b6296622d82e0d18e8961af73cef1ec27c11ec0b725b51",
+      "libmtmd.so": "4aa1ce8a72f05b256fe1b1492c4e6c9f48b3d70cf52669951b1ddddd2ffdc2bc",
+      "libmtmd.so.1": "4aa1ce8a72f05b256fe1b1492c4e6c9f48b3d70cf52669951b1ddddd2ffdc2bc",
+      "libmtmd.so.1.0.0": "4aa1ce8a72f05b256fe1b1492c4e6c9f48b3d70cf52669951b1ddddd2ffdc2bc",
+      "llama-server": "3ca28d96c682ac120126d0b96a6afd516b55071716337aeb8849472ee4f89a8f"
+    },
+    "native_cases_per_mode": 25,
+    "checks": "default and compact native membership cases; three upstream regression binaries",
+    "https": "Disabled in this local-only build; model is a separately checksum-verified local file",
+    "assurance": "Source/binary hashes and local tests, not runtime attestation or Pi performance validation"
+  },
+  "server_command": [
+    "/home/ben/tools/llama.cpp/build-veri-adam-compact/bin/llama-server",
+    "-m",
+    "/home/ben/models/Qwen3-0.6B-Q4_K_M.gguf",
+    "--alias",
+    "qwen3:0.6b",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8081",
+    "--ctx-size",
+    "4096",
+    "--threads",
+    "2",
+    "--threads-batch",
+    "3",
+    "--parallel",
+    "1",
+    "--batch-size",
+    "128",
+    "--ubatch-size",
+    "128",
+    "--n-gpu-layers",
+    "0",
+    "--jinja",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\":false}",
+    "--no-context-shift",
+    "--no-ui"
+  ],
+  "decoder_environment": {
+    "VERI_ADAM_COMPACT_JSON": "1"
+  },
+  "status": "reports_produced",
+  "scope": "No history service, physical sensors or actuation; unchanged event deadline and quorum",
+  "adapter_source_sha256": {
+    "adam_reasoner.py": "7efdc110e309ef59137853ec010ce1226d25c06cdebfda5bebd15e8f71e960a5",
+    "llama_runtime.py": "9596027276e03c93ef9830b3ca59ed4b996508039a677084c75edaee12e2c045",
+    "adam_reasoner_llama.py": "71808a7b382e6a33579a2ebd94e401748bf52c31843716901cf52ca80c379f4f"
+  },
+  "agent_exit": 0,
+  "completed_response_formatting": [
+    {
+      "event": "weighted-normal",
+      "formatting_whitespace_observed": false
+    },
+    {
+      "event": "weighted-anomaly",
+      "formatting_whitespace_observed": false
+    },
+    {
+      "event": "temporal-spike",
+      "formatting_whitespace_observed": false
+    },
+    {
+      "event": "degraded-crew",
+      "formatting_whitespace_observed": false
+    },
+    {
+      "event": "missing-ballot",
+      "formatting_whitespace_observed": false
+    }
+  ],
+  "server_exit": 0
+}

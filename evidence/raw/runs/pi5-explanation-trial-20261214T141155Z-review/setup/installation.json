@@ -1,0 +1,9 @@
+{
+  "before_adapter_sha256": "7efdc110e309ef59137853ec010ce1226d25c06cdebfda5bebd15e8f71e960a5",
+  "installed_sha256": {
+    "adam_reasoner.py": "cf6d678fbbb45a4191b04b49dede53844df29262b39a1a66f2115a0d8e5950e4",
+    "explanation_consistency.py": "e01335bd532ff012ff4c7cb38c5a516abd287582100b3483e2d83d32b28f8da7"
+  },
+  "prompt_default": "baseline; arithmetic-reference requires explicit opt-in",
+  "release_policy": "unchanged; prose checker is a limited review signal"
+}

@@ -1,0 +1,159 @@
+{
+  "proposal": {
+    "payload": {
+      "protocol_version": 2,
+      "context": {
+        "event_id": "weighted-anomaly",
+        "session_id": "synthetic-session",
+        "location_id": "synthetic-room",
+        "nonce": "7524b60325822893c53179e16330f4493861dc99236f5b59feaebedfcb1bf8ce",
+        "started_at_ms": 160000
+      },
+      "coordinator_id": "coordinator",
+      "registry_hash": "3dc2bcddb6f26edb517cf2bf9c80604efec6c6ab5f3f114b5d39983d8d11120c",
+      "policy_hash": "c453d7db45b195f96e5ddc636eef7c381d733e47d0af7943ea62fb5032a4f527",
+      "calibration_hash": "b35b03d8ebc4b6f251dda37ddca9fd13a5bfa9f30ea16ba4140ccf44327b7ff1",
+      "observation_ids": [
+        "765aaf54d3cdb585b28c2c3343996b5476ced9d4f509fb281f664b55ffacb6cb",
+        "87bf8ab8ccc428190ef2234ebb2b95598c4fc54f52d615c8e17d02d2be07ec5f",
+        "fbaa66c6509a66d4c6f23254f5af6c4f97a4c13b35c38a1eff6da12c0a5682d4"
+      ],
+      "weights": [
+        {
+          "source_id": "sensor-a",
+          "units": 800000
+        },
+        {
+          "source_id": "sensor-b",
+          "units": 200000
+        }
+      ],
+      "trace_commitment": "64912b193c0a123d137a9a594d325dc47f068beed13bc338a2872bfdaa1f8f9b",
+      "selected_reasoner_commitment": "e8f51a4b3f492be71d2064ec1bed1e3a33c790d006dd1e4ff3fd0095a5432b09",
+      "eligible_roles": [
+        "sensor",
+        "aggregator",
+        "decision"
+      ],
+      "quorum_rule": "adam-fixed-eligible-strict-majority/v1",
+      "quorum": 2,
+      "fusion_classification": "ANOMALY",
+      "selected": {
+        "classification": "ANOMALY",
+        "confidence": 0.6,
+        "severity": "LOW",
+        "recommended_action": "ContinueMonitoring",
+        "requires_human_review": true
+      },
+      "final_decision": {
+        "classification": "ANOMALY",
+        "confidence": 0.6,
+        "severity": "LOW",
+        "recommended_action": "ContinueMonitoring",
+        "requires_human_review": true
+      },
+      "degraded": false,
+      "governance_accepted": true,
+      "governance_reasons": [],
+      "stage_status": "approved_awaiting_recording",
+      "completed_at_ms": 184585,
+      "deadline_ms": 190000,
+      "proof_statement": "weighted-fusion-two-committed-co2/v1"
+    },
+    "signature": "067de07d51258d1aab90968e7044833826dc46f5506b268cf1e32cbccbdb6814873c46682176cb6cd17f80efd1831c626f546b36666083e20c71a37485f2830b"
+  },
+  "observations": [
+    {
+      "payload": {
+        "context": {
+          "event_id": "weighted-anomaly",
+          "session_id": "synthetic-session",
+          "location_id": "synthetic-room",
+          "nonce": "7524b60325822893c53179e16330f4493861dc99236f5b59feaebedfcb1bf8ce",
+          "started_at_ms": 160000
+        },
+        "source_id": "sensor-a",
+        "purpose": "fusion",
+        "ordinal": 0,
+        "sequence": 160001,
+        "captured_at_ms": 160000,
+        "data_kind": "synthetic",
+        "calibration_hash": "b35b03d8ebc4b6f251dda37ddca9fd13a5bfa9f30ea16ba4140ccf44327b7ff1",
+        "commitment_scheme": "ristretto255-pedersen-bulletproofs5/v1",
+        "commitment": "3a4031053c142d71d185ac41ba545165c818bb22c0e6e6862600e60d02a82d78"
+      },
+      "signature": "6c59de319611c3d80bbc315d6982da9e94fa3c5eec0d3ee0d8b10cacfece07bee509cfdda7b59c1ec30a354024fc13850c19cb65aaaa4aad98fc94d65cd3150e"
+    },
+    {
+      "payload": {
+        "context": {
+          "event_id": "weighted-anomaly",
+          "session_id": "synthetic-session",
+          "location_id": "synthetic-room",
+          "nonce": "7524b60325822893c53179e16330f4493861dc99236f5b59feaebedfcb1bf8ce",
+          "started_at_ms": 160000
+        },
+        "source_id": "sensor-b",
+        "purpose": "fusion",
+        "ordinal": 1,
+        "sequence": 160001,
+        "captured_at_ms": 160000,
+        "data_kind": "synthetic",
+        "calibration_hash": "b35b03d8ebc4b6f251dda37ddca9fd13a5bfa9f30ea16ba4140ccf44327b7ff1",
+        "commitment_scheme": "ristretto255-pedersen-bulletproofs5/v1",
+        "commitment": "cac7a92cd7a76a0f4f6f0f95aac5d49e1bcb8eaedd2063f8adc580e80dcfff0b"
+      },
+      "signature": "08f1304a9f940770fefb896cdf3ba5cee239b7012b09aa4b931066d4f6a96c5bb069c758b70d5b7c42e385b3c3df267c85db10e49f0f00830ca44eb00f9d1201"
+    },
+    {
+      "payload": {
+        "context": {
+          "event_id": "weighted-anomaly",
+          "session_id": "synthetic-session",
+          "location_id": "synthetic-room",
+          "nonce": "7524b60325822893c53179e16330f4493861dc99236f5b59feaebedfcb1bf8ce",
+          "started_at_ms": 160000
+        },
+        "source_id": "sensor-a",
+        "purpose": "temporal_baseline",
+        "ordinal": 2,
+        "sequence": null,
+        "captured_at_ms": 100000,
+        "data_kind": "historical_baseline",
+        "calibration_hash": "b35b03d8ebc4b6f251dda37ddca9fd13a5bfa9f30ea16ba4140ccf44327b7ff1",
+        "commitment_scheme": "ristretto255-pedersen-bulletproofs5/v1",
+        "commitment": "5eed4172f2b3fa37db3e937d72b4d382d18c97bbe456703a0983c89814d63269"
+      },
+      "signature": "6eb5d66111d88ba8d28573f2f2a1c3200cfebfa94c07310dffddfa8a0683dacd96934bc1db47dc9d65ff8afad87c940bf9bd564a3ac4ab902bbb2adee9b1e002"
+    }
+  ],
+  "ballots": [
+    {
+      "payload": {
+        "proposal_id": "3ee7a70f6cd0bd258b4f9682ad236f8464b002dea44ef497e9106dab3b97d010",
+        "voter_id": "sensor-role",
+        "role": "sensor",
+        "classification": "ANOMALY"
+      },
+      "signature": "252356affe34c7b6c55f9789832ae3baee0c65d8f224216846e7d1f4c303b9d685d8616c08a1df5d4615516ec346e6764df75bb8b82de0571ea2da5a06fbae0c"
+    },
+    {
+      "payload": {
+        "proposal_id": "3ee7a70f6cd0bd258b4f9682ad236f8464b002dea44ef497e9106dab3b97d010",
+        "voter_id": "aggregator-role",
+        "role": "aggregator",
+        "classification": "ANOMALY"
+      },
+      "signature": "b44beb67beba098f31cf7b887463a601a4522be74dd328d89ef7b62cb1cbf12b0b32c1fe5c4aff23736132a134b4c552097dc1a15bca34d57c048f597408fb09"
+    },
+    {
+      "payload": {
+        "proposal_id": "3ee7a70f6cd0bd258b4f9682ad236f8464b002dea44ef497e9106dab3b97d010",
+        "voter_id": "decision-role",
+        "role": "decision",
+        "classification": "ANOMALY"
+      },
+      "signature": "e8f89b4d2511ff647ac1fd965fcda1ac41067939a3f192d5ef86350cda94807373879ab5068767e6e092b3114c7bb023252a3f279d0da3e460c828f78d07d704"
+    }
+  ]
+}

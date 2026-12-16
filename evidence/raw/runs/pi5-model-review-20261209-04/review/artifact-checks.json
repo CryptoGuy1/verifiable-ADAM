@@ -1,0 +1,73 @@
+{
+  "checks": [
+    {
+      "check": "temporal-spike/disclosed",
+      "passed": true,
+      "exit": 0,
+      "report": {
+        "outcome": "verified_current_awaiting_recording",
+        "reason": "independent public-disclosure checks passed; durable recording/release not implemented",
+        "signatures_verified": 7,
+        "fusion_classification": "NORMAL",
+        "crew_classification": "NORMAL",
+        "private_proof_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "check": "temporal-spike/private",
+      "passed": true,
+      "exit": 0,
+      "report": {
+        "accepted": true,
+        "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+        "private_fusion_verified": true,
+        "authenticated_crew_classification": "NORMAL",
+        "full_decision_processing_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "check": "audit",
+      "passed": true,
+      "exit": 0,
+      "report": {
+        "checkpoint": {
+          "payload": {
+            "coordinator_id": "coordinator",
+            "registry_hash": "bf4f201bd4168788fa8ec961c872c76e3f25c440e15efa3728d8a5694b59b09b",
+            "sequence": 8,
+            "tip": "28b8e106e596a550632ffa90ce758e1e666435a595fe2f21a5e906ece10c1b8e"
+          },
+          "signature": "879cd52c7996488ab20e4ddce70e40e0448c5a1fb640198066d3f82b6d76c5d4dc394f8426fc74178941fb68556ea3196744fab1edef3687da2370ef1d56b70b"
+        },
+        "independent_pin_supplied": true,
+        "rollback_protection": "requires an independently retained latest checkpoint",
+        "verified": true
+      },
+      "stderr": ""
+    },
+    {
+      "check": "temporal-spike/authorization",
+      "passed": true,
+      "exit": 0,
+      "report": {
+        "authorization_history_verified": true,
+        "currentness_verified": false,
+        "full_decision_processing_verified": false
+      },
+      "stderr": ""
+    }
+  ],
+  "all_checks_passed": true,
+  "actual_authorization_receipts": 1,
+  "formatting_instruction_followed": false,
+  "numerical_explanation_consistent": false,
+  "limits": [
+    "Model prose truth and complete private processing are not established by these checks.",
+    "Trust/checkpoint are supplied baseline inputs, not proof of protected independent custody.",
+    "One exploratory run cannot establish a causal prompt performance comparison."
+  ]
+}

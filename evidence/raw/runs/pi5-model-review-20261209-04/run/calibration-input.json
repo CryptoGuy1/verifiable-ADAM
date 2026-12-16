@@ -1,0 +1,4017 @@
+{
+  "version": 1,
+  "provenance": "Synthetic paired reference fixture; not SCD40 calibration or historical methane calibration.",
+  "synthetic": true,
+  "series": [
+    {
+      "source_id": "sensor-a",
+      "pairs": [
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 598,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 649,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 751,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 802,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 848,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 899,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1001,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1052,
+          "reference_ppm": 1050
+        }
+      ]
+    },
+    {
+      "source_id": "sensor-b",
+      "pairs": [
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        },
+        {
+          "sensor_ppm": 596,
+          "reference_ppm": 600
+        },
+        {
+          "sensor_ppm": 648,
+          "reference_ppm": 650
+        },
+        {
+          "sensor_ppm": 700,
+          "reference_ppm": 700
+        },
+        {
+          "sensor_ppm": 752,
+          "reference_ppm": 750
+        },
+        {
+          "sensor_ppm": 804,
+          "reference_ppm": 800
+        },
+        {
+          "sensor_ppm": 846,
+          "reference_ppm": 850
+        },
+        {
+          "sensor_ppm": 898,
+          "reference_ppm": 900
+        },
+        {
+          "sensor_ppm": 950,
+          "reference_ppm": 950
+        },
+        {
+          "sensor_ppm": 1002,
+          "reference_ppm": 1000
+        },
+        {
+          "sensor_ppm": 1054,
+          "reference_ppm": 1050
+        }
+      ]
+    }
+  ]
+}

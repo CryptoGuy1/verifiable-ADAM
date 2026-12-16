@@ -1,0 +1,191 @@
+{
+  "checks": [
+    {
+      "name": "weighted-normal/disclosed",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "outcome": "verified_current_awaiting_recording",
+        "reason": "independent public-disclosure checks passed; durable recording/release not implemented",
+        "signatures_verified": 6,
+        "fusion_classification": "NORMAL",
+        "crew_classification": "NORMAL",
+        "private_proof_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "weighted-normal/private-at-saved-replay-request",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "accepted": true,
+        "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+        "private_fusion_verified": true,
+        "authenticated_crew_classification": "NORMAL",
+        "full_decision_processing_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "weighted-anomaly/disclosed",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "outcome": "verified_current_awaiting_recording",
+        "reason": "independent public-disclosure checks passed; durable recording/release not implemented",
+        "signatures_verified": 7,
+        "fusion_classification": "ANOMALY",
+        "crew_classification": "ANOMALY",
+        "private_proof_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "weighted-anomaly/private-at-saved-replay-request",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "accepted": true,
+        "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+        "private_fusion_verified": true,
+        "authenticated_crew_classification": "ANOMALY",
+        "full_decision_processing_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "temporal-spike/disclosed",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "outcome": "verified_current_awaiting_recording",
+        "reason": "independent public-disclosure checks passed; durable recording/release not implemented",
+        "signatures_verified": 7,
+        "fusion_classification": "NORMAL",
+        "crew_classification": "NORMAL",
+        "private_proof_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "temporal-spike/private-at-saved-replay-request",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "accepted": true,
+        "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+        "private_fusion_verified": true,
+        "authenticated_crew_classification": "NORMAL",
+        "full_decision_processing_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "missing-ballot/disclosed",
+      "exit": 1,
+      "passed": true,
+      "report": {
+        "outcome": "unconfirmed",
+        "reason": "unconfirmed: fixed eligible quorum not reached",
+        "signatures_verified": 9,
+        "fusion_classification": null,
+        "crew_classification": null,
+        "private_proof_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "missing-ballot/private-at-saved-replay-request",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "accepted": true,
+        "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+        "private_fusion_verified": true,
+        "authenticated_crew_classification": null,
+        "full_decision_processing_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "name": "audit",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "checkpoint": {
+          "payload": {
+            "coordinator_id": "coordinator",
+            "registry_hash": "bdc901cf29b69095a55f4f66a89f12485add53222ba758be97d2166c2f061163",
+            "sequence": 13,
+            "tip": "46a4f061628b54ec70e324717a524756fc9fb7baa8adabeab7881a12d666b6a1"
+          },
+          "signature": "4fbe68378cea71ee8337b66a4dc34254f8b75384a2344e5f3b188dd8811661dc4749126e5740c1232390cffc544658613f1fdc075fe5907bf2a4965655464707"
+        },
+        "independent_pin_supplied": true,
+        "rollback_protection": "requires an independently retained latest checkpoint",
+        "verified": true
+      },
+      "stderr": ""
+    },
+    {
+      "name": "temporal-spike/authorization",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "authorization_history_verified": true,
+        "currentness_verified": false,
+        "full_decision_processing_verified": false
+      },
+      "stderr": ""
+    }
+  ],
+  "all_expected_checks_passed": true,
+  "runtime_private_verification": {
+    "weighted-normal": {
+      "accepted": false,
+      "reason": "private support expired or replaced",
+      "private_fusion_verified": false,
+      "authenticated_crew_classification": null,
+      "full_decision_processing_verified": false,
+      "action_released": false
+    },
+    "weighted-anomaly": {
+      "accepted": true,
+      "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+      "private_fusion_verified": true,
+      "authenticated_crew_classification": "ANOMALY",
+      "full_decision_processing_verified": false,
+      "action_released": false
+    },
+    "temporal-spike": {
+      "accepted": true,
+      "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+      "private_fusion_verified": true,
+      "authenticated_crew_classification": "NORMAL",
+      "full_decision_processing_verified": false,
+      "action_released": false
+    },
+    "missing-ballot": {
+      "accepted": true,
+      "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+      "private_fusion_verified": true,
+      "authenticated_crew_classification": null,
+      "full_decision_processing_verified": false,
+      "action_released": false
+    }
+  },
+  "limits": [
+    "The saved request.json is the earlier public/disclosed request; runtime private checking advances now_ms by proof generation time. Normal-case replay acceptance at that earlier time does NOT reverse the actual expired private report or authorize release.",
+    "Trust and checkpoint are operator-supplied baseline inputs, not evidence of protected independent pin custody.",
+    "Numerical model explanations contain observed errors despite syntactic/schema and cryptographic validity."
+  ]
+}

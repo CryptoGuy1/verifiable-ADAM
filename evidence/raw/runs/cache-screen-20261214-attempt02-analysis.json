@@ -1,0 +1,3733 @@
+{
+  "screen": "runs/cache-screen-20261214-attempt02",
+  "original_all_passed": false,
+  "cache_matrix_passed": true,
+  "local_acceptance_passed": true,
+  "original_publication_passed": false,
+  "cell_count": 324,
+  "candidates": {
+    "current_b3_equals_ordinary_indexed": {
+      "total_ns": 17946040860,
+      "faster_cells": 0,
+      "slower_cells": 0,
+      "full_checks": 21192,
+      "signatures_verified": 127152,
+      "positive_signature_hits": 0,
+      "signature_hash_bytes": 0,
+      "expiry_scans": 93384,
+      "expiry_queue_pops": 0,
+      "worst_adverse": {
+        "ratio": 1.0,
+        "cell": 0,
+        "claims": 1,
+        "unrelated_heads": 0,
+        "fraction": 0.0,
+        "queries": 100,
+        "updates": 1,
+        "capacity": "zero"
+      },
+      "peak_signature_entries": 0,
+      "declared_mix_ns_excluding_admission": 8230384353,
+      "median_cell_ratio": 1.0,
+      "best_cell_ratio": 1.0,
+      "worst_cell_ratio": 1.0
+    },
+    "ordinary_minimum_expiry": {
+      "total_ns": 17929126931,
+      "faster_cells": 176,
+      "slower_cells": 148,
+      "full_checks": 21192,
+      "signatures_verified": 127152,
+      "positive_signature_hits": 0,
+      "signature_hash_bytes": 0,
+      "expiry_scans": 93384,
+      "expiry_queue_pops": 0,
+      "worst_adverse": {
+        "ratio": 1.2456701633139067,
+        "cell": 215,
+        "claims": 16,
+        "unrelated_heads": 4096,
+        "fraction": 1.0,
+        "queries": 1,
+        "updates": 100,
+        "capacity": "half"
+      },
+      "peak_signature_entries": 0,
+      "declared_mix_ns_excluding_admission": 8258237394,
+      "median_cell_ratio": 0.999681340217526,
+      "best_cell_ratio": 0.7625296611608828,
+      "worst_cell_ratio": 1.2456701633139067
+    },
+    "ordinary_scheduled_expiry": {
+      "total_ns": 17950835831,
+      "faster_cells": 168,
+      "slower_cells": 156,
+      "full_checks": 21192,
+      "signatures_verified": 127152,
+      "positive_signature_hits": 0,
+      "signature_hash_bytes": 0,
+      "expiry_scans": 0,
+      "expiry_queue_pops": 0,
+      "worst_adverse": {
+        "ratio": 1.2221535370791927,
+        "cell": 214,
+        "claims": 16,
+        "unrelated_heads": 4096,
+        "fraction": 1.0,
+        "queries": 1,
+        "updates": 100,
+        "capacity": "working-set"
+      },
+      "peak_signature_entries": 0,
+      "declared_mix_ns_excluding_admission": 8251555983,
+      "median_cell_ratio": 0.9999488703474279,
+      "best_cell_ratio": 0.8193070264063024,
+      "worst_cell_ratio": 1.2221535370791927
+    },
+    "ordinary_positive_signatures": {
+      "total_ns": 18073431281,
+      "faster_cells": 68,
+      "slower_cells": 256,
+      "full_checks": 21192,
+      "signatures_verified": 63720,
+      "positive_signature_hits": 63432,
+      "signature_hash_bytes": 743394168,
+      "expiry_scans": 93384,
+      "expiry_queue_pops": 0,
+      "worst_adverse": {
+        "ratio": 1.187860268371812,
+        "cell": 18,
+        "claims": 1,
+        "unrelated_heads": 0,
+        "fraction": 0.01,
+        "queries": 1,
+        "updates": 1,
+        "capacity": "working-set"
+      },
+      "peak_signature_entries": 516,
+      "declared_mix_ns_excluding_admission": 7563703366,
+      "median_cell_ratio": 1.050512441794214,
+      "best_cell_ratio": 0.7888384563274067,
+      "worst_cell_ratio": 1.187860268371812
+    },
+    "ordinary_scheduled_and_signatures": {
+      "total_ns": 18110029110,
+      "faster_cells": 68,
+      "slower_cells": 256,
+      "full_checks": 21192,
+      "signatures_verified": 63720,
+      "positive_signature_hits": 63432,
+      "signature_hash_bytes": 743394168,
+      "expiry_scans": 0,
+      "expiry_queue_pops": 0,
+      "worst_adverse": {
+        "ratio": 1.3431377814715832,
+        "cell": 215,
+        "claims": 16,
+        "unrelated_heads": 4096,
+        "fraction": 1.0,
+        "queries": 1,
+        "updates": 100,
+        "capacity": "half"
+      },
+      "peak_signature_entries": 516,
+      "declared_mix_ns_excluding_admission": 7586059506,
+      "median_cell_ratio": 1.0490301069072407,
+      "best_cell_ratio": 0.7885111452743293,
+      "worst_cell_ratio": 1.3431377814715832
+    }
+  },
+  "cells": [
+    {
+      "cell": 0,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 57882747,
+        "ordinary_minimum_expiry": 58010463,
+        "ordinary_scheduled_expiry": 57862711,
+        "ordinary_positive_signatures": 46298083,
+        "ordinary_scheduled_and_signatures": 46223001
+      }
+    },
+    {
+      "cell": 1,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 8551341,
+        "ordinary_minimum_expiry": 8553871,
+        "ordinary_scheduled_expiry": 8548627,
+        "ordinary_positive_signatures": 8680455,
+        "ordinary_scheduled_and_signatures": 8693626
+      }
+    },
+    {
+      "cell": 2,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 8616004,
+        "ordinary_minimum_expiry": 8606420,
+        "ordinary_scheduled_expiry": 8618085,
+        "ordinary_positive_signatures": 8744459,
+        "ordinary_scheduled_and_signatures": 8755416
+      }
+    },
+    {
+      "cell": 3,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 8562088,
+        "ordinary_minimum_expiry": 8559367,
+        "ordinary_scheduled_expiry": 8557798,
+        "ordinary_positive_signatures": 8699127,
+        "ordinary_scheduled_and_signatures": 8684122
+      }
+    },
+    {
+      "cell": 4,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 1172334,
+        "ordinary_minimum_expiry": 1172083,
+        "ordinary_scheduled_expiry": 1169417,
+        "ordinary_positive_signatures": 1181749,
+        "ordinary_scheduled_and_signatures": 1181583
+      }
+    },
+    {
+      "cell": 5,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 721582,
+        "ordinary_minimum_expiry": 712708,
+        "ordinary_scheduled_expiry": 711792,
+        "ordinary_positive_signatures": 841874,
+        "ordinary_scheduled_and_signatures": 840207
+      }
+    },
+    {
+      "cell": 6,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 710167,
+        "ordinary_minimum_expiry": 710041,
+        "ordinary_scheduled_expiry": 711792,
+        "ordinary_positive_signatures": 839833,
+        "ordinary_scheduled_and_signatures": 843251
+      }
+    },
+    {
+      "cell": 7,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 711333,
+        "ordinary_minimum_expiry": 709333,
+        "ordinary_scheduled_expiry": 710541,
+        "ordinary_positive_signatures": 844000,
+        "ordinary_scheduled_and_signatures": 846791
+      }
+    },
+    {
+      "cell": 8,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 3097669,
+        "ordinary_minimum_expiry": 3073661,
+        "ordinary_scheduled_expiry": 3085587,
+        "ordinary_positive_signatures": 3088000,
+        "ordinary_scheduled_and_signatures": 3092459
+      }
+    },
+    {
+      "cell": 9,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2622877,
+        "ordinary_minimum_expiry": 2625791,
+        "ordinary_scheduled_expiry": 2628461,
+        "ordinary_positive_signatures": 2764628,
+        "ordinary_scheduled_and_signatures": 2750788
+      }
+    },
+    {
+      "cell": 10,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2623714,
+        "ordinary_minimum_expiry": 2623748,
+        "ordinary_scheduled_expiry": 2629541,
+        "ordinary_positive_signatures": 2757659,
+        "ordinary_scheduled_and_signatures": 2751666
+      }
+    },
+    {
+      "cell": 11,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2623621,
+        "ordinary_minimum_expiry": 2627461,
+        "ordinary_scheduled_expiry": 2626541,
+        "ordinary_positive_signatures": 2760542,
+        "ordinary_scheduled_and_signatures": 2753129
+      }
+    },
+    {
+      "cell": 12,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 54204666,
+        "ordinary_minimum_expiry": 54224118,
+        "ordinary_scheduled_expiry": 54129583,
+        "ordinary_positive_signatures": 42834870,
+        "ordinary_scheduled_and_signatures": 42757787
+      }
+    },
+    {
+      "cell": 13,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7606912,
+        "ordinary_minimum_expiry": 7606084,
+        "ordinary_scheduled_expiry": 7605834,
+        "ordinary_positive_signatures": 7738755,
+        "ordinary_scheduled_and_signatures": 7731499
+      }
+    },
+    {
+      "cell": 14,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7572585,
+        "ordinary_minimum_expiry": 7561167,
+        "ordinary_scheduled_expiry": 7564000,
+        "ordinary_positive_signatures": 7697916,
+        "ordinary_scheduled_and_signatures": 7715585
+      }
+    },
+    {
+      "cell": 15,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7586505,
+        "ordinary_minimum_expiry": 7602789,
+        "ordinary_scheduled_expiry": 7593662,
+        "ordinary_positive_signatures": 7719074,
+        "ordinary_scheduled_and_signatures": 7718790
+      }
+    },
+    {
+      "cell": 16,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 1144458,
+        "ordinary_minimum_expiry": 1146708,
+        "ordinary_scheduled_expiry": 1146708,
+        "ordinary_positive_signatures": 1158834,
+        "ordinary_scheduled_and_signatures": 1157791
+      }
+    },
+    {
+      "cell": 17,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 703166,
+        "ordinary_minimum_expiry": 698708,
+        "ordinary_scheduled_expiry": 700417,
+        "ordinary_positive_signatures": 830251,
+        "ordinary_scheduled_and_signatures": 829542
+      }
+    },
+    {
+      "cell": 18,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 699999,
+        "ordinary_minimum_expiry": 699708,
+        "ordinary_scheduled_expiry": 698834,
+        "ordinary_positive_signatures": 831501,
+        "ordinary_scheduled_and_signatures": 830834
+      }
+    },
+    {
+      "cell": 19,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 700499,
+        "ordinary_minimum_expiry": 699334,
+        "ordinary_scheduled_expiry": 699624,
+        "ordinary_positive_signatures": 828667,
+        "ordinary_scheduled_and_signatures": 828459
+      }
+    },
+    {
+      "cell": 20,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 3065084,
+        "ordinary_minimum_expiry": 3052460,
+        "ordinary_scheduled_expiry": 3055501,
+        "ordinary_positive_signatures": 3063755,
+        "ordinary_scheduled_and_signatures": 3063293
+      }
+    },
+    {
+      "cell": 21,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2608838,
+        "ordinary_minimum_expiry": 2609671,
+        "ordinary_scheduled_expiry": 2613126,
+        "ordinary_positive_signatures": 2739210,
+        "ordinary_scheduled_and_signatures": 2735916
+      }
+    },
+    {
+      "cell": 22,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2624917,
+        "ordinary_minimum_expiry": 2604046,
+        "ordinary_scheduled_expiry": 2605540,
+        "ordinary_positive_signatures": 2741580,
+        "ordinary_scheduled_and_signatures": 2744297
+      }
+    },
+    {
+      "cell": 23,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2615036,
+        "ordinary_minimum_expiry": 2603669,
+        "ordinary_scheduled_expiry": 2603709,
+        "ordinary_positive_signatures": 2732911,
+        "ordinary_scheduled_and_signatures": 2745706
+      }
+    },
+    {
+      "cell": 24,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 54140749,
+        "ordinary_minimum_expiry": 54099964,
+        "ordinary_scheduled_expiry": 54195585,
+        "ordinary_positive_signatures": 42762205,
+        "ordinary_scheduled_and_signatures": 42690584
+      }
+    },
+    {
+      "cell": 25,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7544543,
+        "ordinary_minimum_expiry": 7543671,
+        "ordinary_scheduled_expiry": 7530452,
+        "ordinary_positive_signatures": 7660129,
+        "ordinary_scheduled_and_signatures": 7663295
+      }
+    },
+    {
+      "cell": 26,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7603744,
+        "ordinary_minimum_expiry": 7589542,
+        "ordinary_scheduled_expiry": 7634044,
+        "ordinary_positive_signatures": 7738749,
+        "ordinary_scheduled_and_signatures": 7729834
+      }
+    },
+    {
+      "cell": 27,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7638339,
+        "ordinary_minimum_expiry": 7688044,
+        "ordinary_scheduled_expiry": 7645046,
+        "ordinary_positive_signatures": 7781670,
+        "ordinary_scheduled_and_signatures": 7834622
+      }
+    },
+    {
+      "cell": 28,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 1150126,
+        "ordinary_minimum_expiry": 1149291,
+        "ordinary_scheduled_expiry": 1150625,
+        "ordinary_positive_signatures": 1162041,
+        "ordinary_scheduled_and_signatures": 1163376
+      }
+    },
+    {
+      "cell": 29,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 704083,
+        "ordinary_minimum_expiry": 702626,
+        "ordinary_scheduled_expiry": 704793,
+        "ordinary_positive_signatures": 830458,
+        "ordinary_scheduled_and_signatures": 830917
+      }
+    },
+    {
+      "cell": 30,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 702666,
+        "ordinary_minimum_expiry": 706749,
+        "ordinary_scheduled_expiry": 703125,
+        "ordinary_positive_signatures": 834584,
+        "ordinary_scheduled_and_signatures": 831333
+      }
+    },
+    {
+      "cell": 31,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 700041,
+        "ordinary_minimum_expiry": 703041,
+        "ordinary_scheduled_expiry": 702583,
+        "ordinary_positive_signatures": 830375,
+        "ordinary_scheduled_and_signatures": 831542
+      }
+    },
+    {
+      "cell": 32,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 3062046,
+        "ordinary_minimum_expiry": 3064546,
+        "ordinary_scheduled_expiry": 3052750,
+        "ordinary_positive_signatures": 3065999,
+        "ordinary_scheduled_and_signatures": 3067162
+      }
+    },
+    {
+      "cell": 33,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2612911,
+        "ordinary_minimum_expiry": 2632752,
+        "ordinary_scheduled_expiry": 2607833,
+        "ordinary_positive_signatures": 2736249,
+        "ordinary_scheduled_and_signatures": 2738404
+      }
+    },
+    {
+      "cell": 34,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2607501,
+        "ordinary_minimum_expiry": 2617375,
+        "ordinary_scheduled_expiry": 2607537,
+        "ordinary_positive_signatures": 2736166,
+        "ordinary_scheduled_and_signatures": 2737828
+      }
+    },
+    {
+      "cell": 35,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2607039,
+        "ordinary_minimum_expiry": 2607503,
+        "ordinary_scheduled_expiry": 2609660,
+        "ordinary_positive_signatures": 2740583,
+        "ordinary_scheduled_and_signatures": 2735547
+      }
+    },
+    {
+      "cell": 36,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 57428463,
+        "ordinary_minimum_expiry": 57457875,
+        "ordinary_scheduled_expiry": 57485332,
+        "ordinary_positive_signatures": 45782413,
+        "ordinary_scheduled_and_signatures": 45798707
+      }
+    },
+    {
+      "cell": 37,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 8730996,
+        "ordinary_minimum_expiry": 8732374,
+        "ordinary_scheduled_expiry": 8723333,
+        "ordinary_positive_signatures": 8869118,
+        "ordinary_scheduled_and_signatures": 8871627
+      }
+    },
+    {
+      "cell": 38,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 8748290,
+        "ordinary_minimum_expiry": 8771080,
+        "ordinary_scheduled_expiry": 8734071,
+        "ordinary_positive_signatures": 8862082,
+        "ordinary_scheduled_and_signatures": 8886373
+      }
+    },
+    {
+      "cell": 39,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 8730877,
+        "ordinary_minimum_expiry": 8737322,
+        "ordinary_scheduled_expiry": 8725826,
+        "ordinary_positive_signatures": 8855372,
+        "ordinary_scheduled_and_signatures": 8865583
+      }
+    },
+    {
+      "cell": 40,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 1215875,
+        "ordinary_minimum_expiry": 1222791,
+        "ordinary_scheduled_expiry": 1219584,
+        "ordinary_positive_signatures": 1240500,
+        "ordinary_scheduled_and_signatures": 1226375
+      }
+    },
+    {
+      "cell": 41,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 754750,
+        "ordinary_minimum_expiry": 755751,
+        "ordinary_scheduled_expiry": 767416,
+        "ordinary_positive_signatures": 889166,
+        "ordinary_scheduled_and_signatures": 889415
+      }
+    },
+    {
+      "cell": 42,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 760459,
+        "ordinary_minimum_expiry": 754167,
+        "ordinary_scheduled_expiry": 754707,
+        "ordinary_positive_signatures": 892041,
+        "ordinary_scheduled_and_signatures": 894166
+      }
+    },
+    {
+      "cell": 43,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 759584,
+        "ordinary_minimum_expiry": 762294,
+        "ordinary_scheduled_expiry": 757457,
+        "ordinary_positive_signatures": 884584,
+        "ordinary_scheduled_and_signatures": 896501
+      }
+    },
+    {
+      "cell": 44,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5739293,
+        "ordinary_minimum_expiry": 5742870,
+        "ordinary_scheduled_expiry": 5766749,
+        "ordinary_positive_signatures": 5741122,
+        "ordinary_scheduled_and_signatures": 5744999
+      }
+    },
+    {
+      "cell": 45,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5301864,
+        "ordinary_minimum_expiry": 5328918,
+        "ordinary_scheduled_expiry": 5337632,
+        "ordinary_positive_signatures": 5464415,
+        "ordinary_scheduled_and_signatures": 5468293
+      }
+    },
+    {
+      "cell": 46,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5283700,
+        "ordinary_minimum_expiry": 5287003,
+        "ordinary_scheduled_expiry": 5289331,
+        "ordinary_positive_signatures": 5426046,
+        "ordinary_scheduled_and_signatures": 5421546
+      }
+    },
+    {
+      "cell": 47,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5291290,
+        "ordinary_minimum_expiry": 5274167,
+        "ordinary_scheduled_expiry": 5298912,
+        "ordinary_positive_signatures": 5414203,
+        "ordinary_scheduled_and_signatures": 5407500
+      }
+    },
+    {
+      "cell": 48,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 55019128,
+        "ordinary_minimum_expiry": 55051536,
+        "ordinary_scheduled_expiry": 55037747,
+        "ordinary_positive_signatures": 43401204,
+        "ordinary_scheduled_and_signatures": 43385911
+      }
+    },
+    {
+      "cell": 49,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7677001,
+        "ordinary_minimum_expiry": 7679626,
+        "ordinary_scheduled_expiry": 7704327,
+        "ordinary_positive_signatures": 7801921,
+        "ordinary_scheduled_and_signatures": 7817540
+      }
+    },
+    {
+      "cell": 50,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7677248,
+        "ordinary_minimum_expiry": 7678826,
+        "ordinary_scheduled_expiry": 7686208,
+        "ordinary_positive_signatures": 7817627,
+        "ordinary_scheduled_and_signatures": 7798750
+      }
+    },
+    {
+      "cell": 51,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7666705,
+        "ordinary_minimum_expiry": 7702370,
+        "ordinary_scheduled_expiry": 7674047,
+        "ordinary_positive_signatures": 7798207,
+        "ordinary_scheduled_and_signatures": 7795161
+      }
+    },
+    {
+      "cell": 52,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 1199875,
+        "ordinary_minimum_expiry": 1191209,
+        "ordinary_scheduled_expiry": 1192250,
+        "ordinary_positive_signatures": 1211666,
+        "ordinary_scheduled_and_signatures": 1206959
+      }
+    },
+    {
+      "cell": 53,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 748793,
+        "ordinary_minimum_expiry": 748918,
+        "ordinary_scheduled_expiry": 744501,
+        "ordinary_positive_signatures": 874291,
+        "ordinary_scheduled_and_signatures": 880459
+      }
+    },
+    {
+      "cell": 54,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 757333,
+        "ordinary_minimum_expiry": 749582,
+        "ordinary_scheduled_expiry": 750042,
+        "ordinary_positive_signatures": 875418,
+        "ordinary_scheduled_and_signatures": 874709
+      }
+    },
+    {
+      "cell": 55,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 745332,
+        "ordinary_minimum_expiry": 755667,
+        "ordinary_scheduled_expiry": 749209,
+        "ordinary_positive_signatures": 879459,
+        "ordinary_scheduled_and_signatures": 872833
+      }
+    },
+    {
+      "cell": 56,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5718418,
+        "ordinary_minimum_expiry": 5719289,
+        "ordinary_scheduled_expiry": 5748741,
+        "ordinary_positive_signatures": 5748703,
+        "ordinary_scheduled_and_signatures": 5726961
+      }
+    },
+    {
+      "cell": 57,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5291711,
+        "ordinary_minimum_expiry": 5282289,
+        "ordinary_scheduled_expiry": 5283792,
+        "ordinary_positive_signatures": 5420284,
+        "ordinary_scheduled_and_signatures": 5429005
+      }
+    },
+    {
+      "cell": 58,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5273032,
+        "ordinary_minimum_expiry": 5271292,
+        "ordinary_scheduled_expiry": 5262541,
+        "ordinary_positive_signatures": 5398001,
+        "ordinary_scheduled_and_signatures": 5429494
+      }
+    },
+    {
+      "cell": 59,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5306788,
+        "ordinary_minimum_expiry": 5278794,
+        "ordinary_scheduled_expiry": 5272125,
+        "ordinary_positive_signatures": 5401506,
+        "ordinary_scheduled_and_signatures": 5395546
+      }
+    },
+    {
+      "cell": 60,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 54828376,
+        "ordinary_minimum_expiry": 54918829,
+        "ordinary_scheduled_expiry": 54916375,
+        "ordinary_positive_signatures": 43271869,
+        "ordinary_scheduled_and_signatures": 43258541
+      }
+    },
+    {
+      "cell": 61,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7615751,
+        "ordinary_minimum_expiry": 7596666,
+        "ordinary_scheduled_expiry": 7605793,
+        "ordinary_positive_signatures": 7721961,
+        "ordinary_scheduled_and_signatures": 7725837
+      }
+    },
+    {
+      "cell": 62,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7641422,
+        "ordinary_minimum_expiry": 7630171,
+        "ordinary_scheduled_expiry": 7637294,
+        "ordinary_positive_signatures": 7768744,
+        "ordinary_scheduled_and_signatures": 7777791
+      }
+    },
+    {
+      "cell": 63,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 7636838,
+        "ordinary_minimum_expiry": 7646878,
+        "ordinary_scheduled_expiry": 7627290,
+        "ordinary_positive_signatures": 7767920,
+        "ordinary_scheduled_and_signatures": 7771957
+      }
+    },
+    {
+      "cell": 64,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 1199292,
+        "ordinary_minimum_expiry": 1199374,
+        "ordinary_scheduled_expiry": 1200917,
+        "ordinary_positive_signatures": 1207375,
+        "ordinary_scheduled_and_signatures": 1206374
+      }
+    },
+    {
+      "cell": 65,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 748167,
+        "ordinary_minimum_expiry": 755043,
+        "ordinary_scheduled_expiry": 752375,
+        "ordinary_positive_signatures": 883501,
+        "ordinary_scheduled_and_signatures": 879333
+      }
+    },
+    {
+      "cell": 66,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 748416,
+        "ordinary_minimum_expiry": 748499,
+        "ordinary_scheduled_expiry": 755625,
+        "ordinary_positive_signatures": 883001,
+        "ordinary_scheduled_and_signatures": 883583
+      }
+    },
+    {
+      "cell": 67,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 753126,
+        "ordinary_minimum_expiry": 747126,
+        "ordinary_scheduled_expiry": 747292,
+        "ordinary_positive_signatures": 885416,
+        "ordinary_scheduled_and_signatures": 882292
+      }
+    },
+    {
+      "cell": 68,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5768751,
+        "ordinary_minimum_expiry": 5766669,
+        "ordinary_scheduled_expiry": 5755705,
+        "ordinary_positive_signatures": 5767500,
+        "ordinary_scheduled_and_signatures": 5765080
+      }
+    },
+    {
+      "cell": 69,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5301541,
+        "ordinary_minimum_expiry": 5309750,
+        "ordinary_scheduled_expiry": 5309163,
+        "ordinary_positive_signatures": 5435844,
+        "ordinary_scheduled_and_signatures": 5431545
+      }
+    },
+    {
+      "cell": 70,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5294836,
+        "ordinary_minimum_expiry": 5304635,
+        "ordinary_scheduled_expiry": 5315252,
+        "ordinary_positive_signatures": 5447378,
+        "ordinary_scheduled_and_signatures": 5429542
+      }
+    },
+    {
+      "cell": 71,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 5310666,
+        "ordinary_minimum_expiry": 5305915,
+        "ordinary_scheduled_expiry": 5312579,
+        "ordinary_positive_signatures": 5450749,
+        "ordinary_scheduled_and_signatures": 5454208
+      }
+    },
+    {
+      "cell": 72,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 59230755,
+        "ordinary_minimum_expiry": 59156250,
+        "ordinary_scheduled_expiry": 59116043,
+        "ordinary_positive_signatures": 47551667,
+        "ordinary_scheduled_and_signatures": 47527001
+      }
+    },
+    {
+      "cell": 73,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10532080,
+        "ordinary_minimum_expiry": 10536502,
+        "ordinary_scheduled_expiry": 10526249,
+        "ordinary_positive_signatures": 10656916,
+        "ordinary_scheduled_and_signatures": 10679039
+      }
+    },
+    {
+      "cell": 74,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10533995,
+        "ordinary_minimum_expiry": 10506000,
+        "ordinary_scheduled_expiry": 10515960,
+        "ordinary_positive_signatures": 10644541,
+        "ordinary_scheduled_and_signatures": 10642202
+      }
+    },
+    {
+      "cell": 75,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10595999,
+        "ordinary_minimum_expiry": 10613000,
+        "ordinary_scheduled_expiry": 10557702,
+        "ordinary_positive_signatures": 10732326,
+        "ordinary_scheduled_and_signatures": 10710210
+      }
+    },
+    {
+      "cell": 76,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2917083,
+        "ordinary_minimum_expiry": 2908500,
+        "ordinary_scheduled_expiry": 2928876,
+        "ordinary_positive_signatures": 2936791,
+        "ordinary_scheduled_and_signatures": 2930709
+      }
+    },
+    {
+      "cell": 77,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2454958,
+        "ordinary_minimum_expiry": 2446250,
+        "ordinary_scheduled_expiry": 2444708,
+        "ordinary_positive_signatures": 2607083,
+        "ordinary_scheduled_and_signatures": 2579708
+      }
+    },
+    {
+      "cell": 78,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2450417,
+        "ordinary_minimum_expiry": 2460167,
+        "ordinary_scheduled_expiry": 2443000,
+        "ordinary_positive_signatures": 2580457,
+        "ordinary_scheduled_and_signatures": 2596167
+      }
+    },
+    {
+      "cell": 79,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2462374,
+        "ordinary_minimum_expiry": 2455875,
+        "ordinary_scheduled_expiry": 2458208,
+        "ordinary_positive_signatures": 2573333,
+        "ordinary_scheduled_and_signatures": 2581083
+      }
+    },
+    {
+      "cell": 80,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118855795,
+        "ordinary_minimum_expiry": 118906836,
+        "ordinary_scheduled_expiry": 119071747,
+        "ordinary_positive_signatures": 118941710,
+        "ordinary_scheduled_and_signatures": 118874747
+      }
+    },
+    {
+      "cell": 81,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118168499,
+        "ordinary_minimum_expiry": 118180621,
+        "ordinary_scheduled_expiry": 118175671,
+        "ordinary_positive_signatures": 118261962,
+        "ordinary_scheduled_and_signatures": 118238587
+      }
+    },
+    {
+      "cell": 82,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118262457,
+        "ordinary_minimum_expiry": 118299420,
+        "ordinary_scheduled_expiry": 118387509,
+        "ordinary_positive_signatures": 118493243,
+        "ordinary_scheduled_and_signatures": 118388411
+      }
+    },
+    {
+      "cell": 83,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118225541,
+        "ordinary_minimum_expiry": 118187706,
+        "ordinary_scheduled_expiry": 118229663,
+        "ordinary_positive_signatures": 118446085,
+        "ordinary_scheduled_and_signatures": 118335958
+      }
+    },
+    {
+      "cell": 84,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 56784121,
+        "ordinary_minimum_expiry": 56800588,
+        "ordinary_scheduled_expiry": 56837715,
+        "ordinary_positive_signatures": 45229129,
+        "ordinary_scheduled_and_signatures": 45146710
+      }
+    },
+    {
+      "cell": 85,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9432170,
+        "ordinary_minimum_expiry": 9472666,
+        "ordinary_scheduled_expiry": 9458583,
+        "ordinary_positive_signatures": 9566828,
+        "ordinary_scheduled_and_signatures": 9551289
+      }
+    },
+    {
+      "cell": 86,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9436005,
+        "ordinary_minimum_expiry": 9442793,
+        "ordinary_scheduled_expiry": 9444372,
+        "ordinary_positive_signatures": 9587455,
+        "ordinary_scheduled_and_signatures": 9564876
+      }
+    },
+    {
+      "cell": 87,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9438504,
+        "ordinary_minimum_expiry": 9432124,
+        "ordinary_scheduled_expiry": 9458162,
+        "ordinary_positive_signatures": 9627836,
+        "ordinary_scheduled_and_signatures": 9561876
+      }
+    },
+    {
+      "cell": 88,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2895125,
+        "ordinary_minimum_expiry": 2900250,
+        "ordinary_scheduled_expiry": 2907083,
+        "ordinary_positive_signatures": 2897583,
+        "ordinary_scheduled_and_signatures": 2916250
+      }
+    },
+    {
+      "cell": 89,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2448499,
+        "ordinary_minimum_expiry": 2587375,
+        "ordinary_scheduled_expiry": 2506875,
+        "ordinary_positive_signatures": 2581540,
+        "ordinary_scheduled_and_signatures": 2604000
+      }
+    },
+    {
+      "cell": 90,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2433084,
+        "ordinary_minimum_expiry": 2448541,
+        "ordinary_scheduled_expiry": 2432959,
+        "ordinary_positive_signatures": 2597208,
+        "ordinary_scheduled_and_signatures": 2577041
+      }
+    },
+    {
+      "cell": 91,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2433375,
+        "ordinary_minimum_expiry": 2454084,
+        "ordinary_scheduled_expiry": 2456292,
+        "ordinary_positive_signatures": 2569874,
+        "ordinary_scheduled_and_signatures": 2570791
+      }
+    },
+    {
+      "cell": 92,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 119063340,
+        "ordinary_minimum_expiry": 118871957,
+        "ordinary_scheduled_expiry": 118842118,
+        "ordinary_positive_signatures": 118919744,
+        "ordinary_scheduled_and_signatures": 118855713
+      }
+    },
+    {
+      "cell": 93,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118565041,
+        "ordinary_minimum_expiry": 118516585,
+        "ordinary_scheduled_expiry": 118468458,
+        "ordinary_positive_signatures": 118670541,
+        "ordinary_scheduled_and_signatures": 118518915
+      }
+    },
+    {
+      "cell": 94,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118445581,
+        "ordinary_minimum_expiry": 118545659,
+        "ordinary_scheduled_expiry": 118508587,
+        "ordinary_positive_signatures": 118606500,
+        "ordinary_scheduled_and_signatures": 118568754
+      }
+    },
+    {
+      "cell": 95,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118695043,
+        "ordinary_minimum_expiry": 118634165,
+        "ordinary_scheduled_expiry": 118808834,
+        "ordinary_positive_signatures": 118864879,
+        "ordinary_scheduled_and_signatures": 118838290
+      }
+    },
+    {
+      "cell": 96,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 56839711,
+        "ordinary_minimum_expiry": 56869046,
+        "ordinary_scheduled_expiry": 56893709,
+        "ordinary_positive_signatures": 45188960,
+        "ordinary_scheduled_and_signatures": 45237334
+      }
+    },
+    {
+      "cell": 97,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9473127,
+        "ordinary_minimum_expiry": 9485251,
+        "ordinary_scheduled_expiry": 9469623,
+        "ordinary_positive_signatures": 9619165,
+        "ordinary_scheduled_and_signatures": 9592503
+      }
+    },
+    {
+      "cell": 98,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9453831,
+        "ordinary_minimum_expiry": 9456048,
+        "ordinary_scheduled_expiry": 9460413,
+        "ordinary_positive_signatures": 9624495,
+        "ordinary_scheduled_and_signatures": 9597454
+      }
+    },
+    {
+      "cell": 99,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9490835,
+        "ordinary_minimum_expiry": 9458459,
+        "ordinary_scheduled_expiry": 9458801,
+        "ordinary_positive_signatures": 9632590,
+        "ordinary_scheduled_and_signatures": 9582625
+      }
+    },
+    {
+      "cell": 100,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2876666,
+        "ordinary_minimum_expiry": 2911834,
+        "ordinary_scheduled_expiry": 2878459,
+        "ordinary_positive_signatures": 2907208,
+        "ordinary_scheduled_and_signatures": 2888834
+      }
+    },
+    {
+      "cell": 101,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2463166,
+        "ordinary_minimum_expiry": 2448583,
+        "ordinary_scheduled_expiry": 2466875,
+        "ordinary_positive_signatures": 2582626,
+        "ordinary_scheduled_and_signatures": 2614874
+      }
+    },
+    {
+      "cell": 102,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2457625,
+        "ordinary_minimum_expiry": 2450541,
+        "ordinary_scheduled_expiry": 2448000,
+        "ordinary_positive_signatures": 2595459,
+        "ordinary_scheduled_and_signatures": 2602085
+      }
+    },
+    {
+      "cell": 103,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 2454624,
+        "ordinary_minimum_expiry": 2462209,
+        "ordinary_scheduled_expiry": 2454542,
+        "ordinary_positive_signatures": 2595791,
+        "ordinary_scheduled_and_signatures": 2607166
+      }
+    },
+    {
+      "cell": 104,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 118778998,
+        "ordinary_minimum_expiry": 118427919,
+        "ordinary_scheduled_expiry": 118542377,
+        "ordinary_positive_signatures": 118539914,
+        "ordinary_scheduled_and_signatures": 118372875
+      }
+    },
+    {
+      "cell": 105,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 117896038,
+        "ordinary_minimum_expiry": 117936624,
+        "ordinary_scheduled_expiry": 118097829,
+        "ordinary_positive_signatures": 118156042,
+        "ordinary_scheduled_and_signatures": 118051414
+      }
+    },
+    {
+      "cell": 106,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 119817504,
+        "ordinary_minimum_expiry": 120501507,
+        "ordinary_scheduled_expiry": 119655415,
+        "ordinary_positive_signatures": 119899702,
+        "ordinary_scheduled_and_signatures": 120004173
+      }
+    },
+    {
+      "cell": 107,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 164780795,
+        "ordinary_minimum_expiry": 140484122,
+        "ordinary_scheduled_expiry": 138900586,
+        "ordinary_positive_signatures": 156530292,
+        "ordinary_scheduled_and_signatures": 153000702
+      }
+    },
+    {
+      "cell": 108,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 66517679,
+        "ordinary_minimum_expiry": 66443908,
+        "ordinary_scheduled_expiry": 66581577,
+        "ordinary_positive_signatures": 55556873,
+        "ordinary_scheduled_and_signatures": 55606289
+      }
+    },
+    {
+      "cell": 109,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 74143210,
+        "ordinary_minimum_expiry": 74438966,
+        "ordinary_scheduled_expiry": 73279132,
+        "ordinary_positive_signatures": 62072709,
+        "ordinary_scheduled_and_signatures": 62050543
+      }
+    },
+    {
+      "cell": 110,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 18938125,
+        "ordinary_minimum_expiry": 18764039,
+        "ordinary_scheduled_expiry": 18200123,
+        "ordinary_positive_signatures": 20327632,
+        "ordinary_scheduled_and_signatures": 20147162
+      }
+    },
+    {
+      "cell": 111,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 46967880,
+        "ordinary_minimum_expiry": 47413124,
+        "ordinary_scheduled_expiry": 47430085,
+        "ordinary_positive_signatures": 42226048,
+        "ordinary_scheduled_and_signatures": 41214041
+      }
+    },
+    {
+      "cell": 112,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9843751,
+        "ordinary_minimum_expiry": 9808708,
+        "ordinary_scheduled_expiry": 9904917,
+        "ordinary_positive_signatures": 10686083,
+        "ordinary_scheduled_and_signatures": 10593331
+      }
+    },
+    {
+      "cell": 113,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10191502,
+        "ordinary_minimum_expiry": 10199748,
+        "ordinary_scheduled_expiry": 10184080,
+        "ordinary_positive_signatures": 10955206,
+        "ordinary_scheduled_and_signatures": 10992082
+      }
+    },
+    {
+      "cell": 114,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9999669,
+        "ordinary_minimum_expiry": 9912792,
+        "ordinary_scheduled_expiry": 9851836,
+        "ordinary_positive_signatures": 10951085,
+        "ordinary_scheduled_and_signatures": 10820166
+      }
+    },
+    {
+      "cell": 115,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9759666,
+        "ordinary_minimum_expiry": 9839084,
+        "ordinary_scheduled_expiry": 9767041,
+        "ordinary_positive_signatures": 10780667,
+        "ordinary_scheduled_and_signatures": 10799088
+      }
+    },
+    {
+      "cell": 116,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11698874,
+        "ordinary_minimum_expiry": 11697912,
+        "ordinary_scheduled_expiry": 11705796,
+        "ordinary_positive_signatures": 12499654,
+        "ordinary_scheduled_and_signatures": 12565533
+      }
+    },
+    {
+      "cell": 117,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 12238459,
+        "ordinary_minimum_expiry": 12118334,
+        "ordinary_scheduled_expiry": 12274424,
+        "ordinary_positive_signatures": 13024833,
+        "ordinary_scheduled_and_signatures": 13051161
+      }
+    },
+    {
+      "cell": 118,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11640285,
+        "ordinary_minimum_expiry": 11636951,
+        "ordinary_scheduled_expiry": 11632833,
+        "ordinary_positive_signatures": 12632628,
+        "ordinary_scheduled_and_signatures": 12586335
+      }
+    },
+    {
+      "cell": 119,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11632542,
+        "ordinary_minimum_expiry": 11619256,
+        "ordinary_scheduled_expiry": 11584578,
+        "ordinary_positive_signatures": 12519083,
+        "ordinary_scheduled_and_signatures": 12509712
+      }
+    },
+    {
+      "cell": 120,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 66308915,
+        "ordinary_minimum_expiry": 66103548,
+        "ordinary_scheduled_expiry": 66359413,
+        "ordinary_positive_signatures": 54930210,
+        "ordinary_scheduled_and_signatures": 54673045
+      }
+    },
+    {
+      "cell": 121,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 67140966,
+        "ordinary_minimum_expiry": 66758170,
+        "ordinary_scheduled_expiry": 66723206,
+        "ordinary_positive_signatures": 55616127,
+        "ordinary_scheduled_and_signatures": 55603547
+      }
+    },
+    {
+      "cell": 122,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 18956505,
+        "ordinary_minimum_expiry": 19135670,
+        "ordinary_scheduled_expiry": 18784377,
+        "ordinary_positive_signatures": 20017831,
+        "ordinary_scheduled_and_signatures": 20024169
+      }
+    },
+    {
+      "cell": 123,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 44194709,
+        "ordinary_minimum_expiry": 44145165,
+        "ordinary_scheduled_expiry": 44177962,
+        "ordinary_positive_signatures": 38735668,
+        "ordinary_scheduled_and_signatures": 38523252
+      }
+    },
+    {
+      "cell": 124,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10651960,
+        "ordinary_minimum_expiry": 11201710,
+        "ordinary_scheduled_expiry": 11088627,
+        "ordinary_positive_signatures": 11958876,
+        "ordinary_scheduled_and_signatures": 11286001
+      }
+    },
+    {
+      "cell": 125,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10172124,
+        "ordinary_minimum_expiry": 10165001,
+        "ordinary_scheduled_expiry": 10117331,
+        "ordinary_positive_signatures": 10960123,
+        "ordinary_scheduled_and_signatures": 10963126
+      }
+    },
+    {
+      "cell": 126,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9960458,
+        "ordinary_minimum_expiry": 9938168,
+        "ordinary_scheduled_expiry": 10066001,
+        "ordinary_positive_signatures": 10874293,
+        "ordinary_scheduled_and_signatures": 10832373
+      }
+    },
+    {
+      "cell": 127,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10357332,
+        "ordinary_minimum_expiry": 10271416,
+        "ordinary_scheduled_expiry": 10182419,
+        "ordinary_positive_signatures": 11145586,
+        "ordinary_scheduled_and_signatures": 11192207
+      }
+    },
+    {
+      "cell": 128,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11894130,
+        "ordinary_minimum_expiry": 11973660,
+        "ordinary_scheduled_expiry": 11940418,
+        "ordinary_positive_signatures": 12765083,
+        "ordinary_scheduled_and_signatures": 12807203
+      }
+    },
+    {
+      "cell": 129,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 12122330,
+        "ordinary_minimum_expiry": 12097297,
+        "ordinary_scheduled_expiry": 12091497,
+        "ordinary_positive_signatures": 12902844,
+        "ordinary_scheduled_and_signatures": 12880665
+      }
+    },
+    {
+      "cell": 130,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11609253,
+        "ordinary_minimum_expiry": 11652584,
+        "ordinary_scheduled_expiry": 11640169,
+        "ordinary_positive_signatures": 12552662,
+        "ordinary_scheduled_and_signatures": 12538451
+      }
+    },
+    {
+      "cell": 131,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11529792,
+        "ordinary_minimum_expiry": 11540336,
+        "ordinary_scheduled_expiry": 11565800,
+        "ordinary_positive_signatures": 12484917,
+        "ordinary_scheduled_and_signatures": 12449586
+      }
+    },
+    {
+      "cell": 132,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 65396081,
+        "ordinary_minimum_expiry": 65168461,
+        "ordinary_scheduled_expiry": 65051829,
+        "ordinary_positive_signatures": 54696505,
+        "ordinary_scheduled_and_signatures": 54597958
+      }
+    },
+    {
+      "cell": 133,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 61809710,
+        "ordinary_minimum_expiry": 61866250,
+        "ordinary_scheduled_expiry": 61896747,
+        "ordinary_positive_signatures": 51441707,
+        "ordinary_scheduled_and_signatures": 51411379
+      }
+    },
+    {
+      "cell": 134,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 16674957,
+        "ordinary_minimum_expiry": 16666632,
+        "ordinary_scheduled_expiry": 16664922,
+        "ordinary_positive_signatures": 17536714,
+        "ordinary_scheduled_and_signatures": 17601913
+      }
+    },
+    {
+      "cell": 135,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 40261790,
+        "ordinary_minimum_expiry": 40275876,
+        "ordinary_scheduled_expiry": 40229205,
+        "ordinary_positive_signatures": 35226961,
+        "ordinary_scheduled_and_signatures": 35280251
+      }
+    },
+    {
+      "cell": 136,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10307333,
+        "ordinary_minimum_expiry": 10442081,
+        "ordinary_scheduled_expiry": 10300627,
+        "ordinary_positive_signatures": 11182917,
+        "ordinary_scheduled_and_signatures": 11110667
+      }
+    },
+    {
+      "cell": 137,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10269079,
+        "ordinary_minimum_expiry": 10261247,
+        "ordinary_scheduled_expiry": 10184084,
+        "ordinary_positive_signatures": 11097125,
+        "ordinary_scheduled_and_signatures": 11240415
+      }
+    },
+    {
+      "cell": 138,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9703416,
+        "ordinary_minimum_expiry": 9686917,
+        "ordinary_scheduled_expiry": 9709959,
+        "ordinary_positive_signatures": 10608043,
+        "ordinary_scheduled_and_signatures": 10586709
+      }
+    },
+    {
+      "cell": 139,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9649666,
+        "ordinary_minimum_expiry": 9657833,
+        "ordinary_scheduled_expiry": 9648207,
+        "ordinary_positive_signatures": 10565083,
+        "ordinary_scheduled_and_signatures": 10558375
+      }
+    },
+    {
+      "cell": 140,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11619954,
+        "ordinary_minimum_expiry": 11631295,
+        "ordinary_scheduled_expiry": 11748923,
+        "ordinary_positive_signatures": 12450340,
+        "ordinary_scheduled_and_signatures": 12414121
+      }
+    },
+    {
+      "cell": 141,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 12035833,
+        "ordinary_minimum_expiry": 12010753,
+        "ordinary_scheduled_expiry": 12027085,
+        "ordinary_positive_signatures": 12851213,
+        "ordinary_scheduled_and_signatures": 12821676
+      }
+    },
+    {
+      "cell": 142,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11549254,
+        "ordinary_minimum_expiry": 11540005,
+        "ordinary_scheduled_expiry": 11546209,
+        "ordinary_positive_signatures": 12483623,
+        "ordinary_scheduled_and_signatures": 12496288
+      }
+    },
+    {
+      "cell": 143,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11545627,
+        "ordinary_minimum_expiry": 11531791,
+        "ordinary_scheduled_expiry": 11552500,
+        "ordinary_positive_signatures": 12453378,
+        "ordinary_scheduled_and_signatures": 12478410
+      }
+    },
+    {
+      "cell": 144,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 66362253,
+        "ordinary_minimum_expiry": 66299506,
+        "ordinary_scheduled_expiry": 66247789,
+        "ordinary_positive_signatures": 55187455,
+        "ordinary_scheduled_and_signatures": 55173916
+      }
+    },
+    {
+      "cell": 145,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 69618668,
+        "ordinary_minimum_expiry": 69656673,
+        "ordinary_scheduled_expiry": 69793629,
+        "ordinary_positive_signatures": 58445046,
+        "ordinary_scheduled_and_signatures": 58287511
+      }
+    },
+    {
+      "cell": 146,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 17732001,
+        "ordinary_minimum_expiry": 17857959,
+        "ordinary_scheduled_expiry": 17797084,
+        "ordinary_positive_signatures": 18743204,
+        "ordinary_scheduled_and_signatures": 18704452
+      }
+    },
+    {
+      "cell": 147,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 46230841,
+        "ordinary_minimum_expiry": 46071466,
+        "ordinary_scheduled_expiry": 46154672,
+        "ordinary_positive_signatures": 40515871,
+        "ordinary_scheduled_and_signatures": 40487203
+      }
+    },
+    {
+      "cell": 148,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9776541,
+        "ordinary_minimum_expiry": 9763334,
+        "ordinary_scheduled_expiry": 9770414,
+        "ordinary_positive_signatures": 10626331,
+        "ordinary_scheduled_and_signatures": 10583961
+      }
+    },
+    {
+      "cell": 149,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10235499,
+        "ordinary_minimum_expiry": 10254331,
+        "ordinary_scheduled_expiry": 10237665,
+        "ordinary_positive_signatures": 11006830,
+        "ordinary_scheduled_and_signatures": 11018457
+      }
+    },
+    {
+      "cell": 150,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9712959,
+        "ordinary_minimum_expiry": 9719539,
+        "ordinary_scheduled_expiry": 9719084,
+        "ordinary_positive_signatures": 10644623,
+        "ordinary_scheduled_and_signatures": 10637583
+      }
+    },
+    {
+      "cell": 151,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9704292,
+        "ordinary_minimum_expiry": 9740667,
+        "ordinary_scheduled_expiry": 9706164,
+        "ordinary_positive_signatures": 10628956,
+        "ordinary_scheduled_and_signatures": 10621000
+      }
+    },
+    {
+      "cell": 152,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14300328,
+        "ordinary_minimum_expiry": 14319574,
+        "ordinary_scheduled_expiry": 14328795,
+        "ordinary_positive_signatures": 15126546,
+        "ordinary_scheduled_and_signatures": 15140122
+      }
+    },
+    {
+      "cell": 153,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 15335921,
+        "ordinary_minimum_expiry": 15353794,
+        "ordinary_scheduled_expiry": 15206378,
+        "ordinary_positive_signatures": 16305423,
+        "ordinary_scheduled_and_signatures": 16184370
+      }
+    },
+    {
+      "cell": 154,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14216954,
+        "ordinary_minimum_expiry": 14250833,
+        "ordinary_scheduled_expiry": 14215784,
+        "ordinary_positive_signatures": 15104246,
+        "ordinary_scheduled_and_signatures": 15085378
+      }
+    },
+    {
+      "cell": 155,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14243250,
+        "ordinary_minimum_expiry": 14230823,
+        "ordinary_scheduled_expiry": 14257462,
+        "ordinary_positive_signatures": 15161371,
+        "ordinary_scheduled_and_signatures": 15168338
+      }
+    },
+    {
+      "cell": 156,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 65006538,
+        "ordinary_minimum_expiry": 65025920,
+        "ordinary_scheduled_expiry": 65000924,
+        "ordinary_positive_signatures": 54004208,
+        "ordinary_scheduled_and_signatures": 53852553
+      }
+    },
+    {
+      "cell": 157,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 66820215,
+        "ordinary_minimum_expiry": 66725752,
+        "ordinary_scheduled_expiry": 66711001,
+        "ordinary_positive_signatures": 55648206,
+        "ordinary_scheduled_and_signatures": 55554541
+      }
+    },
+    {
+      "cell": 158,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 17214964,
+        "ordinary_minimum_expiry": 17174871,
+        "ordinary_scheduled_expiry": 17178792,
+        "ordinary_positive_signatures": 18112625,
+        "ordinary_scheduled_and_signatures": 18150257
+      }
+    },
+    {
+      "cell": 159,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 44215501,
+        "ordinary_minimum_expiry": 44278212,
+        "ordinary_scheduled_expiry": 44235376,
+        "ordinary_positive_signatures": 38580624,
+        "ordinary_scheduled_and_signatures": 38510286
+      }
+    },
+    {
+      "cell": 160,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9733125,
+        "ordinary_minimum_expiry": 9758622,
+        "ordinary_scheduled_expiry": 9733290,
+        "ordinary_positive_signatures": 10586083,
+        "ordinary_scheduled_and_signatures": 10533544
+      }
+    },
+    {
+      "cell": 161,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10165292,
+        "ordinary_minimum_expiry": 10151958,
+        "ordinary_scheduled_expiry": 10179708,
+        "ordinary_positive_signatures": 10980499,
+        "ordinary_scheduled_and_signatures": 10959210
+      }
+    },
+    {
+      "cell": 162,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9719455,
+        "ordinary_minimum_expiry": 9723207,
+        "ordinary_scheduled_expiry": 9688125,
+        "ordinary_positive_signatures": 10710416,
+        "ordinary_scheduled_and_signatures": 10640999
+      }
+    },
+    {
+      "cell": 163,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9680792,
+        "ordinary_minimum_expiry": 9669666,
+        "ordinary_scheduled_expiry": 9673915,
+        "ordinary_positive_signatures": 10596541,
+        "ordinary_scheduled_and_signatures": 10641206
+      }
+    },
+    {
+      "cell": 164,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14290075,
+        "ordinary_minimum_expiry": 14355256,
+        "ordinary_scheduled_expiry": 14304707,
+        "ordinary_positive_signatures": 15112169,
+        "ordinary_scheduled_and_signatures": 15079129
+      }
+    },
+    {
+      "cell": 165,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14678667,
+        "ordinary_minimum_expiry": 14675954,
+        "ordinary_scheduled_expiry": 14744663,
+        "ordinary_positive_signatures": 15462331,
+        "ordinary_scheduled_and_signatures": 15483254
+      }
+    },
+    {
+      "cell": 166,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14292778,
+        "ordinary_minimum_expiry": 14218085,
+        "ordinary_scheduled_expiry": 14253542,
+        "ordinary_positive_signatures": 15168378,
+        "ordinary_scheduled_and_signatures": 15201334
+      }
+    },
+    {
+      "cell": 167,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14227546,
+        "ordinary_minimum_expiry": 14192666,
+        "ordinary_scheduled_expiry": 14196078,
+        "ordinary_positive_signatures": 15117740,
+        "ordinary_scheduled_and_signatures": 15149916
+      }
+    },
+    {
+      "cell": 168,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 64060498,
+        "ordinary_minimum_expiry": 63910043,
+        "ordinary_scheduled_expiry": 63852582,
+        "ordinary_positive_signatures": 52915546,
+        "ordinary_scheduled_and_signatures": 52822880
+      }
+    },
+    {
+      "cell": 169,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 61490587,
+        "ordinary_minimum_expiry": 61414746,
+        "ordinary_scheduled_expiry": 61485084,
+        "ordinary_positive_signatures": 51091916,
+        "ordinary_scheduled_and_signatures": 51075206
+      }
+    },
+    {
+      "cell": 170,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 16702535,
+        "ordinary_minimum_expiry": 16632252,
+        "ordinary_scheduled_expiry": 16655161,
+        "ordinary_positive_signatures": 17611627,
+        "ordinary_scheduled_and_signatures": 17568289
+      }
+    },
+    {
+      "cell": 171,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 40053332,
+        "ordinary_minimum_expiry": 40099340,
+        "ordinary_scheduled_expiry": 40139532,
+        "ordinary_positive_signatures": 35114876,
+        "ordinary_scheduled_and_signatures": 35211037
+      }
+    },
+    {
+      "cell": 172,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9777708,
+        "ordinary_minimum_expiry": 9762002,
+        "ordinary_scheduled_expiry": 9798170,
+        "ordinary_positive_signatures": 10569876,
+        "ordinary_scheduled_and_signatures": 10556207
+      }
+    },
+    {
+      "cell": 173,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 10210999,
+        "ordinary_minimum_expiry": 10165124,
+        "ordinary_scheduled_expiry": 10226918,
+        "ordinary_positive_signatures": 10973124,
+        "ordinary_scheduled_and_signatures": 10986375
+      }
+    },
+    {
+      "cell": 174,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9713501,
+        "ordinary_minimum_expiry": 9702792,
+        "ordinary_scheduled_expiry": 9694296,
+        "ordinary_positive_signatures": 10618001,
+        "ordinary_scheduled_and_signatures": 10626373
+      }
+    },
+    {
+      "cell": 175,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 9683749,
+        "ordinary_minimum_expiry": 9698667,
+        "ordinary_scheduled_expiry": 9690749,
+        "ordinary_positive_signatures": 10591834,
+        "ordinary_scheduled_and_signatures": 10612374
+      }
+    },
+    {
+      "cell": 176,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14365124,
+        "ordinary_minimum_expiry": 14319167,
+        "ordinary_scheduled_expiry": 14349252,
+        "ordinary_positive_signatures": 15249376,
+        "ordinary_scheduled_and_signatures": 15123120
+      }
+    },
+    {
+      "cell": 177,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14777999,
+        "ordinary_minimum_expiry": 14932457,
+        "ordinary_scheduled_expiry": 14774793,
+        "ordinary_positive_signatures": 15554922,
+        "ordinary_scheduled_and_signatures": 15584834
+      }
+    },
+    {
+      "cell": 178,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14272087,
+        "ordinary_minimum_expiry": 14276710,
+        "ordinary_scheduled_expiry": 14252994,
+        "ordinary_positive_signatures": 15198158,
+        "ordinary_scheduled_and_signatures": 15223923
+      }
+    },
+    {
+      "cell": 179,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 14248505,
+        "ordinary_minimum_expiry": 14261500,
+        "ordinary_scheduled_expiry": 14239702,
+        "ordinary_positive_signatures": 15179006,
+        "ordinary_scheduled_and_signatures": 15157747
+      }
+    },
+    {
+      "cell": 180,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 68132548,
+        "ordinary_minimum_expiry": 68105917,
+        "ordinary_scheduled_expiry": 68083371,
+        "ordinary_positive_signatures": 56972834,
+        "ordinary_scheduled_and_signatures": 56944049
+      }
+    },
+    {
+      "cell": 181,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 70842921,
+        "ordinary_minimum_expiry": 70854585,
+        "ordinary_scheduled_expiry": 70847295,
+        "ordinary_positive_signatures": 59694752,
+        "ordinary_scheduled_and_signatures": 59752754
+      }
+    },
+    {
+      "cell": 182,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 19454332,
+        "ordinary_minimum_expiry": 19419995,
+        "ordinary_scheduled_expiry": 19423623,
+        "ordinary_positive_signatures": 20383127,
+        "ordinary_scheduled_and_signatures": 20352250
+      }
+    },
+    {
+      "cell": 183,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 47842787,
+        "ordinary_minimum_expiry": 47748674,
+        "ordinary_scheduled_expiry": 47809330,
+        "ordinary_positive_signatures": 42045171,
+        "ordinary_scheduled_and_signatures": 42124916
+      }
+    },
+    {
+      "cell": 184,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11477045,
+        "ordinary_minimum_expiry": 11456458,
+        "ordinary_scheduled_expiry": 11476461,
+        "ordinary_positive_signatures": 12237291,
+        "ordinary_scheduled_and_signatures": 12247586
+      }
+    },
+    {
+      "cell": 185,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11894459,
+        "ordinary_minimum_expiry": 11900501,
+        "ordinary_scheduled_expiry": 11894374,
+        "ordinary_positive_signatures": 12690250,
+        "ordinary_scheduled_and_signatures": 12670876
+      }
+    },
+    {
+      "cell": 186,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11382916,
+        "ordinary_minimum_expiry": 11388455,
+        "ordinary_scheduled_expiry": 11398709,
+        "ordinary_positive_signatures": 12327375,
+        "ordinary_scheduled_and_signatures": 12311211
+      }
+    },
+    {
+      "cell": 187,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11395500,
+        "ordinary_minimum_expiry": 11372042,
+        "ordinary_scheduled_expiry": 11395333,
+        "ordinary_positive_signatures": 12309917,
+        "ordinary_scheduled_and_signatures": 12309834
+      }
+    },
+    {
+      "cell": 188,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 127209801,
+        "ordinary_minimum_expiry": 127324038,
+        "ordinary_scheduled_expiry": 127111085,
+        "ordinary_positive_signatures": 127843587,
+        "ordinary_scheduled_and_signatures": 127915990
+      }
+    },
+    {
+      "cell": 189,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 127593452,
+        "ordinary_minimum_expiry": 127781789,
+        "ordinary_scheduled_expiry": 127692671,
+        "ordinary_positive_signatures": 128447168,
+        "ordinary_scheduled_and_signatures": 128395374
+      }
+    },
+    {
+      "cell": 190,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 127138621,
+        "ordinary_minimum_expiry": 127137206,
+        "ordinary_scheduled_expiry": 127316418,
+        "ordinary_positive_signatures": 128098000,
+        "ordinary_scheduled_and_signatures": 128110838
+      }
+    },
+    {
+      "cell": 191,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 126986540,
+        "ordinary_minimum_expiry": 127074211,
+        "ordinary_scheduled_expiry": 127073711,
+        "ordinary_positive_signatures": 128029048,
+        "ordinary_scheduled_and_signatures": 127959088
+      }
+    },
+    {
+      "cell": 192,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 65662548,
+        "ordinary_minimum_expiry": 65620548,
+        "ordinary_scheduled_expiry": 65550709,
+        "ordinary_positive_signatures": 54590450,
+        "ordinary_scheduled_and_signatures": 54520754
+      }
+    },
+    {
+      "cell": 193,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 63515465,
+        "ordinary_minimum_expiry": 63401372,
+        "ordinary_scheduled_expiry": 63181033,
+        "ordinary_positive_signatures": 52866959,
+        "ordinary_scheduled_and_signatures": 53060548
+      }
+    },
+    {
+      "cell": 194,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 18547875,
+        "ordinary_minimum_expiry": 18433460,
+        "ordinary_scheduled_expiry": 18474211,
+        "ordinary_positive_signatures": 19565958,
+        "ordinary_scheduled_and_signatures": 19441373
+      }
+    },
+    {
+      "cell": 195,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 42042496,
+        "ordinary_minimum_expiry": 42106086,
+        "ordinary_scheduled_expiry": 41964623,
+        "ordinary_positive_signatures": 37131502,
+        "ordinary_scheduled_and_signatures": 36987496
+      }
+    },
+    {
+      "cell": 196,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11499583,
+        "ordinary_minimum_expiry": 11513915,
+        "ordinary_scheduled_expiry": 11595915,
+        "ordinary_positive_signatures": 12330333,
+        "ordinary_scheduled_and_signatures": 12312791
+      }
+    },
+    {
+      "cell": 197,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11966916,
+        "ordinary_minimum_expiry": 11944956,
+        "ordinary_scheduled_expiry": 11981333,
+        "ordinary_positive_signatures": 12712916,
+        "ordinary_scheduled_and_signatures": 12691708
+      }
+    },
+    {
+      "cell": 198,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11410374,
+        "ordinary_minimum_expiry": 11381210,
+        "ordinary_scheduled_expiry": 11437416,
+        "ordinary_positive_signatures": 12302460,
+        "ordinary_scheduled_and_signatures": 12340206
+      }
+    },
+    {
+      "cell": 199,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11695874,
+        "ordinary_minimum_expiry": 11688877,
+        "ordinary_scheduled_expiry": 11719583,
+        "ordinary_positive_signatures": 12610205,
+        "ordinary_scheduled_and_signatures": 12668754
+      }
+    },
+    {
+      "cell": 200,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 129300542,
+        "ordinary_minimum_expiry": 129387126,
+        "ordinary_scheduled_expiry": 129194627,
+        "ordinary_positive_signatures": 130304622,
+        "ordinary_scheduled_and_signatures": 130102248
+      }
+    },
+    {
+      "cell": 201,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 128109628,
+        "ordinary_minimum_expiry": 128046210,
+        "ordinary_scheduled_expiry": 128109834,
+        "ordinary_positive_signatures": 128901488,
+        "ordinary_scheduled_and_signatures": 128960747
+      }
+    },
+    {
+      "cell": 202,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 129354914,
+        "ordinary_minimum_expiry": 130305623,
+        "ordinary_scheduled_expiry": 128973958,
+        "ordinary_positive_signatures": 129866463,
+        "ordinary_scheduled_and_signatures": 130003342
+      }
+    },
+    {
+      "cell": 203,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 128782419,
+        "ordinary_minimum_expiry": 128250298,
+        "ordinary_scheduled_expiry": 128346544,
+        "ordinary_positive_signatures": 129463254,
+        "ordinary_scheduled_and_signatures": 129632960
+      }
+    },
+    {
+      "cell": 204,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 75412378,
+        "ordinary_minimum_expiry": 76542504,
+        "ordinary_scheduled_expiry": 87513999,
+        "ordinary_positive_signatures": 64894377,
+        "ordinary_scheduled_and_signatures": 60326422
+      }
+    },
+    {
+      "cell": 205,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 64920452,
+        "ordinary_minimum_expiry": 64922711,
+        "ordinary_scheduled_expiry": 64566957,
+        "ordinary_positive_signatures": 55429749,
+        "ordinary_scheduled_and_signatures": 54636625
+      }
+    },
+    {
+      "cell": 206,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 18788083,
+        "ordinary_minimum_expiry": 18677127,
+        "ordinary_scheduled_expiry": 18673123,
+        "ordinary_positive_signatures": 19639584,
+        "ordinary_scheduled_and_signatures": 19680379
+      }
+    },
+    {
+      "cell": 207,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 42311132,
+        "ordinary_minimum_expiry": 42209921,
+        "ordinary_scheduled_expiry": 42468959,
+        "ordinary_positive_signatures": 37239919,
+        "ordinary_scheduled_and_signatures": 37125078
+      }
+    },
+    {
+      "cell": 208,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11480626,
+        "ordinary_minimum_expiry": 11522168,
+        "ordinary_scheduled_expiry": 11504669,
+        "ordinary_positive_signatures": 12309085,
+        "ordinary_scheduled_and_signatures": 12345750
+      }
+    },
+    {
+      "cell": 209,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 12014080,
+        "ordinary_minimum_expiry": 11984999,
+        "ordinary_scheduled_expiry": 12044419,
+        "ordinary_positive_signatures": 12792959,
+        "ordinary_scheduled_and_signatures": 12833461
+      }
+    },
+    {
+      "cell": 210,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 11611502,
+        "ordinary_minimum_expiry": 11568876,
+        "ordinary_scheduled_expiry": 11488955,
+        "ordinary_positive_signatures": 12485376,
+        "ordinary_scheduled_and_signatures": 12370374
+      }
+    },
+    {
+      "cell": 211,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 12474084,
+        "ordinary_minimum_expiry": 12607041,
+        "ordinary_scheduled_expiry": 12469165,
+        "ordinary_positive_signatures": 13697126,
+        "ordinary_scheduled_and_signatures": 13210584
+      }
+    },
+    {
+      "cell": 212,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 127959917,
+        "ordinary_minimum_expiry": 128377371,
+        "ordinary_scheduled_expiry": 128642500,
+        "ordinary_positive_signatures": 129069502,
+        "ordinary_scheduled_and_signatures": 129135911
+      }
+    },
+    {
+      "cell": 213,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 127685365,
+        "ordinary_minimum_expiry": 127638830,
+        "ordinary_scheduled_expiry": 127592256,
+        "ordinary_positive_signatures": 128292752,
+        "ordinary_scheduled_and_signatures": 128384921
+      }
+    },
+    {
+      "cell": 214,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 140433087,
+        "ordinary_minimum_expiry": 149795875,
+        "ordinary_scheduled_expiry": 171630794,
+        "ordinary_positive_signatures": 133809876,
+        "ordinary_scheduled_and_signatures": 131018916
+      }
+    },
+    {
+      "cell": 215,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 144609669,
+        "ordinary_minimum_expiry": 180135950,
+        "ordinary_scheduled_expiry": 150604920,
+        "ordinary_positive_signatures": 150522540,
+        "ordinary_scheduled_and_signatures": 194230710
+      }
+    },
+    {
+      "cell": 216,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 132331625,
+        "ordinary_minimum_expiry": 132954627,
+        "ordinary_scheduled_expiry": 132541127,
+        "ordinary_positive_signatures": 127689290,
+        "ordinary_scheduled_and_signatures": 126802501
+      }
+    },
+    {
+      "cell": 217,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 144393549,
+        "ordinary_minimum_expiry": 141219627,
+        "ordinary_scheduled_expiry": 143960081,
+        "ordinary_positive_signatures": 137361537,
+        "ordinary_scheduled_and_signatures": 136671792
+      }
+    },
+    {
+      "cell": 218,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 89577286,
+        "ordinary_minimum_expiry": 89070747,
+        "ordinary_scheduled_expiry": 90500258,
+        "ordinary_positive_signatures": 97577668,
+        "ordinary_scheduled_and_signatures": 98528743
+      }
+    },
+    {
+      "cell": 219,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 116355786,
+        "ordinary_minimum_expiry": 117273790,
+        "ordinary_scheduled_expiry": 117269038,
+        "ordinary_positive_signatures": 116683659,
+        "ordinary_scheduled_and_signatures": 116718289
+      }
+    },
+    {
+      "cell": 220,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 85062122,
+        "ordinary_minimum_expiry": 82599254,
+        "ordinary_scheduled_expiry": 82583625,
+        "ordinary_positive_signatures": 88517496,
+        "ordinary_scheduled_and_signatures": 92129787
+      }
+    },
+    {
+      "cell": 221,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78104212,
+        "ordinary_minimum_expiry": 77937626,
+        "ordinary_scheduled_expiry": 77887546,
+        "ordinary_positive_signatures": 84440042,
+        "ordinary_scheduled_and_signatures": 84522001
+      }
+    },
+    {
+      "cell": 222,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 86159330,
+        "ordinary_minimum_expiry": 85688840,
+        "ordinary_scheduled_expiry": 86992039,
+        "ordinary_positive_signatures": 94308870,
+        "ordinary_scheduled_and_signatures": 92179665
+      }
+    },
+    {
+      "cell": 223,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78257583,
+        "ordinary_minimum_expiry": 77801705,
+        "ordinary_scheduled_expiry": 80425333,
+        "ordinary_positive_signatures": 84213430,
+        "ordinary_scheduled_and_signatures": 89606245
+      }
+    },
+    {
+      "cell": 224,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78624857,
+        "ordinary_minimum_expiry": 76765375,
+        "ordinary_scheduled_expiry": 76783300,
+        "ordinary_positive_signatures": 83123135,
+        "ordinary_scheduled_and_signatures": 83024454
+      }
+    },
+    {
+      "cell": 225,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78929762,
+        "ordinary_minimum_expiry": 78855790,
+        "ordinary_scheduled_expiry": 78927958,
+        "ordinary_positive_signatures": 85207964,
+        "ordinary_scheduled_and_signatures": 85053041
+      }
+    },
+    {
+      "cell": 226,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78457832,
+        "ordinary_minimum_expiry": 78320118,
+        "ordinary_scheduled_expiry": 78433465,
+        "ordinary_positive_signatures": 84592625,
+        "ordinary_scheduled_and_signatures": 84502914
+      }
+    },
+    {
+      "cell": 227,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79565046,
+        "ordinary_minimum_expiry": 79489873,
+        "ordinary_scheduled_expiry": 79438579,
+        "ordinary_positive_signatures": 85787673,
+        "ordinary_scheduled_and_signatures": 85753579
+      }
+    },
+    {
+      "cell": 228,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 129091452,
+        "ordinary_minimum_expiry": 129049917,
+        "ordinary_scheduled_expiry": 129048866,
+        "ordinary_positive_signatures": 123484746,
+        "ordinary_scheduled_and_signatures": 123386710
+      }
+    },
+    {
+      "cell": 229,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 144835256,
+        "ordinary_minimum_expiry": 143073120,
+        "ordinary_scheduled_expiry": 135194048,
+        "ordinary_positive_signatures": 153551882,
+        "ordinary_scheduled_and_signatures": 138010338
+      }
+    },
+    {
+      "cell": 230,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 84207625,
+        "ordinary_minimum_expiry": 84396121,
+        "ordinary_scheduled_expiry": 84259079,
+        "ordinary_positive_signatures": 90657958,
+        "ordinary_scheduled_and_signatures": 90542283
+      }
+    },
+    {
+      "cell": 231,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 112691458,
+        "ordinary_minimum_expiry": 112432919,
+        "ordinary_scheduled_expiry": 112305672,
+        "ordinary_positive_signatures": 112064328,
+        "ordinary_scheduled_and_signatures": 112112711
+      }
+    },
+    {
+      "cell": 232,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 74072993,
+        "ordinary_minimum_expiry": 74165582,
+        "ordinary_scheduled_expiry": 74150714,
+        "ordinary_positive_signatures": 80207913,
+        "ordinary_scheduled_and_signatures": 80244748
+      }
+    },
+    {
+      "cell": 233,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 82548920,
+        "ordinary_minimum_expiry": 86011791,
+        "ordinary_scheduled_expiry": 82461915,
+        "ordinary_positive_signatures": 93254461,
+        "ordinary_scheduled_and_signatures": 92330456
+      }
+    },
+    {
+      "cell": 234,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 77681798,
+        "ordinary_minimum_expiry": 77255207,
+        "ordinary_scheduled_expiry": 78011950,
+        "ordinary_positive_signatures": 83894952,
+        "ordinary_scheduled_and_signatures": 83900632
+      }
+    },
+    {
+      "cell": 235,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 77854499,
+        "ordinary_minimum_expiry": 77666950,
+        "ordinary_scheduled_expiry": 78053871,
+        "ordinary_positive_signatures": 84293964,
+        "ordinary_scheduled_and_signatures": 83904003
+      }
+    },
+    {
+      "cell": 236,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 76161419,
+        "ordinary_minimum_expiry": 76095912,
+        "ordinary_scheduled_expiry": 76008040,
+        "ordinary_positive_signatures": 82227047,
+        "ordinary_scheduled_and_signatures": 82239045
+      }
+    },
+    {
+      "cell": 237,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79316035,
+        "ordinary_minimum_expiry": 79512962,
+        "ordinary_scheduled_expiry": 79599456,
+        "ordinary_positive_signatures": 86164083,
+        "ordinary_scheduled_and_signatures": 85575251
+      }
+    },
+    {
+      "cell": 238,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79350758,
+        "ordinary_minimum_expiry": 79424329,
+        "ordinary_scheduled_expiry": 79249789,
+        "ordinary_positive_signatures": 86006996,
+        "ordinary_scheduled_and_signatures": 85747165
+      }
+    },
+    {
+      "cell": 239,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78355329,
+        "ordinary_minimum_expiry": 78542449,
+        "ordinary_scheduled_expiry": 78364913,
+        "ordinary_positive_signatures": 84633361,
+        "ordinary_scheduled_and_signatures": 84607374
+      }
+    },
+    {
+      "cell": 240,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 129273957,
+        "ordinary_minimum_expiry": 128990503,
+        "ordinary_scheduled_expiry": 130233959,
+        "ordinary_positive_signatures": 123982254,
+        "ordinary_scheduled_and_signatures": 124148835
+      }
+    },
+    {
+      "cell": 241,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 132135458,
+        "ordinary_minimum_expiry": 132983668,
+        "ordinary_scheduled_expiry": 132394334,
+        "ordinary_positive_signatures": 127402586,
+        "ordinary_scheduled_and_signatures": 126816546
+      }
+    },
+    {
+      "cell": 242,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 83849214,
+        "ordinary_minimum_expiry": 83782530,
+        "ordinary_scheduled_expiry": 83775693,
+        "ordinary_positive_signatures": 90102116,
+        "ordinary_scheduled_and_signatures": 90495831
+      }
+    },
+    {
+      "cell": 243,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 110538918,
+        "ordinary_minimum_expiry": 110223452,
+        "ordinary_scheduled_expiry": 110241709,
+        "ordinary_positive_signatures": 109903369,
+        "ordinary_scheduled_and_signatures": 110582384
+      }
+    },
+    {
+      "cell": 244,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 73802134,
+        "ordinary_minimum_expiry": 73661506,
+        "ordinary_scheduled_expiry": 73720502,
+        "ordinary_positive_signatures": 79917587,
+        "ordinary_scheduled_and_signatures": 79886040
+      }
+    },
+    {
+      "cell": 245,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 80032076,
+        "ordinary_minimum_expiry": 78410127,
+        "ordinary_scheduled_expiry": 78186585,
+        "ordinary_positive_signatures": 84994545,
+        "ordinary_scheduled_and_signatures": 84561500
+      }
+    },
+    {
+      "cell": 246,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 76898921,
+        "ordinary_minimum_expiry": 76966328,
+        "ordinary_scheduled_expiry": 77053252,
+        "ordinary_positive_signatures": 83209336,
+        "ordinary_scheduled_and_signatures": 83065586
+      }
+    },
+    {
+      "cell": 247,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 77887790,
+        "ordinary_minimum_expiry": 77806920,
+        "ordinary_scheduled_expiry": 77759297,
+        "ordinary_positive_signatures": 84167495,
+        "ordinary_scheduled_and_signatures": 84143580
+      }
+    },
+    {
+      "cell": 248,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 123773409,
+        "ordinary_minimum_expiry": 142195762,
+        "ordinary_scheduled_expiry": 136411959,
+        "ordinary_positive_signatures": 136760703,
+        "ordinary_scheduled_and_signatures": 152710378
+      }
+    },
+    {
+      "cell": 249,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 83337216,
+        "ordinary_minimum_expiry": 80932624,
+        "ordinary_scheduled_expiry": 82633628,
+        "ordinary_positive_signatures": 88987207,
+        "ordinary_scheduled_and_signatures": 89931046
+      }
+    },
+    {
+      "cell": 250,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 82548699,
+        "ordinary_minimum_expiry": 81700405,
+        "ordinary_scheduled_expiry": 82166086,
+        "ordinary_positive_signatures": 90015838,
+        "ordinary_scheduled_and_signatures": 88975331
+      }
+    },
+    {
+      "cell": 251,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 81677888,
+        "ordinary_minimum_expiry": 81333548,
+        "ordinary_scheduled_expiry": 81684744,
+        "ordinary_positive_signatures": 88073552,
+        "ordinary_scheduled_and_signatures": 87545416
+      }
+    },
+    {
+      "cell": 252,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 131257781,
+        "ordinary_minimum_expiry": 131098296,
+        "ordinary_scheduled_expiry": 131554371,
+        "ordinary_positive_signatures": 125652414,
+        "ordinary_scheduled_and_signatures": 125449208
+      }
+    },
+    {
+      "cell": 253,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 138302541,
+        "ordinary_minimum_expiry": 138618547,
+        "ordinary_scheduled_expiry": 138240136,
+        "ordinary_positive_signatures": 132415959,
+        "ordinary_scheduled_and_signatures": 132543296
+      }
+    },
+    {
+      "cell": 254,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 85864661,
+        "ordinary_minimum_expiry": 85735829,
+        "ordinary_scheduled_expiry": 85609630,
+        "ordinary_positive_signatures": 92014458,
+        "ordinary_scheduled_and_signatures": 92060067
+      }
+    },
+    {
+      "cell": 255,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 114426503,
+        "ordinary_minimum_expiry": 114906868,
+        "ordinary_scheduled_expiry": 115004209,
+        "ordinary_positive_signatures": 114578448,
+        "ordinary_scheduled_and_signatures": 114536573
+      }
+    },
+    {
+      "cell": 256,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 76142666,
+        "ordinary_minimum_expiry": 75957576,
+        "ordinary_scheduled_expiry": 75327208,
+        "ordinary_positive_signatures": 82819298,
+        "ordinary_scheduled_and_signatures": 81925333
+      }
+    },
+    {
+      "cell": 257,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 77035779,
+        "ordinary_minimum_expiry": 77049580,
+        "ordinary_scheduled_expiry": 77044204,
+        "ordinary_positive_signatures": 83158203,
+        "ordinary_scheduled_and_signatures": 83199697
+      }
+    },
+    {
+      "cell": 258,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79691541,
+        "ordinary_minimum_expiry": 79170458,
+        "ordinary_scheduled_expiry": 79200332,
+        "ordinary_positive_signatures": 85366095,
+        "ordinary_scheduled_and_signatures": 85855747
+      }
+    },
+    {
+      "cell": 259,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 109366505,
+        "ordinary_minimum_expiry": 83395204,
+        "ordinary_scheduled_expiry": 89604746,
+        "ordinary_positive_signatures": 89033665,
+        "ordinary_scheduled_and_signatures": 110313573
+      }
+    },
+    {
+      "cell": 260,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 81660507,
+        "ordinary_minimum_expiry": 81438254,
+        "ordinary_scheduled_expiry": 82827246,
+        "ordinary_positive_signatures": 88821084,
+        "ordinary_scheduled_and_signatures": 88462960
+      }
+    },
+    {
+      "cell": 261,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 101897074,
+        "ordinary_minimum_expiry": 97575371,
+        "ordinary_scheduled_expiry": 116731001,
+        "ordinary_positive_signatures": 107144508,
+        "ordinary_scheduled_and_signatures": 109580792
+      }
+    },
+    {
+      "cell": 262,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 90146212,
+        "ordinary_minimum_expiry": 96297295,
+        "ordinary_scheduled_expiry": 89918416,
+        "ordinary_positive_signatures": 95259786,
+        "ordinary_scheduled_and_signatures": 97192206
+      }
+    },
+    {
+      "cell": 263,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 86658345,
+        "ordinary_minimum_expiry": 85733794,
+        "ordinary_scheduled_expiry": 88398134,
+        "ordinary_positive_signatures": 95061490,
+        "ordinary_scheduled_and_signatures": 91785011
+      }
+    },
+    {
+      "cell": 264,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 136237455,
+        "ordinary_minimum_expiry": 135759000,
+        "ordinary_scheduled_expiry": 135979211,
+        "ordinary_positive_signatures": 131177958,
+        "ordinary_scheduled_and_signatures": 130258570
+      }
+    },
+    {
+      "cell": 265,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 137207794,
+        "ordinary_minimum_expiry": 137181212,
+        "ordinary_scheduled_expiry": 137296832,
+        "ordinary_positive_signatures": 130939621,
+        "ordinary_scheduled_and_signatures": 131072498
+      }
+    },
+    {
+      "cell": 266,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 84579705,
+        "ordinary_minimum_expiry": 84519959,
+        "ordinary_scheduled_expiry": 84735125,
+        "ordinary_positive_signatures": 90798541,
+        "ordinary_scheduled_and_signatures": 90736573
+      }
+    },
+    {
+      "cell": 267,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 111656873,
+        "ordinary_minimum_expiry": 111480620,
+        "ordinary_scheduled_expiry": 111672504,
+        "ordinary_positive_signatures": 111224246,
+        "ordinary_scheduled_and_signatures": 111108166
+      }
+    },
+    {
+      "cell": 268,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 73862502,
+        "ordinary_minimum_expiry": 73677411,
+        "ordinary_scheduled_expiry": 73773008,
+        "ordinary_positive_signatures": 80085629,
+        "ordinary_scheduled_and_signatures": 79952496
+      }
+    },
+    {
+      "cell": 269,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79031331,
+        "ordinary_minimum_expiry": 79316041,
+        "ordinary_scheduled_expiry": 78767124,
+        "ordinary_positive_signatures": 85255289,
+        "ordinary_scheduled_and_signatures": 85352833
+      }
+    },
+    {
+      "cell": 270,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 76846596,
+        "ordinary_minimum_expiry": 76856539,
+        "ordinary_scheduled_expiry": 76897297,
+        "ordinary_positive_signatures": 83057418,
+        "ordinary_scheduled_and_signatures": 83066133
+      }
+    },
+    {
+      "cell": 271,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 84698047,
+        "ordinary_minimum_expiry": 83192129,
+        "ordinary_scheduled_expiry": 85218001,
+        "ordinary_positive_signatures": 92255414,
+        "ordinary_scheduled_and_signatures": 88634845
+      }
+    },
+    {
+      "cell": 272,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78883122,
+        "ordinary_minimum_expiry": 78809029,
+        "ordinary_scheduled_expiry": 79090416,
+        "ordinary_positive_signatures": 85132951,
+        "ordinary_scheduled_and_signatures": 85027791
+      }
+    },
+    {
+      "cell": 273,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 82718033,
+        "ordinary_minimum_expiry": 82609250,
+        "ordinary_scheduled_expiry": 82753247,
+        "ordinary_positive_signatures": 88980176,
+        "ordinary_scheduled_and_signatures": 88749419
+      }
+    },
+    {
+      "cell": 274,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 92823959,
+        "ordinary_minimum_expiry": 88716549,
+        "ordinary_scheduled_expiry": 85558003,
+        "ordinary_positive_signatures": 92491330,
+        "ordinary_scheduled_and_signatures": 92045337
+      }
+    },
+    {
+      "cell": 275,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 82075915,
+        "ordinary_minimum_expiry": 82278464,
+        "ordinary_scheduled_expiry": 82283913,
+        "ordinary_positive_signatures": 88668373,
+        "ordinary_scheduled_and_signatures": 88481884
+      }
+    },
+    {
+      "cell": 276,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 146021162,
+        "ordinary_minimum_expiry": 151008118,
+        "ordinary_scheduled_expiry": 145447672,
+        "ordinary_positive_signatures": 145367160,
+        "ordinary_scheduled_and_signatures": 141635821
+      }
+    },
+    {
+      "cell": 277,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 134914996,
+        "ordinary_minimum_expiry": 133368200,
+        "ordinary_scheduled_expiry": 134517337,
+        "ordinary_positive_signatures": 128097995,
+        "ordinary_scheduled_and_signatures": 127858536
+      }
+    },
+    {
+      "cell": 278,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 102882622,
+        "ordinary_minimum_expiry": 101418458,
+        "ordinary_scheduled_expiry": 102067624,
+        "ordinary_positive_signatures": 115428404,
+        "ordinary_scheduled_and_signatures": 112229665
+      }
+    },
+    {
+      "cell": 279,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 112549241,
+        "ordinary_minimum_expiry": 112934451,
+        "ordinary_scheduled_expiry": 114066088,
+        "ordinary_positive_signatures": 112743954,
+        "ordinary_scheduled_and_signatures": 112945965
+      }
+    },
+    {
+      "cell": 280,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 73693505,
+        "ordinary_minimum_expiry": 73714038,
+        "ordinary_scheduled_expiry": 73686458,
+        "ordinary_positive_signatures": 79802081,
+        "ordinary_scheduled_and_signatures": 79766132
+      }
+    },
+    {
+      "cell": 281,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 80000372,
+        "ordinary_minimum_expiry": 79880740,
+        "ordinary_scheduled_expiry": 80173370,
+        "ordinary_positive_signatures": 86424995,
+        "ordinary_scheduled_and_signatures": 87451584
+      }
+    },
+    {
+      "cell": 282,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79266830,
+        "ordinary_minimum_expiry": 79564412,
+        "ordinary_scheduled_expiry": 79698753,
+        "ordinary_positive_signatures": 86589829,
+        "ordinary_scheduled_and_signatures": 86484702
+      }
+    },
+    {
+      "cell": 283,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79581834,
+        "ordinary_minimum_expiry": 79548082,
+        "ordinary_scheduled_expiry": 79213953,
+        "ordinary_positive_signatures": 85636035,
+        "ordinary_scheduled_and_signatures": 85432620
+      }
+    },
+    {
+      "cell": 284,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79661910,
+        "ordinary_minimum_expiry": 79731794,
+        "ordinary_scheduled_expiry": 79432757,
+        "ordinary_positive_signatures": 85974335,
+        "ordinary_scheduled_and_signatures": 85657079
+      }
+    },
+    {
+      "cell": 285,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 82959799,
+        "ordinary_minimum_expiry": 83053326,
+        "ordinary_scheduled_expiry": 83052576,
+        "ordinary_positive_signatures": 89761156,
+        "ordinary_scheduled_and_signatures": 89396542
+      }
+    },
+    {
+      "cell": 286,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 81502625,
+        "ordinary_minimum_expiry": 81483121,
+        "ordinary_scheduled_expiry": 81445711,
+        "ordinary_positive_signatures": 87796448,
+        "ordinary_scheduled_and_signatures": 87809535
+      }
+    },
+    {
+      "cell": 287,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 81132545,
+        "ordinary_minimum_expiry": 81122826,
+        "ordinary_scheduled_expiry": 81235963,
+        "ordinary_positive_signatures": 87415675,
+        "ordinary_scheduled_and_signatures": 87404253
+      }
+    },
+    {
+      "cell": 288,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 132524417,
+        "ordinary_minimum_expiry": 132194571,
+        "ordinary_scheduled_expiry": 132115170,
+        "ordinary_positive_signatures": 126294247,
+        "ordinary_scheduled_and_signatures": 126297169
+      }
+    },
+    {
+      "cell": 289,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 138322253,
+        "ordinary_minimum_expiry": 138127426,
+        "ordinary_scheduled_expiry": 138213410,
+        "ordinary_positive_signatures": 132444375,
+        "ordinary_scheduled_and_signatures": 132590164
+      }
+    },
+    {
+      "cell": 290,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 88009747,
+        "ordinary_minimum_expiry": 89067753,
+        "ordinary_scheduled_expiry": 88008159,
+        "ordinary_positive_signatures": 94533418,
+        "ordinary_scheduled_and_signatures": 94307121
+      }
+    },
+    {
+      "cell": 291,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 137083166,
+        "ordinary_minimum_expiry": 117491631,
+        "ordinary_scheduled_expiry": 132463257,
+        "ordinary_positive_signatures": 116830870,
+        "ordinary_scheduled_and_signatures": 120460286
+      }
+    },
+    {
+      "cell": 292,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 80568339,
+        "ordinary_minimum_expiry": 83528213,
+        "ordinary_scheduled_expiry": 83307623,
+        "ordinary_positive_signatures": 91802747,
+        "ordinary_scheduled_and_signatures": 89424202
+      }
+    },
+    {
+      "cell": 293,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 82422291,
+        "ordinary_minimum_expiry": 82019882,
+        "ordinary_scheduled_expiry": 81368507,
+        "ordinary_positive_signatures": 87987125,
+        "ordinary_scheduled_and_signatures": 87885714
+      }
+    },
+    {
+      "cell": 294,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 83632089,
+        "ordinary_minimum_expiry": 84049046,
+        "ordinary_scheduled_expiry": 85381078,
+        "ordinary_positive_signatures": 93218373,
+        "ordinary_scheduled_and_signatures": 91844498
+      }
+    },
+    {
+      "cell": 295,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 102123749,
+        "ordinary_minimum_expiry": 95566877,
+        "ordinary_scheduled_expiry": 93668171,
+        "ordinary_positive_signatures": 106880243,
+        "ordinary_scheduled_and_signatures": 105940216
+      }
+    },
+    {
+      "cell": 296,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 192454584,
+        "ordinary_minimum_expiry": 192310881,
+        "ordinary_scheduled_expiry": 192573374,
+        "ordinary_positive_signatures": 198427537,
+        "ordinary_scheduled_and_signatures": 198509711
+      }
+    },
+    {
+      "cell": 297,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 216036922,
+        "ordinary_minimum_expiry": 211818294,
+        "ordinary_scheduled_expiry": 212098513,
+        "ordinary_positive_signatures": 225700298,
+        "ordinary_scheduled_and_signatures": 224603420
+      }
+    },
+    {
+      "cell": 298,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 194336585,
+        "ordinary_minimum_expiry": 194376969,
+        "ordinary_scheduled_expiry": 194131960,
+        "ordinary_positive_signatures": 200513290,
+        "ordinary_scheduled_and_signatures": 200688030
+      }
+    },
+    {
+      "cell": 299,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 203541833,
+        "ordinary_minimum_expiry": 204267584,
+        "ordinary_scheduled_expiry": 202896004,
+        "ordinary_positive_signatures": 209510087,
+        "ordinary_scheduled_and_signatures": 209851793
+      }
+    },
+    {
+      "cell": 300,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 130533294,
+        "ordinary_minimum_expiry": 130132498,
+        "ordinary_scheduled_expiry": 130546747,
+        "ordinary_positive_signatures": 124669037,
+        "ordinary_scheduled_and_signatures": 124836704
+      }
+    },
+    {
+      "cell": 301,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 134471410,
+        "ordinary_minimum_expiry": 134695875,
+        "ordinary_scheduled_expiry": 134782913,
+        "ordinary_positive_signatures": 129514793,
+        "ordinary_scheduled_and_signatures": 129167539
+      }
+    },
+    {
+      "cell": 302,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 87683289,
+        "ordinary_minimum_expiry": 87640337,
+        "ordinary_scheduled_expiry": 87488205,
+        "ordinary_positive_signatures": 94193757,
+        "ordinary_scheduled_and_signatures": 94251671
+      }
+    },
+    {
+      "cell": 303,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 112418458,
+        "ordinary_minimum_expiry": 112378576,
+        "ordinary_scheduled_expiry": 112446374,
+        "ordinary_positive_signatures": 112064041,
+        "ordinary_scheduled_and_signatures": 112372833
+      }
+    },
+    {
+      "cell": 304,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 75930916,
+        "ordinary_minimum_expiry": 75868162,
+        "ordinary_scheduled_expiry": 75838794,
+        "ordinary_positive_signatures": 82119079,
+        "ordinary_scheduled_and_signatures": 82211371
+      }
+    },
+    {
+      "cell": 305,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 81913720,
+        "ordinary_minimum_expiry": 81598124,
+        "ordinary_scheduled_expiry": 81418712,
+        "ordinary_positive_signatures": 90963629,
+        "ordinary_scheduled_and_signatures": 90440455
+      }
+    },
+    {
+      "cell": 306,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78776757,
+        "ordinary_minimum_expiry": 78646964,
+        "ordinary_scheduled_expiry": 78669047,
+        "ordinary_positive_signatures": 84899628,
+        "ordinary_scheduled_and_signatures": 84892589
+      }
+    },
+    {
+      "cell": 307,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 78837744,
+        "ordinary_minimum_expiry": 78923409,
+        "ordinary_scheduled_expiry": 79064133,
+        "ordinary_positive_signatures": 85427666,
+        "ordinary_scheduled_and_signatures": 85120625
+      }
+    },
+    {
+      "cell": 308,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 198334545,
+        "ordinary_minimum_expiry": 197486873,
+        "ordinary_scheduled_expiry": 198018697,
+        "ordinary_positive_signatures": 204419331,
+        "ordinary_scheduled_and_signatures": 205955999
+      }
+    },
+    {
+      "cell": 309,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 196794213,
+        "ordinary_minimum_expiry": 196938286,
+        "ordinary_scheduled_expiry": 196691625,
+        "ordinary_positive_signatures": 203101459,
+        "ordinary_scheduled_and_signatures": 203381250
+      }
+    },
+    {
+      "cell": 310,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 199809917,
+        "ordinary_minimum_expiry": 201692793,
+        "ordinary_scheduled_expiry": 200397258,
+        "ordinary_positive_signatures": 207288252,
+        "ordinary_scheduled_and_signatures": 205429373
+      }
+    },
+    {
+      "cell": 311,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 197594382,
+        "ordinary_minimum_expiry": 197559583,
+        "ordinary_scheduled_expiry": 197978255,
+        "ordinary_positive_signatures": 203490661,
+        "ordinary_scheduled_and_signatures": 203462258
+      }
+    },
+    {
+      "cell": 312,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 130293124,
+        "ordinary_minimum_expiry": 130250286,
+        "ordinary_scheduled_expiry": 130040663,
+        "ordinary_positive_signatures": 124566416,
+        "ordinary_scheduled_and_signatures": 124763701
+      }
+    },
+    {
+      "cell": 313,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 133950129,
+        "ordinary_minimum_expiry": 134213993,
+        "ordinary_scheduled_expiry": 133538586,
+        "ordinary_positive_signatures": 127951923,
+        "ordinary_scheduled_and_signatures": 127583621
+      }
+    },
+    {
+      "cell": 314,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 85763626,
+        "ordinary_minimum_expiry": 85788169,
+        "ordinary_scheduled_expiry": 85970032,
+        "ordinary_positive_signatures": 92223292,
+        "ordinary_scheduled_and_signatures": 92035293
+      }
+    },
+    {
+      "cell": 315,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 112149000,
+        "ordinary_minimum_expiry": 112080209,
+        "ordinary_scheduled_expiry": 112381834,
+        "ordinary_positive_signatures": 111955332,
+        "ordinary_scheduled_and_signatures": 111817374
+      }
+    },
+    {
+      "cell": 316,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 77504336,
+        "ordinary_minimum_expiry": 77428497,
+        "ordinary_scheduled_expiry": 77997051,
+        "ordinary_positive_signatures": 83681000,
+        "ordinary_scheduled_and_signatures": 83693039
+      }
+    },
+    {
+      "cell": 317,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 80091126,
+        "ordinary_minimum_expiry": 80536122,
+        "ordinary_scheduled_expiry": 80290832,
+        "ordinary_positive_signatures": 86789205,
+        "ordinary_scheduled_and_signatures": 86281714
+      }
+    },
+    {
+      "cell": 318,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 82670040,
+        "ordinary_minimum_expiry": 82643625,
+        "ordinary_scheduled_expiry": 83261507,
+        "ordinary_positive_signatures": 89486586,
+        "ordinary_scheduled_and_signatures": 88682455
+      }
+    },
+    {
+      "cell": 319,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 79589124,
+        "ordinary_minimum_expiry": 79539337,
+        "ordinary_scheduled_expiry": 79485965,
+        "ordinary_positive_signatures": 86317831,
+        "ordinary_scheduled_and_signatures": 87030419
+      }
+    },
+    {
+      "cell": 320,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 197161211,
+        "ordinary_minimum_expiry": 204553697,
+        "ordinary_scheduled_expiry": 203727582,
+        "ordinary_positive_signatures": 204675247,
+        "ordinary_scheduled_and_signatures": 205099583
+      }
+    },
+    {
+      "cell": 321,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 194017958,
+        "ordinary_minimum_expiry": 194016785,
+        "ordinary_scheduled_expiry": 193926284,
+        "ordinary_positive_signatures": 200028080,
+        "ordinary_scheduled_and_signatures": 199914205
+      }
+    },
+    {
+      "cell": 322,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 193745586,
+        "ordinary_minimum_expiry": 193870246,
+        "ordinary_scheduled_expiry": 193729796,
+        "ordinary_positive_signatures": 200031820,
+        "ordinary_scheduled_and_signatures": 200010166
+      }
+    },
+    {
+      "cell": 323,
+      "passed": true,
+      "elapsed_ns_including_admission": {
+        "current_b3_equals_ordinary_indexed": 194547376,
+        "ordinary_minimum_expiry": 194427297,
+        "ordinary_scheduled_expiry": 194608624,
+        "ordinary_positive_signatures": 200861205,
+        "ordinary_scheduled_and_signatures": 200861124
+      }
+    }
+  ],
+  "inference": "No significance, universal winner, deployment advantage or distinct contribution is established.",
+  "timing_limits": "One exposed local factorial screen; elapsed times include content hashing, admissions, maintenance and lookups. CPU/RAM/energy not measured per candidate. Noise and different signature-cache memory are retained, not controlled away.",
+  "stop_decision": "No new Pi runs for cache-novelty validation: current B3 remains a conventional indexed cache; no distinct verification property or algorithm has been identified.",
+  "files_sha256": {
+    "acceptance.json": "27f744c051ff3d8dfee475fb6e9d86cfb0d07b51a024c0100e6cf8c33b380c6e",
+    "cells.jsonl": "4a3947938f9cc571db2108d262812cc22dac51a5a92389afaa1b1713f16aa5b4",
+    "journal-ack-at-expiry/checkpoint.json": "a8571570fe9aa5d7d892b5d98e00c4e4be8c06516fbd85acd90f10614c2e3c98",
+    "journal-ack-at-expiry/events.jsonl": "61c14328c168c237319c5b8acc726dca44e7ee5239840d4ebefb465502de042b",
+    "journal-clock-rollback/checkpoint.json": "f91e475436288060c7a3267eb57d452085d87d7ac8a0f8e966c507a0a0f972eb",
+    "journal-clock-rollback/events.jsonl": "f49eaada2eccbad610a283bc76ed1ba083024a29e25a538b81064307f33382c6",
+    "journal-historical/checkpoint.json": "6e765762269af55ebc50c9bbc7a5254f85ba127ad653714da661e41e2675a3a1",
+    "journal-historical/events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "journal-replacement-before-publication/checkpoint.json": "6e765762269af55ebc50c9bbc7a5254f85ba127ad653714da661e41e2675a3a1",
+    "journal-replacement-before-publication/events.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "journal-sign-at-expiry/checkpoint.json": "610462d6ee1828073e92d57daca5a10d80bddaacbdfa66bc8df1305e8c16db0a",
+    "journal-sign-at-expiry/events.jsonl": "ef73885ac4475333ea0aa739c2ff3b9fff4f3fbcd67c7be3dc82e3964157b449",
+    "journal-valid-and-duplicate/checkpoint.json": "288bda7e7c683d5756e91a43657fffddc2fc3424cec79b196d5823b4306e0de5",
+    "journal-valid-and-duplicate/events.jsonl": "44468bf2f85f489726db5c9dcd46213d6922174c4f796c4135a1c3083bf0ee44",
+    "journal-valid-and-duplicate/receipt.json": "868efbefadd511f9ec1a877ff8bc666dc675143baef72d535f47e2b9407e73a3",
+    "publication-input.json": "04c6ea154aad4a2b1c937300c70a8d2c7c84477702eceac553d661eff556e9c8",
+    "publication.json": "a7d1f314d166703cfc721e66bd53f453e851b5e8ff4f4583cd13e9c915cadcb5",
+    "review/original-screen-binary": "fddbd371d6a5dd9067009d0b8b94800ab1f57fe2cd2f435d9145dda84b0a932f",
+    "review/runtime-provenance.json": "0f8d215729cf9d848739202432825acac02e9fb89da2eaafb70e1b9175600825",
+    "summary.json": "a1f929975c56a13aeb22c1429658b4c534edbb936c7178010438b7547d125d03",
+    "synthetic-claim-variants.json": "c82d8bb64a8f23a15aca0e1a3f8803a126ca4d92b00e32aa1d60380c1066568a",
+    "trust.json": "d76c08560d06676bc2cd5a91ab73e506620d267b53a71ddc666cbaf1153c7e38"
+  }
+}

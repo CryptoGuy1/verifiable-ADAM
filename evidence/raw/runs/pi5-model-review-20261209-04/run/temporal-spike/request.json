@@ -1,0 +1,15 @@
+{
+  "context": {
+    "event_id": "temporal-spike",
+    "session_id": "synthetic-session",
+    "location_id": "synthetic-room",
+    "nonce": "974796cc9d3a04d1cea25f82b91954018c44ea80f6ede8847f0b5253b4f12e36",
+    "started_at_ms": 220000
+  },
+  "now_ms": 248225,
+  "current": true,
+  "heads": {
+    "sensor-a": "df196ce8efc87780f1ea02840181017f0cb26c3d3fb8fec7ab6e364b27eb6f5c",
+    "sensor-b": "cebeeed32234bd55c71bd0aaf53e0202da1d4803af10e7cb1d04761c7b7f64f8"
+  }
+}

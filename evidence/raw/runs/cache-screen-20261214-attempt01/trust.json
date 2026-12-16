@@ -1,0 +1,138 @@
+{
+  "registry": {
+    "version": 1,
+    "members": [
+      {
+        "id": "sensor-a",
+        "node_id": "local-a",
+        "role": "source",
+        "public_key": "d3bc2d298749dee77bdb2463138bb3dc99909e1298d4749ffe2a742c6237ae8a",
+        "revoked": false
+      },
+      {
+        "id": "sensor-b",
+        "node_id": "local-b",
+        "role": "source",
+        "public_key": "5f4d3f1d6a956d2fa6f8181ad4c820271108e44e6fa99cb26ee65031a1ad5580",
+        "revoked": false
+      },
+      {
+        "id": "sensor-role",
+        "node_id": "local-a",
+        "role": "sensor",
+        "public_key": "220090667a1c179df3c4e10d37148ce8c344b5a0f9bbc09d8afb76b26a6e0c4d",
+        "revoked": false
+      },
+      {
+        "id": "aggregator-role",
+        "node_id": "local-a",
+        "role": "aggregator",
+        "public_key": "69e48c03a71c1ff34bc87b043d4957bbadb010e0176583e0e1de89e691a7a50f",
+        "revoked": false
+      },
+      {
+        "id": "decision-role",
+        "node_id": "local-b",
+        "role": "decision",
+        "public_key": "0cfe49af4e506d10b81c818a2db37aae832db4f9c79f95423e5f76a5c743c068",
+        "revoked": false
+      },
+      {
+        "id": "coordinator",
+        "node_id": "local-b",
+        "role": "coordinator",
+        "public_key": "a1e9e4fe782788f00ddd868ccf941d9b37fd10fb1965a33d35e9ef886dc979ea",
+        "revoked": false
+      },
+      {
+        "id": "sensor-c",
+        "node_id": "synthetic-extra-source",
+        "role": "source",
+        "public_key": "e03dae96e8203d9078178b680c6b9d24487ee78fe48387374b44a9148a33d765",
+        "revoked": false
+      },
+      {
+        "id": "sensor-d",
+        "node_id": "synthetic-extra-source",
+        "role": "source",
+        "public_key": "49afa58750a969aa779d584ea0a7a36b57a8d800bfe81c35ecc5a00989ace868",
+        "revoked": false
+      }
+    ]
+  },
+  "policy": {
+    "version": 1,
+    "provenance": "Development application policy. Numerical governance checks follow ADAM sections 3.3-3.5; action names/alignment are explicit fixture choices, not a recovered client action table.",
+    "threshold_ppm": 800,
+    "event_budget_ms": 30000,
+    "evidence_ttl_ms": 30000,
+    "competition_window_ms": 1000,
+    "confidence_floor": 0.35,
+    "high_concentration_ppm": 5000,
+    "high_concentration_source": "trigger_reading",
+    "permitted_actions": [
+      "ContinueMonitoring",
+      "RequestHumanReview",
+      "VentilationAdvisory"
+    ],
+    "passive_actions": [
+      "ContinueMonitoring"
+    ],
+    "normal_alignment": {
+      "severity": "NONE",
+      "action": "ContinueMonitoring"
+    },
+    "anomaly_alignment": {
+      "severity": "LOW",
+      "action": "VentilationAdvisory"
+    },
+    "fallback_confidence": 0.5
+  },
+  "calibration": {
+    "version": 1,
+    "input_sha256": "4695ef655c495be1f1954847109dd101e23464886e976225ab5ff02383f86251",
+    "provenance": "Synthetic paired reference fixture; not SCD40 calibration or historical methane calibration.",
+    "synthetic": true,
+    "scale": 1000000,
+    "weights": [
+      {
+        "source_id": "sensor-a",
+        "paired_count": 500,
+        "residual_mean_ppm": 0.0,
+        "residual_variance_ppm2": 2.004008016032064,
+        "normalized_inverse_variance": 0.4,
+        "weight_units": 400000
+      },
+      {
+        "source_id": "sensor-b",
+        "paired_count": 500,
+        "residual_mean_ppm": 0.0,
+        "residual_variance_ppm2": 8.016032064128256,
+        "normalized_inverse_variance": 0.1,
+        "weight_units": 100000
+      },
+      {
+        "source_id": "sensor-c",
+        "paired_count": 500,
+        "residual_mean_ppm": 0.0,
+        "residual_variance_ppm2": 2.004008016032064,
+        "normalized_inverse_variance": 0.4,
+        "weight_units": 400000
+      },
+      {
+        "source_id": "sensor-d",
+        "paired_count": 500,
+        "residual_mean_ppm": 0.0,
+        "residual_variance_ppm2": 8.016032064128256,
+        "normalized_inverse_variance": 0.1,
+        "weight_units": 100000
+      }
+    ]
+  },
+  "voters": {
+    "sensor": "sensor-role",
+    "aggregator": "aggregator-role",
+    "decision": "decision-role"
+  },
+  "coordinator": "coordinator"
+}

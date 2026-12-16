@@ -1,0 +1,72 @@
+{
+  "audit_check_exit": 0,
+  "audit": {
+    "checkpoint": {
+      "payload": {
+        "coordinator_id": "coordinator",
+        "registry_hash": "212866fd2db00e6f69e34121b13f9196f9196eb0878b1c9490884d3ad3aa6935",
+        "sequence": 6,
+        "tip": "4dc7d80b5bfda856b3b4a07cfab019824492ae64119b165c016e42173abb6039"
+      },
+      "signature": "7f317fad592a329b877fbdf20240c12e4922e70c0a5ba993958765611894d2e9cacbf1482c85d40bf6b88349a57c5c9ea1686fa804ea0a5914940f21f9ee2f0d"
+    },
+    "independent_pin_supplied": true,
+    "rollback_protection": "requires an independently retained latest checkpoint",
+    "verified": true
+  },
+  "cases": [
+    {
+      "case": "weighted-normal",
+      "stage_status": "timed_out",
+      "reason": "stage has no selected recommendation",
+      "stage_reason": "reasoner_exhausted_event_budget",
+      "has_record": false,
+      "has_selected_recommendation": false
+    },
+    {
+      "case": "weighted-anomaly",
+      "stage_status": "timed_out",
+      "reason": "stage has no selected recommendation",
+      "stage_reason": "reasoner_exhausted_event_budget",
+      "has_record": false,
+      "has_selected_recommendation": false
+    },
+    {
+      "case": "temporal-spike",
+      "stage_status": "timed_out",
+      "reason": "stage has no selected recommendation",
+      "stage_reason": "reasoner_exhausted_event_budget",
+      "has_record": false,
+      "has_selected_recommendation": false
+    },
+    {
+      "case": "degraded-crew",
+      "stage_status": "timed_out",
+      "reason": "stage has no selected recommendation",
+      "stage_reason": "reasoner_exhausted_event_budget",
+      "has_record": false,
+      "has_selected_recommendation": false
+    },
+    {
+      "case": "missing-ballot",
+      "stage_status": "timed_out",
+      "reason": "stage has no selected recommendation",
+      "stage_reason": "reasoner_exhausted_event_budget",
+      "has_record": false,
+      "has_selected_recommendation": false
+    },
+    {
+      "case": "tampered-source",
+      "stage_status": null,
+      "reason": "invalid signature",
+      "stage_reason": null,
+      "has_record": false,
+      "has_selected_recommendation": false
+    }
+  ],
+  "authorization_receipts_found": 0,
+  "limitations": [
+    "Producer-supplied trust/checkpoint; no independent protected custody claim.",
+    "Mac recheck is not a device benchmark."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "payload": {
+    "context": {
+      "event_id": "temporal-spike",
+      "session_id": "synthetic-session",
+      "location_id": "synthetic-room",
+      "nonce": "80234aa63a9dcd6fb87e39a7d940b2aaa598de6277628821a74768d4a6e87f05",
+      "started_at_ms": 220000
+    },
+    "proposal_id": "5064ac4a55f22b642b8dca9191f157b1d287a305e700136bd4a107e70dd9f634",
+    "checkpoint": {
+      "payload": {
+        "sequence": 8,
+        "tip": "dde0c855c717317ab082ee703d1a72c332b4a90dd1fae435b7919d5bb7d686d6",
+        "registry_hash": "ff8266e724eee7ccf993ccd6e872cc67643d33a7b61aa9c2344abfb0874a0731",
+        "coordinator_id": "coordinator"
+      },
+      "signature": "43b788c15fed081175ca99ff9e9326dc89b8ee758a226041449c8ce87eaede1febb6f0ab7ab44283a04c4e4d6b4ae8539ce5095b8c9c282c832b32e8c224830d"
+    },
+    "reservation": {
+      "sequence": 8,
+      "previous": "503d63dc1bafce9fdaaff35ece46581dd46fb03c4e6d1195570294591595e7cb",
+      "event": {
+        "kind": "release_reservation",
+        "context": {
+          "event_id": "temporal-spike",
+          "session_id": "synthetic-session",
+          "location_id": "synthetic-room",
+          "nonce": "80234aa63a9dcd6fb87e39a7d940b2aaa598de6277628821a74768d4a6e87f05",
+          "started_at_ms": 220000
+        },
+        "proposal_id": "5064ac4a55f22b642b8dca9191f157b1d287a305e700136bd4a107e70dd9f634",
+        "outcome": "advisory_release_reserved",
+        "at_ms": 245148
+      }
+    },
+    "advisory": {
+      "classification": "NORMAL",
+      "confidence": 0.6,
+      "severity": "LOW",
+      "recommended_action": "ContinueMonitoring",
+      "requires_human_review": false
+    },
+    "authorized_at_ms": 245177
+  },
+  "signature": "4368a88fb763d1045b962505b9496f7d3ce4989896b9ac6eb716497a2cfd775ef6b18172d0af4560345fcf6e43ee74337cdcb77cf5e883c075b2f3c3a2c6ba04"
+}

@@ -1,0 +1,8 @@
+Preparing local qwen3:0.6b before agent evidence capture...
+weighted-normal: verified_current_awaiting_recording
+weighted-anomaly: verified_current_awaiting_recording
+temporal-spike: verified_current_awaiting_recording
+temporal-spike: advisory authorization durably recorded
+degraded-crew: withheld_before_decision
+missing-ballot: unconfirmed
+tampered-source: withheld_before_decision

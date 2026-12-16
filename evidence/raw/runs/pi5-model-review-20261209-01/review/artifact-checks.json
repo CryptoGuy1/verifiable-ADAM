@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "check": "normal-private",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "accepted": true,
+        "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+        "private_fusion_verified": true,
+        "authenticated_crew_classification": "NORMAL",
+        "full_decision_processing_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "check": "normal-disclosed",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "outcome": "verified_current_awaiting_recording",
+        "reason": "independent public-disclosure checks passed; durable recording/release not implemented",
+        "signatures_verified": 6,
+        "fusion_classification": "NORMAL",
+        "crew_classification": "NORMAL",
+        "private_proof_verified": false,
+        "action_released": false
+      },
+      "stderr": ""
+    },
+    {
+      "check": "audit",
+      "exit": 0,
+      "passed": true,
+      "report": {
+        "checkpoint": {
+          "payload": {
+            "coordinator_id": "coordinator",
+            "registry_hash": "fa2500f35733d6ef29e8a9f9582675fdc3363a9fc8c6deaf345d9ae9b3c7add4",
+            "sequence": 8,
+            "tip": "bebe753d63a8c1d8776e6b0a9afe6cdd74d0c7800a4f1e7d3c6ed0cd009525f5"
+          },
+          "signature": "26ec7e2b675ab4fd8b00dc2aa2f928f2287bbd69cadc8b8c726a8e02abc4f9fb2717e3d44f40c482ab207e5e705a6a6628e5e0c9f1f2cc00bc3491b6aabd1705"
+        },
+        "independent_pin_supplied": true,
+        "rollback_protection": "requires an independently retained latest checkpoint",
+        "verified": true
+      },
+      "stderr": ""
+    }
+  ],
+  "all_checks_passed": true,
+  "authorization_receipts_found": 0,
+  "limits": [
+    "The single-copy trust/checkpoint supplied here are operator-provided baseline inputs, not proof of protected independent pin custody.",
+    "Same-name transfer directories merged run and measurement files; source-directory separation is not preserved."
+  ]
+}

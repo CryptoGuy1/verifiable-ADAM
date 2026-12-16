@@ -1,0 +1,184 @@
+{
+  "prepared_date": "2026-12-16",
+  "task": "TID-7",
+  "source_checkout": "/Users/greatadams/Desktop/dev/verifiableA",
+  "base_commit": "1d6b30b23d7465620178a8f20d8e889cb324dc43",
+  "origin": "git@github.com:CryptoGuy1/verifiable-ADAM.git",
+  "repository_visibility": "public",
+  "visibility_evidence": "GitHub repository metadata: private=false, visibility=public, default_branch=master; read 2026-12-16 without authentication",
+  "owner_worktree_status_preserved": [
+    " M docs/project-status.md",
+    " M specs/contribution-and-comparison.md",
+    " M specs/requirements-traceability.md",
+    "?? CREW.md",
+    "?? specs/novelty-candidate-v1.md",
+    "?? specs/novelty-screen-v1.md"
+  ],
+  "unchanged_document_copies": [
+    {
+      "original_path": "/Users/greatadams/Desktop/dev/verifiableA/specs/novelty-candidate-v1.md",
+      "published_path": "specs/novelty-candidate-v1.md",
+      "sha256": "d0da9c33beee456c526199a1dc1dc2c803256b3e733bd041a64a4036684b7c8d",
+      "bytes": 17074,
+      "provenance": "owner untracked working-tree document"
+    },
+    {
+      "original_path": "/Users/greatadams/Desktop/dev/verifiableA/specs/novelty-screen-v1.md",
+      "published_path": "specs/novelty-screen-v1.md",
+      "sha256": "9521b96fa07605cec71c16207ca3599690d45db2f132edbc8cd30658c2cf67ec",
+      "bytes": 19367,
+      "provenance": "owner untracked working-tree document"
+    },
+    {
+      "original_path": "/Users/greatadams/.capy/artifacts/captain-principal-investigator/handoffs/VERA-7/proofkv-zkarc-reconciled-review.md",
+      "published_path": "docs/reviews/proofkv-zkarc-reconciled-review.md",
+      "sha256": "8b04c318e2bbb6f431d78895a603c4e8fc4ed83719247a27d93c70c92b6b2446",
+      "bytes": 9674,
+      "provenance": "retained accepted scoped review, not overall acceptance"
+    }
+  ],
+  "governing_originals_not_redistributed": [
+    {
+      "path": "/Users/greatadams/Downloads/veri_ADAM_Research_Proposal.docx",
+      "sha256": "fb2842ac3e8462266a09b320f40f6fa453807897a9aef7d85c790863d84548c9",
+      "bytes": 44305,
+      "depth": "nonempty DOCX document-order paragraphs 19\u201332, 68\u201387; especially 25,31\u201332",
+      "redistributed": false
+    },
+    {
+      "path": "/Users/greatadams/Downloads/veri_ADAM_CO2_Experimental_Protocol.docx",
+      "sha256": "20369610ddf39a0a03d848c683f1efb276501c2629d32ded0b0dfa4db6a3eabd",
+      "bytes": 44546,
+      "depth": "nonempty DOCX document-order paragraphs 67\u2013174, including table cells; especially 90,92\u201393,153,174",
+      "redistributed": false
+    }
+  ],
+  "raw_inventory": "inventory.tsv",
+  "raw_files_were_tracked_at_base": false,
+  "classification": {
+    "archive_counts": {
+      "runs/pi-evidence-20261207T165003Z": {
+        "files": 192,
+        "bytes": 1295198,
+        "published_originals": 165,
+        "withheld": 27
+      },
+      "runs/pi5-model-review-20261209-01": {
+        "files": 48,
+        "bytes": 393849,
+        "published_originals": 39,
+        "withheld": 9
+      },
+      "runs/pi5-model-review-20261209-02": {
+        "files": 38,
+        "bytes": 291330,
+        "published_originals": 30,
+        "withheld": 8
+      },
+      "runs/pi5-model-review-20261209-03": {
+        "files": 78,
+        "bytes": 744884,
+        "published_originals": 66,
+        "withheld": 12
+      },
+      "runs/pi5-model-review-20261209-04": {
+        "files": 51,
+        "bytes": 409880,
+        "published_originals": 40,
+        "withheld": 11
+      },
+      "runs/pi5-compact-review-20261214-01": {
+        "files": 104,
+        "bytes": 1148421,
+        "published_originals": 81,
+        "withheld": 23
+      },
+      "runs/pi5-compact-repeat-20261214T132014Z-review": {
+        "files": 96,
+        "bytes": 928745,
+        "published_originals": 80,
+        "withheld": 16
+      },
+      "runs/pi5-explanation-trial-20261214T141155Z-review": {
+        "files": 42,
+        "bytes": 329127,
+        "published_originals": 32,
+        "withheld": 10
+      },
+      "runs/pi5-baseline-control-20261214T153921Z-review": {
+        "files": 99,
+        "bytes": 959870,
+        "published_originals": 80,
+        "withheld": 19
+      },
+      "runs/cache-screen-20261214-attempt01": {
+        "files": 5,
+        "bytes": 4408357,
+        "published_originals": 4,
+        "withheld": 1
+      },
+      "runs/cache-screen-20261214-attempt01-disposition.json": {
+        "files": 1,
+        "bytes": 991,
+        "published_originals": 1,
+        "withheld": 0
+      },
+      "runs/cache-screen-20261214-attempt02": {
+        "files": 22,
+        "bytes": 8271991,
+        "published_originals": 18,
+        "withheld": 4
+      },
+      "runs/cache-screen-20261214-attempt02-analysis.json": {
+        "files": 1,
+        "bytes": 122139,
+        "published_originals": 1,
+        "withheld": 0
+      },
+      "runs/cache-screen-20261214-attempt02-post-close-review.json": {
+        "files": 1,
+        "bytes": 4792,
+        "published_originals": 1,
+        "withheld": 0
+      }
+    },
+    "file_count": 778,
+    "published_originals": 638,
+    "withheld": 140,
+    "published_bytes": 8863499,
+    "largest_published_file_bytes": 3510554,
+    "secret_pattern_hits": [],
+    "sensitive_schema_names_not_values": {
+      "seed:int": 8
+    },
+    "unclassified_hex_paths_not_values": {
+      "/*/invalidations/*/claim_id": 25,
+      "/invalidations/*/claim_id": 25,
+      "/scenarios/*/report/errors/*/actual_active/*": 10
+    },
+    "key_sized_byte_array_paths_not_values": {},
+    "retained_review_hash_checks": [
+      {
+        "archive_root": "runs/pi-evidence-20261207T165003Z",
+        "review_inventory_entries": 189,
+        "failures": []
+      },
+      {
+        "archive_root": "runs/pi5-compact-review-20261214-01",
+        "review_inventory_entries": 101,
+        "failures": []
+      },
+      {
+        "archive_root": "runs/pi5-compact-repeat-20261214T132014Z-review",
+        "review_inventory_entries": 93,
+        "failures": []
+      },
+      {
+        "archive_root": "runs/pi5-baseline-control-20261214T153921Z-review",
+        "review_inventory_entries": 94,
+        "failures": []
+      }
+    ]
+  },
+  "scope": "Existing evidence publication only. No new research, implementation, experiment or claim-status adoption. Restricted originals remain unchanged locally."
+}
