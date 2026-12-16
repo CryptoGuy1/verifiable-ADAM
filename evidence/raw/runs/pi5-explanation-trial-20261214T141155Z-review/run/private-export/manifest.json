@@ -1,0 +1,8 @@
+{
+  "currentness": "saved requests are development replay inputs; a live verifier must supply its own trusted time, challenge and heads",
+  "data_kind": "synthetic",
+  "full_decision_processing_proved": false,
+  "kind": "private-claim-development-package",
+  "pi_deployment": false,
+  "trust": "registry/policy and latest checkpoint must be independently trusted; the copied checkpoint alone is not an independent rollback pin"
+}

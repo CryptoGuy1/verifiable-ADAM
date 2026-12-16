@@ -1,0 +1,36 @@
+{
+  "claim": "development operation counts; no efficiency advantage asserted",
+  "dependency_cache": {
+    "cache_hits": 0,
+    "claims_invalidated": 0,
+    "expiry_claims_scanned": 0,
+    "full_checks": 1,
+    "head_comparisons": 0,
+    "index_links_visited": 0,
+    "input_bytes_hashed": 18259,
+    "signatures_verified": 6,
+    "snapshot_keys_scanned": 0
+  },
+  "dependency_maintenance": {
+    "cache_hits": 0,
+    "claims_invalidated": 1,
+    "expiry_claims_scanned": 1,
+    "full_checks": 0,
+    "head_comparisons": 0,
+    "index_links_visited": 6,
+    "input_bytes_hashed": 13410,
+    "signatures_verified": 0,
+    "snapshot_keys_scanned": 10
+  },
+  "ordinary": {
+    "cache_hits": 0,
+    "claims_invalidated": 0,
+    "expiry_claims_scanned": 0,
+    "full_checks": 1,
+    "head_comparisons": 0,
+    "index_links_visited": 0,
+    "input_bytes_hashed": 18259,
+    "signatures_verified": 6,
+    "snapshot_keys_scanned": 0
+  }
+}

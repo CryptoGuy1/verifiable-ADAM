@@ -1,0 +1,15 @@
+{
+  "context": {
+    "event_id": "weighted-normal",
+    "session_id": "synthetic-session",
+    "location_id": "synthetic-room",
+    "nonce": "8bab8c36189b637b07f019de44b761a7087e5264249127438600ffe488623d36",
+    "started_at_ms": 100000
+  },
+  "now_ms": 128904,
+  "current": true,
+  "heads": {
+    "sensor-a": "471c22705aa558652a26b7179e11523ec7a378198180eb921ef34ca20c213cde",
+    "sensor-b": "a932798081bb443ad47ed0a5f39bbd8c1d58d2897496272810e6c1be874dc179"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "action_released": false,
+  "data_kind": "synthetic",
+  "keys": "OS-random ephemeral; each role key owned by its worker",
+  "kind": "weighted-authenticated-agent-runtime",
+  "mode": "llama",
+  "model": "qwen3:0.6b",
+  "pi_deployment": false,
+  "private_full_decision_processing_proved": false,
+  "private_fusion_proof_implemented": true,
+  "ui_updated": false
+}

@@ -1,0 +1,15 @@
+{
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "git_head": "fcfb27d0173577e6a3f0e4da6148fdfeadc687c9",
+  "binary_sha256": "fddbd371d6a5dd9067009d0b8b94800ab1f57fe2cd2f435d9145dda84b0a932f",
+  "source_hashes": {
+    "crates/records/src/checker.rs": "6d5d55d05724157d6c8951d91c0bcf41fa928dcc1d53914e65353063ae4c6b07",
+    "crates/records/src/reuse.rs": "050cfef2982a812106b36e3656f8021923013c92a3471f5438a75ec88150e5ea",
+    "crates/records/examples/cache_screen.rs": "c86a113a75eda305ddf89555f22e26eaeea43f4916d8c7b3eb1d9bcda7406c57",
+    "crates/records/examples/screen_support/mod.rs": "304275cebf504fa79a6a84ba702ed9aa5b796b6a0961b2524945bec8db0dba70"
+  },
+  "source_capture_note": "checker/reuse unchanged during attempt02; screen driver now includes prospective publication-lock harness correction and publication-only mode. Original embedded screen_source_sha256 in summary identifies the executed driver version; do not claim current driver bytes are identical.",
+  "measurement_limits": "one local process, no device isolation, no per-candidate CPU/RAM/energy; elapsed directional screen only"
+}

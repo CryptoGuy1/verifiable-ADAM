@@ -1,0 +1,22 @@
+{
+  "all_passed": false,
+  "cells": 324,
+  "changed_fraction": "ceil(requested fraction times complete snapshot size); actual changed key counts reported, including rounding at small snapshots",
+  "checker_source_sha256": "28f63b4c870403e7107104684038c8c73f55fa87c7a93d3be07a2f84f599d3c6",
+  "claim_variants": "salted proposals over two synthetic events with four logical sources; not independent trials or physical sensors",
+  "confirmatory": false,
+  "distinct_contribution_established": false,
+  "evidence_kind": "exposed-synthetic-local-development-screen",
+  "queries": 57996,
+  "remaining_gaps": [
+    "live authenticated remote updates and concurrent-head publication gate",
+    "protected provisioning and rollback pins",
+    "physical validation",
+    "Pi cost/resource sessions",
+    "full-text novelty distinction"
+  ],
+  "reuse_source_sha256": "2ac26577737eddd87b71bba1145da6677ec9d1ca19f5b79eeb51ec3c9d52f707",
+  "screen_source_sha256": "c2d0456f7c0ab09cc478aca75e33312244cd1425d80b35f4f44992ada49bfc0a",
+  "timing_scope": "in-process elapsed update plus check; source generation, parse/export and reset excluded; not CPU, transport, proof, storage, energy or full event timing",
+  "updates": 11664
+}

@@ -1,0 +1,15 @@
+{
+  "context": {
+    "event_id": "degraded-crew",
+    "session_id": "synthetic-session",
+    "location_id": "synthetic-room",
+    "nonce": "f668e8ebc90e0c6acb1a5df237038fff740010610b085a4a646cffa93c238b66",
+    "started_at_ms": 280000
+  },
+  "now_ms": 280017,
+  "current": true,
+  "heads": {
+    "sensor-a": "38d9803501e143c56ef7a3e780bc790d2f8b7e347ea72f672f6b900717f3a5ec",
+    "sensor-b": "01cbdea9072a0afb57cfcdf8a23173d1c9e722eec7a123e626e9c204c587cd56"
+  }
+}

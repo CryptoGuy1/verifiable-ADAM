@@ -1,0 +1,600 @@
+2026-12-09T11:53:51Z
+temp=65.3'C
+throttled=0x0
+    PID   RSS %CPU COMMAND
+   1542 1292816 0.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1332        1662          33        1149        2716
+Swap:           2047           0        2047
+2026-12-09T11:53:53Z
+temp=75.7'C
+throttled=0x0
+    PID   RSS %CPU COMMAND
+   1542 1298992 1.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1357        1634          33        1152        2691
+Swap:           2047           0        2047
+2026-12-09T11:53:55Z
+temp=80.7'C
+throttled=0x0
+    PID   RSS %CPU COMMAND
+   1542 1299040 3.5 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1354        1637          33        1152        2695
+Swap:           2047           0        2047
+2026-12-09T11:53:57Z
+temp=82.3'C
+throttled=0x80008
+    PID   RSS %CPU COMMAND
+   1542 1299104 5.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1351        1640          33        1152        2697
+Swap:           2047           0        2047
+2026-12-09T11:53:59Z
+temp=84.0'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1299104 6.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1345        1646          33        1152        2703
+Swap:           2047           0        2047
+2026-12-09T11:54:01Z
+temp=85.1'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1299168 8.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1339        1652          33        1152        2709
+Swap:           2047           0        2047
+2026-12-09T11:54:03Z
+temp=85.1'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1299168 10.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1333        1658          33        1152        2716
+Swap:           2047           0        2047
+2026-12-09T11:54:05Z
+temp=85.6'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1299216 11.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1328        1663          33        1152        2720
+Swap:           2047           0        2047
+2026-12-09T11:54:07Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1320208 13.4 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1353        1638          33        1152        2695
+Swap:           2047           0        2047
+2026-12-09T11:54:09Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1320784 14.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1350        1641          33        1152        2699
+Swap:           2047           0        2047
+2026-12-09T11:54:11Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1320784 16.5 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1349        1642          33        1152        2699
+Swap:           2047           0        2047
+2026-12-09T11:54:13Z
+temp=84.0'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1320784 18.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1346        1645          33        1152        2702
+Swap:           2047           0        2047
+2026-12-09T11:54:15Z
+temp=84.5'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1320784 19.5 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1344        1647          33        1152        2705
+Swap:           2047           0        2047
+2026-12-09T11:54:17Z
+temp=84.0'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1320784 21.1 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1341        1650          33        1152        2707
+Swap:           2047           0        2047
+2026-12-09T11:54:19Z
+temp=85.6'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1320784 22.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1340        1651          33        1152        2709
+Swap:           2047           0        2047
+2026-12-09T11:54:21Z
+temp=85.1'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1320784 23.7 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1332        1659          33        1152        2716
+Swap:           2047           0        2047
+2026-12-09T11:54:23Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 24.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1484        1506          33        1153        2564
+Swap:           2047           0        2047
+2026-12-09T11:54:25Z
+temp=84.5'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 26.4 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1482        1508          33        1153        2566
+Swap:           2047           0        2047
+2026-12-09T11:54:27Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 27.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1480        1510          33        1153        2568
+Swap:           2047           0        2047
+2026-12-09T11:54:29Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 29.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1482        1508          33        1153        2566
+Swap:           2047           0        2047
+2026-12-09T11:54:32Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 30.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1479        1511          33        1153        2569
+Swap:           2047           0        2047
+2026-12-09T11:54:34Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 32.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1477        1513          33        1153        2571
+Swap:           2047           0        2047
+2026-12-09T11:54:36Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 33.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1475        1515          33        1153        2573
+Swap:           2047           0        2047
+2026-12-09T11:54:38Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 34.7 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1477        1514          33        1153        2571
+Swap:           2047           0        2047
+2026-12-09T11:54:40Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 36.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1474        1516          33        1153        2574
+Swap:           2047           0        2047
+2026-12-09T11:54:42Z
+temp=87.8'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1463504 37.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1474        1517          33        1153        2575
+Swap:           2047           0        2047
+2026-12-09T11:54:44Z
+temp=88.4'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1463504 38.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1510        1480          33        1153        2538
+Swap:           2047           0        2047
+2026-12-09T11:54:46Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 39.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1505        1486          33        1153        2543
+Swap:           2047           0        2047
+2026-12-09T11:54:48Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 41.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1497        1493          33        1153        2551
+Swap:           2047           0        2047
+2026-12-09T11:54:50Z
+temp=87.3'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1463504 42.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1485        1505          33        1153        2563
+Swap:           2047           0        2047
+2026-12-09T11:54:52Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1463504 43.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1474        1516          33        1153        2574
+Swap:           2047           0        2047
+2026-12-09T11:54:54Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 45.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1627        1363          33        1153        2421
+Swap:           2047           0        2047
+2026-12-09T11:54:56Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 46.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1626        1364          33        1153        2422
+Swap:           2047           0        2047
+2026-12-09T11:54:58Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 47.4 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1624        1366          33        1153        2424
+Swap:           2047           0        2047
+2026-12-09T11:55:00Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 48.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1624        1367          33        1153        2424
+Swap:           2047           0        2047
+2026-12-09T11:55:02Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 49.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1622        1369          33        1153        2427
+Swap:           2047           0        2047
+2026-12-09T11:55:04Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 51.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1621        1369          33        1153        2427
+Swap:           2047           0        2047
+2026-12-09T11:55:06Z
+temp=88.4'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1606928 52.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1621        1369          33        1153        2427
+Swap:           2047           0        2047
+2026-12-09T11:55:08Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 53.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1620        1370          33        1153        2428
+Swap:           2047           0        2047
+2026-12-09T11:55:10Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 54.4 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1621        1369          33        1153        2427
+Swap:           2047           0        2047
+2026-12-09T11:55:12Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 55.5 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1619        1371          33        1153        2429
+Swap:           2047           0        2047
+2026-12-09T11:55:14Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 56.7 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1625        1366          33        1153        2424
+Swap:           2047           0        2047
+2026-12-09T11:55:16Z
+temp=86.7'C
+throttled=0xe0008
+    PID   RSS %CPU COMMAND
+   1542 1606928 57.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1619        1371          33        1153        2429
+Swap:           2047           0        2047
+2026-12-09T11:55:18Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 58.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1615        1375          33        1153        2433
+Swap:           2047           0        2047
+2026-12-09T11:55:20Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1606928 60.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1614        1376          33        1153        2434
+Swap:           2047           0        2047
+2026-12-09T11:55:22Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748224 60.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1764        1226          33        1153        2284
+Swap:           2047           0        2047
+2026-12-09T11:55:24Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748224 62.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1762        1228          33        1153        2286
+Swap:           2047           0        2047
+2026-12-09T11:55:26Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748224 63.1 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1775        1215          33        1153        2273
+Swap:           2047           0        2047
+2026-12-09T11:55:28Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748224 64.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1776        1214          33        1153        2272
+Swap:           2047           0        2047
+2026-12-09T11:55:30Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748224 65.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1776        1214          33        1153        2272
+Swap:           2047           0        2047
+2026-12-09T11:55:32Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748224 66.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1773        1217          33        1153        2275
+Swap:           2047           0        2047
+2026-12-09T11:55:34Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 67.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1769        1222          33        1153        2280
+Swap:           2047           0        2047
+2026-12-09T11:55:36Z
+temp=87.3'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 68.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1765        1225          33        1153        2283
+Swap:           2047           0        2047
+2026-12-09T11:55:38Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 69.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1761        1229          33        1153        2287
+Swap:           2047           0        2047
+2026-12-09T11:55:40Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 70.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1759        1231          33        1153        2289
+Swap:           2047           0        2047
+2026-12-09T11:55:42Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 71.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1756        1234          33        1153        2292
+Swap:           2047           0        2047
+2026-12-09T11:55:44Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 72.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1754        1236          33        1153        2294
+Swap:           2047           0        2047
+2026-12-09T11:55:46Z
+temp=84.5'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 73.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1752        1238          33        1153        2296
+Swap:           2047           0        2047
+2026-12-09T11:55:48Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 74.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1752        1238          33        1153        2296
+Swap:           2047           0        2047
+2026-12-09T11:55:51Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1748240 75.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1751        1238          33        1153        2297
+Swap:           2047           0        2047
+2026-12-09T11:55:53Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 76.1 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1892        1098          33        1153        2156
+Swap:           2047           0        2047
+2026-12-09T11:55:55Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 77.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1891        1099          33        1153        2157
+Swap:           2047           0        2047
+2026-12-09T11:55:57Z
+temp=85.1'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 78.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1891        1099          33        1153        2157
+Swap:           2047           0        2047
+2026-12-09T11:55:59Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 78.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1890        1100          33        1153        2159
+Swap:           2047           0        2047
+2026-12-09T11:56:01Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 79.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1888        1102          33        1153        2160
+Swap:           2047           0        2047
+2026-12-09T11:56:03Z
+temp=87.3'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 80.7 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1889        1100          33        1153        2159
+Swap:           2047           0        2047
+2026-12-09T11:56:05Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 81.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1890        1100          33        1153        2158
+Swap:           2047           0        2047
+2026-12-09T11:56:07Z
+temp=85.6'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 82.5 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1889        1101          33        1153        2159
+Swap:           2047           0        2047
+2026-12-09T11:56:09Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 83.3 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1889        1101          33        1153        2159
+Swap:           2047           0        2047
+2026-12-09T11:56:11Z
+temp=87.3'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 84.2 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1887        1102          33        1153        2161
+Swap:           2047           0        2047
+2026-12-09T11:56:13Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 85.0 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1908        1081          33        1153        2140
+Swap:           2047           0        2047
+2026-12-09T11:56:15Z
+temp=86.2'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 85.9 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1907        1083          33        1153        2141
+Swap:           2047           0        2047
+2026-12-09T11:56:17Z
+temp=87.3'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 86.8 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1902        1088          33        1153        2146
+Swap:           2047           0        2047
+2026-12-09T11:56:19Z
+temp=86.7'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 87.6 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1897        1093          33        1153        2151
+Swap:           2047           0        2047
+2026-12-09T11:56:21Z
+temp=84.5'C
+throttled=0xe0006
+    PID   RSS %CPU COMMAND
+   1542 1891088 88.5 /home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 3 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui
+               total        used        free      shared  buff/cache   available
+Mem:            4049        1892        1098          33        1153        2156
+Swap:           2047           0        2047

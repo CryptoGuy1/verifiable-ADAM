@@ -1,0 +1,108 @@
+{
+  "registry": {
+    "version": 1,
+    "members": [
+      {
+        "id": "sensor-a",
+        "node_id": "local-a",
+        "role": "source",
+        "public_key": "5c9ccd52b5b4c0dcb2fb9038ea22dceeffe63f69cea927ff51c7ef15e480b640",
+        "revoked": false
+      },
+      {
+        "id": "sensor-b",
+        "node_id": "local-b",
+        "role": "source",
+        "public_key": "8a338c88fadd68cf41dcd286cf4d658e47a503e37d6f781b47436e111c960bf0",
+        "revoked": false
+      },
+      {
+        "id": "sensor-role",
+        "node_id": "local-a",
+        "role": "sensor",
+        "public_key": "d62e42dfd3393a4b03a924fc1d055f18593b25227d6f281a1e5e0bb11372f4cc",
+        "revoked": false
+      },
+      {
+        "id": "aggregator-role",
+        "node_id": "local-a",
+        "role": "aggregator",
+        "public_key": "c5302aa2319691c634701f14ed071105028da0f04f53241b351aa1e0c96f0aa6",
+        "revoked": false
+      },
+      {
+        "id": "decision-role",
+        "node_id": "local-b",
+        "role": "decision",
+        "public_key": "e341222933dfa27c21a246172c53d1f7703998782514cdc4b511b2ef9a077453",
+        "revoked": false
+      },
+      {
+        "id": "coordinator",
+        "node_id": "local-b",
+        "role": "coordinator",
+        "public_key": "55f77340569062a0807912450aff991bb04fa01b8bce4ce4d15bc0621225f050",
+        "revoked": false
+      }
+    ]
+  },
+  "policy": {
+    "version": 1,
+    "provenance": "Development application policy. Numerical governance checks follow ADAM sections 3.3-3.5; action names/alignment are explicit fixture choices, not a recovered client action table.",
+    "threshold_ppm": 800,
+    "event_budget_ms": 30000,
+    "evidence_ttl_ms": 30000,
+    "competition_window_ms": 1000,
+    "confidence_floor": 0.35,
+    "high_concentration_ppm": 5000,
+    "high_concentration_source": "trigger_reading",
+    "permitted_actions": [
+      "ContinueMonitoring",
+      "RequestHumanReview",
+      "VentilationAdvisory"
+    ],
+    "passive_actions": [
+      "ContinueMonitoring"
+    ],
+    "normal_alignment": {
+      "severity": "NONE",
+      "action": "ContinueMonitoring"
+    },
+    "anomaly_alignment": {
+      "severity": "LOW",
+      "action": "VentilationAdvisory"
+    },
+    "fallback_confidence": 0.5
+  },
+  "calibration": {
+    "version": 1,
+    "input_sha256": "31ee7a6ffe8f255df1dcb94d360eec96660471b276b2245160438d0982944f54",
+    "provenance": "Synthetic paired reference fixture; not SCD40 calibration or historical methane calibration.",
+    "synthetic": true,
+    "scale": 1000000,
+    "weights": [
+      {
+        "source_id": "sensor-a",
+        "paired_count": 500,
+        "residual_mean_ppm": 0.0,
+        "residual_variance_ppm2": 2.004008016032064,
+        "normalized_inverse_variance": 0.8,
+        "weight_units": 800000
+      },
+      {
+        "source_id": "sensor-b",
+        "paired_count": 500,
+        "residual_mean_ppm": 0.0,
+        "residual_variance_ppm2": 8.016032064128256,
+        "normalized_inverse_variance": 0.2,
+        "weight_units": 200000
+      }
+    ]
+  },
+  "voters": {
+    "sensor": "sensor-role",
+    "aggregator": "aggregator-role",
+    "decision": "decision-role"
+  },
+  "coordinator": "coordinator"
+}

@@ -1,0 +1,8 @@
+{
+  "version": "numeric-prose-review/v1",
+  "run": "runs/pi5-explanation-trial-20261214T141155Z",
+  "responses_reviewed": 0,
+  "responses_with_detected_contradictions": 0,
+  "prose_verified": false,
+  "results": []
+}

@@ -1,0 +1,8 @@
+{
+  "accepted": true,
+  "reason": "bounded weighted fusion proved from two authenticated commitments; crew ballots authenticated; temporal/model/full-governance processing is not privately proved",
+  "private_fusion_verified": true,
+  "authenticated_crew_classification": null,
+  "full_decision_processing_verified": false,
+  "action_released": false
+}

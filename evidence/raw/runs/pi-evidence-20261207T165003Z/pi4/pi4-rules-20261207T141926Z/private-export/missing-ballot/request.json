@@ -1,0 +1,15 @@
+{
+  "context": {
+    "event_id": "missing-ballot",
+    "session_id": "synthetic-session",
+    "location_id": "synthetic-room",
+    "nonce": "27363a574e842cd27d0ae3c9b3df1aef87a8b7030a4da394f7559a68ecfe2712",
+    "started_at_ms": 340000
+  },
+  "now_ms": 340035,
+  "current": true,
+  "heads": {
+    "sensor-a": "5a695acec56357af37ec2cfcfa21f4d235c1b88d8760ff7334bc66e947b74d12",
+    "sensor-b": "2f2c2d40e83cbcafa3d6ee965ce1b9e7cb72f133c4134db2b9f92d6e25f47b88"
+  }
+}

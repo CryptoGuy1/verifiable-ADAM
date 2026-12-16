@@ -1,0 +1,105 @@
+{
+  "live_remote_head_change_during_publication": {
+    "reason": "authorize owns a serial local gate and a cloned trusted head snapshot; authenticated concurrent remote update transport and version recheck are absent",
+    "status": "blocked-incomplete"
+  },
+  "passed": false,
+  "scenarios": [
+    {
+      "authorized": true,
+      "checkpoint": {
+        "payload": {
+          "coordinator_id": "coordinator",
+          "registry_hash": "54a01ae940e22f811a8cd4f05f0a4f87a165a077453c5c305202fb46f61d50f1",
+          "sequence": 1,
+          "tip": "06cae5a9bd2c9e0e42ad3c4f1e047b1cd9a849a824186e265f38914ec2dd8759"
+        },
+        "signature": "025be2664b88d8faa3244d16590c53bf9b4b0cd002e8cdfda66a1e2ee59830722a5e0b170c5de58bcd546d510d2fb6af669534837573ee4298c59716b9f7d300"
+      },
+      "expected_authorization": true,
+      "name": "valid-and-duplicate",
+      "passed": false,
+      "reason": null
+    },
+    {
+      "authorized": false,
+      "checkpoint": {
+        "payload": {
+          "coordinator_id": "coordinator",
+          "registry_hash": "54a01ae940e22f811a8cd4f05f0a4f87a165a077453c5c305202fb46f61d50f1",
+          "sequence": 1,
+          "tip": "8dd890a3ec5a4dca6d36278d7b54188f0bed8aa8fafc7cbed79a8bed6dc2de15"
+        },
+        "signature": "f813494c917978f37b198a600f606b6cd08300cae51440fd1bdd14d0058e77b103f44e3b9ee71379b6253f8d4127673d98cf8f9776a6bda4372d966f437f6507"
+      },
+      "expected_authorization": false,
+      "name": "ack-at-expiry",
+      "passed": true,
+      "reason": "recording acknowledgment arrived too late; reservation consumed, advisory withheld"
+    },
+    {
+      "authorized": false,
+      "checkpoint": {
+        "payload": {
+          "coordinator_id": "coordinator",
+          "registry_hash": "54a01ae940e22f811a8cd4f05f0a4f87a165a077453c5c305202fb46f61d50f1",
+          "sequence": 1,
+          "tip": "8e25d54691273c0414dfee3c731f52b9ea449fa786f6e4b6cd4457b63d68cd05"
+        },
+        "signature": "8a51b00188bcdbc75e13ebc87bc317606c1aa5d1a786d80c17b2cfaa7c951440f30df085cd12d220baedad4ccfa5ead2ad40d0a0409a60038c875385535b8408"
+      },
+      "expected_authorization": false,
+      "name": "sign-at-expiry",
+      "passed": true,
+      "reason": "release signing exceeded deadline; advisory withheld"
+    },
+    {
+      "authorized": false,
+      "checkpoint": {
+        "payload": {
+          "coordinator_id": "coordinator",
+          "registry_hash": "54a01ae940e22f811a8cd4f05f0a4f87a165a077453c5c305202fb46f61d50f1",
+          "sequence": 1,
+          "tip": "a2a09a9af63c3c243959c0a896352a7cffb61e0606c78d27e126c42ba6bc463a"
+        },
+        "signature": "9abc4e334a3979aa2f900a01e59cfa7cb65d43e2be6baab0f1ed52b2e2e6018939e22b9a7054eaf97eb01c799faf841205e931938f38a55699de61a441c33f03"
+      },
+      "expected_authorization": false,
+      "name": "clock-rollback",
+      "passed": true,
+      "reason": "recording acknowledgment arrived too late; reservation consumed, advisory withheld"
+    },
+    {
+      "authorized": false,
+      "checkpoint": {
+        "payload": {
+          "coordinator_id": "coordinator",
+          "registry_hash": "54a01ae940e22f811a8cd4f05f0a4f87a165a077453c5c305202fb46f61d50f1",
+          "sequence": 0,
+          "tip": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "signature": "f2c65d25acd3a57722b469925b59bcadf918e1b4bbbb9a5e10ff9980ba4d3115fe6e2cb49482c65f4487c2365e99104b70cb7530bc84e1e3e1ff43bb58eb7b0a"
+      },
+      "expected_authorization": false,
+      "name": "historical",
+      "passed": true,
+      "reason": "historical processing cannot authorize a current advisory"
+    },
+    {
+      "authorized": false,
+      "checkpoint": {
+        "payload": {
+          "coordinator_id": "coordinator",
+          "registry_hash": "54a01ae940e22f811a8cd4f05f0a4f87a165a077453c5c305202fb46f61d50f1",
+          "sequence": 0,
+          "tip": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "signature": "f2c65d25acd3a57722b469925b59bcadf918e1b4bbbb9a5e10ff9980ba4d3115fe6e2cb49482c65f4487c2365e99104b70cb7530bc84e1e3e1ff43bb58eb7b0a"
+      },
+      "expected_authorization": false,
+      "name": "replacement-before-publication",
+      "passed": true,
+      "reason": "release refused: decision is not currently verified within deadline"
+    }
+  ]
+}

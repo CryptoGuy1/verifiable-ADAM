@@ -1,0 +1,7 @@
+Preparing local qwen3:0.6b before agent evidence capture...
+weighted-normal: withheld_before_decision
+weighted-anomaly: withheld_before_decision
+temporal-spike: withheld_before_decision
+degraded-crew: withheld_before_decision
+missing-ballot: withheld_before_decision
+tampered-source: withheld_before_decision

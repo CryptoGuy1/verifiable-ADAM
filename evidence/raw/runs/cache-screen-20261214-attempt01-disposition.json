@@ -1,0 +1,17 @@
+{
+  "disposition": "Preserved failed screen; no performance conclusion from attempt01",
+  "cells": 324,
+  "failed_cells": 0,
+  "failed_scenarios": [
+    "fixed-quorum-missing-ballot"
+  ],
+  "cause": "Fixture oracle wrongly required withholding with two agreeing eligible voters; corrected from fixed-majority source rule, with both agreeing and split cases retained prospectively.",
+  "limitations": "Version1 did not export isolated acceptance inputs; do not reconstruct nonexistent original signed bytes.",
+  "files_sha256": {
+    "acceptance.json": "455384735f4f5adcd4e1629ecd0bf48f3594f3f8a11fe55b73018d7de73eaed2",
+    "cells.jsonl": "21adeccaefc0e4bc6c5b4836a09ebd60c67392053da87e2cc8cee260a6ab0b73",
+    "summary.json": "a39e89a1266c9a8518cfdea3d12ea381c101e68167b0de3cebdbf526a5708fe5",
+    "synthetic-claim-variants.json": "eb742c4ac39c6cd2d19c33b7c34f0669afd8cda29baea8b1c2a07930457598e6",
+    "trust.json": "c4412f4ca28a1abe24ba6aacce234df73136a6e71d9658ddc5428e74aeb4ffdc"
+  }
+}

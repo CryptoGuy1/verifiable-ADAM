@@ -1,0 +1,23 @@
+	Command being timed: "/home/ben/tools/llama.cpp/build/bin/llama-server -m /home/ben/models/Qwen3-0.6B-Q4_K_M.gguf --alias qwen3:0.6b --host 127.0.0.1 --port 8081 --ctx-size 4096 --threads 2 --threads-batch 3 --parallel 1 --batch-size 128 --ubatch-size 128 --n-gpu-layers 0 --jinja --chat-template-kwargs {"enable_thinking":false} --no-context-shift --no-ui"
+	User time (seconds): 328.95
+	System time (seconds): 0.63
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:04.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1895760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 117
+	Minor (reclaiming a frame) page faults: 102929
+	Voluntary context switches: 22566
+	Involuntary context switches: 3405
+	Swaps: 0
+	File system inputs: 801352
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 16384
+	Exit status: 0

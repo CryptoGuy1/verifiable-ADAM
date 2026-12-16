@@ -1,0 +1,6 @@
+{
+  "data_kind": "synthetic",
+  "mode": "llama",
+  "model": "qwen3:0.6b",
+  "model_endpoint": "http://127.0.0.1:8081"
+}
