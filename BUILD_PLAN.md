@@ -1,5 +1,9 @@
 # Verifiable ADAM build plan and open concerns
 
+## Bounded private-reuse feasibility exception — 17 December 2026
+
+TID-9; REQ-01/06/08 definition/validation only. Great Adams authorized a local feasibility build exception at 10:21Z, retaining all novelty/kill/acceptance criteria; this is not authenticated external-client approval. The required actual-engine P2 screen found 30,780 exact-tie disagreements in 783,706 synthetic evaluated rows between production `f64` and candidate exact `4WQ > 5S²`. The complete-warrant build is stopped, not replaced by P1 alone. Production semantics, signed history, existing tests and thresholds are unchanged. Complete proof/integration/comparator costs and candidate acceptance remain unimplemented/unmeasured. See [the reproducible blocker and resolution assessment](docs/private-reuse-feasibility-blocker.md); the traceability register and project status are updated together. No novelty decision or Pi campaign follows.
+
 ## Full cache acceptance inventory and ordinary comparator screen — 14 December 2026
 
 Acceptance evidence: 43 local scenario cases and all 324 cells pass semantic/withdrawal checks (57,996 queries, 11,664 updates per grid driver); actual-v2 30-step comparison passes; six publication scenarios pass in separate post-close/focused checks. Workspace tests, example acceptance test, records all-target Clippy, formatting and whitespace checks pass. Original failed reports and adverse timing directions remain preserved. See [the final screen result](docs/cache-screen-20261214.md).

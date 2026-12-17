@@ -1,5 +1,9 @@
 # Project status and remaining work
 
+## Private-reuse feasibility: stopped at arithmetic definition — 17 December 2026
+
+TID-9; REQ-01/06/08 investigated, not completed. The user's 10:21Z bounded engineering-pilot exception preserves novelty/kill/acceptance criteria and does not constitute authenticated external-client approval. A new synthetic actual-engine diagnostic found 30,780 exact-tie P2 production/reference disagreements in 783,706 evaluated rows, with no off-tie mismatch observed in that grid. This is the dispersion review flag, not a fused/crew-classification error. The complete-warrant build is stopped pending semantic resolution; no production arithmetic, expected results or scope was changed. No complete private relation/proof, new record/replay integration, comparator timing or Pi validation is claimed. [Reproduction, complete obligations and non-adopted options](private-reuse-feasibility-blocker.md). Historical claims and signed fixtures are preserved.
+
 ## Full acceptance inventory and ordinary indexed-cache screen — 14 December 2026
 
 [Final local results and preserved adverse evidence](cache-screen-20261214.md): 43 local scenario cases and 324 factor cells pass, covering 57,996 queries and 11,664 updates; the 30-step actual-v2 archive comparison passes. Six publication scenarios independently pass post-close/focused regression. Workspace tests, the new acceptance example test, Clippy and formatting checks pass. The original harness failure reports remain unchanged. Positive caching reduced primitive signature work but was slower in 256/324 measured local cells; these descriptive elapsed results do not establish a universal winner or deployment effect.

@@ -13,6 +13,10 @@ When implementation details are absent from the sources, distinguish a routine t
 
 ## Required behaviour and acceptance evidence
 
+### 17 December 2026 bounded feasibility investigation (TID-9)
+
+Great Adams's 10:21Z engineering-pilot exception authorizes bounded local implementation feasibility despite the candidate's pre-implementation stop, with all novelty/kill/acceptance criteria retained; it is not authenticated external-client approval. REQ-01/06/08 received definition/validation evidence only: `reuse_arithmetic_screen` calls the actual engine and reports 30,780 exact-tie production/reference P2 disagreements in 783,706 synthetic evaluated rows (zero off-tie mismatches observed). The complete warrant build is stopped; no P1-only substitute, production semantics, existing tests, thresholds, signed bytes or historical dispositions changed. Complete candidate proof and REQ-02/03/04/05/07 integration/acceptance/comparator measurements remain blocked, not implemented. See [the precise blocker and non-adopted resolution options](../docs/private-reuse-feasibility-blocker.md). This entry records evidence/provenance, not a requirements amendment or independent claim-status adoption; build plan and project status carry the same scope.
+
 | ID | Requirement and source | Evidence needed | Current position |
 | --- | --- | --- | --- |
 | REQ-01 | ADAM-compatible weighted fusion, role-specific assessment, coordination and governance. R purpose; A 3.2.3–3.5; U original weighted rule first. | Independent vectors for inverse-variance weights, weighted dispersion, temporal Sensor rule, recommendation selection, quorum, final assembly, confidence and action checks. | **Partly corrected in shared decision core:** calibrated weighted fusion/dispersion, temporal Sensor logic, complete recommendations, crew assembly and governance now have hand-reviewed tests. Weighted actor/v2 integration now exists. Historical semantic retrieval is now live-validated with registry-pinned independent historical verification, prior-only context and required-store failure withholding. The legacy browser is unchanged; UI updates are explicitly deferred. |
