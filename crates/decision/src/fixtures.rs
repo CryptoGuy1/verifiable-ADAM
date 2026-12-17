@@ -17,7 +17,17 @@ pub fn policy() -> ApplicationPolicy {
         permitted_actions:BTreeSet::from(["ContinueMonitoring".into(),"VentilationAdvisory".into(),"RequestHumanReview".into()]),
         passive_actions:BTreeSet::from(["ContinueMonitoring".into()]),
         normal_alignment:Alignment{severity:Severity::None,action:"ContinueMonitoring".into()},
-        anomaly_alignment:Alignment{severity:Severity::Low,action:"VentilationAdvisory".into()},fallback_confidence:0.5}
+        anomaly_alignment:Alignment{severity:Severity::Low,action:"VentilationAdvisory".into()},fallback_confidence:0.5,exact_rule:None}
+}
+pub fn exact_policy() -> ApplicationPolicy {
+    let mut p = policy();
+    p.version = 2;
+    p.provenance = "Synthetic exact-P2-v1 development policy; Great Adams local authorization 17 Dec 2026 11:09Z; not physical calibration or authenticated client approval.".into();
+    p.exact_rule = Some(ExactRule {
+        version: 1,
+        confidence: 0.8,
+    });
+    p
 }
 pub fn event(id: &str, start: u64, values: &[(&str, u32)]) -> EventInput {
     EventInput {

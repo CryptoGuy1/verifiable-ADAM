@@ -28,27 +28,38 @@ fn generators() -> &'static BulletproofGens {
     G.get_or_init(|| BulletproofGens::new(64, 8))
 }
 fn transcript(r: &Record) -> Transcript {
-    let mut t = Transcript::new(b"verifiable-adam/weighted-private-fusion/v1");
+    let mut t = if r.proposal.payload.protocol_version == 3 {
+        Transcript::new(b"verifiable-adam/weighted-private-fusion/exact-p2-v1")
+    } else {
+        Transcript::new(b"verifiable-adam/weighted-private-fusion/v1")
+    };
     t.append_message(
         b"proposal-id",
         canonical::id("proposal", &r.proposal.payload).as_bytes(),
     );
     t
 }
-struct Inputs {
-    points: Vec<CompressedRistretto>,
-    observations: Vec<Observation>,
-    weights: Vec<u64>,
-    total: u64,
+pub(crate) struct Inputs {
+    pub(crate) points: Vec<CompressedRistretto>,
+    pub(crate) observations: Vec<Observation>,
+    pub(crate) weights: Vec<u64>,
+    pub(crate) total: u64,
+}
+fn statement(t: &Trust) -> &'static str {
+    if t.policy.exact_rule.is_some() {
+        EXACT_PRIVATE_STATEMENT
+    } else {
+        PRIVATE_STATEMENT
+    }
 }
 /// Authenticate public inputs before either proving or checking. Currentness is
 /// independent of the proof and uses the same trusted source heads and time.
-fn inputs(r: &Record, t: &Trust, q: &Request) -> Result<Inputs, String> {
+pub(crate) fn inputs(r: &Record, t: &Trust, q: &Request) -> Result<Inputs, String> {
     t.validate()?;
     q.context.validate()?;
     let p = &r.proposal.payload;
-    if p.protocol_version != 2
-        || p.proof_statement != PRIVATE_STATEMENT
+    if p.protocol_version != t.policy.record_version()
+        || p.proof_statement != statement(t)
         || p.context != q.context
         || p.registry_hash != t.registry.id()
         || p.policy_hash != t.policy_id()
@@ -238,7 +249,7 @@ pub fn prove(r: &Record, d: &Disclosure, t: &Trust, q: &Request) -> Result<Priva
         return Err("proof did not bind derived signed commitments".into());
     }
     Ok(PrivateProof {
-        statement: PRIVATE_STATEMENT.into(),
+        statement: statement(t).into(),
         proposal_id: canonical::id("proposal", &r.proposal.payload),
         proof_hex: hex::encode(proof.to_bytes()),
     })
@@ -258,10 +269,7 @@ fn check_inner(
     let i = inputs(r, t, q)?;
     let p = &r.proposal.payload;
     let id = canonical::id("proposal", p);
-    if proof.statement != PRIVATE_STATEMENT
-        || proof.proposal_id != id
-        || proof.proof_hex.len() > 4096
-    {
+    if proof.statement != statement(t) || proof.proposal_id != id || proof.proof_hex.len() > 4096 {
         return Err("proof statement/event substitution or size mismatch".into());
     }
     let bytes = hex::decode(&proof.proof_hex).map_err(|_| "malformed proof bytes")?;
@@ -275,6 +283,11 @@ fn check_inner(
             64,
         )
         .map_err(|e| e.to_string())?;
+    crew(r, t)
+}
+pub(crate) fn crew(r: &Record, t: &Trust) -> Result<Option<Classification>, String> {
+    let p = &r.proposal.payload;
+    let id = canonical::id("proposal", p);
     let eligible = &p.eligible_roles;
     if ![
         vec![

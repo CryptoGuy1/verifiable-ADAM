@@ -188,7 +188,7 @@ pub fn draft(
     observation_ids.sort();
     let governance = stage.governance.as_ref();
     let proposal = Proposal {
-        protocol_version: 2,
+        protocol_version: trust.policy.record_version(),
         context,
         coordinator_id: trust.coordinator.clone(),
         registry_hash: trust.registry.id(),
@@ -218,7 +218,25 @@ pub fn draft(
         stage_status: stage.status,
         completed_at_ms: stage.completed_at_ms,
         deadline_ms: stage.deadline_ms,
-        proof_statement: "weighted-fusion-two-committed-co2/v1:reserved-unimplemented".into(),
+        proof_statement: if trust.policy.exact_rule.is_some() {
+            EXACT_PRIVATE_STATEMENT.into()
+        } else {
+            "weighted-fusion-two-committed-co2/v1:reserved-unimplemented".into()
+        },
+        exact_local_rule: if trust.policy.exact_rule.is_some() {
+            stage
+                .local_recommendation
+                .as_ref()
+                .filter(|c| c.backend == "configured-rule-reasoner")
+                .map(|c| DecisionSummary::from(&c.recommendation))
+        } else {
+            None
+        },
+        trigger_source: trust
+            .policy
+            .exact_rule
+            .as_ref()
+            .map(|_| event.trigger_source.clone()),
     };
     Ok((proposal, disclosure))
 }

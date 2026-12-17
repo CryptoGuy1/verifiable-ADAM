@@ -84,6 +84,12 @@ pub enum GovernanceConcentration {
 }
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
+pub struct ExactRule {
+    pub version: u16,
+    pub confidence: f64,
+}
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[serde(deny_unknown_fields)]
 pub struct ApplicationPolicy {
     pub version: u64,
     pub provenance: String,
@@ -99,9 +105,22 @@ pub struct ApplicationPolicy {
     pub normal_alignment: Alignment,
     pub anomaly_alignment: Alignment,
     pub fallback_confidence: f64,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub exact_rule: Option<ExactRule>,
 }
 impl ApplicationPolicy {
+    pub fn record_version(&self) -> u16 {
+        if self.exact_rule.is_some() { 3 } else { 2 }
+    }
     pub fn validate(&self) -> Result<(), String> {
+        if self.exact_rule.as_ref().is_some_and(|r| {
+            self.version < 2
+                || r.version != 1
+                || !r.confidence.is_finite()
+                || !(0.0..=1.0).contains(&r.confidence)
+        }) {
+            return Err("invalid exact-rule arithmetic configuration".into());
+        }
         if self.version == 0
             || self.provenance.trim().is_empty()
             || self.provenance.len() > 1200

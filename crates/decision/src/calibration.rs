@@ -178,6 +178,29 @@ pub struct Fusion {
     pub unquantized_fused_ppm: f64,
     pub quantization_delta_ppm: f64,
     pub threshold_class: crate::Classification,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub exact_review: Option<bool>,
+}
+pub fn fuse_exact(
+    readings: &[Reading],
+    profile: &CalibrationProfile,
+    threshold: u32,
+) -> Result<Fusion, String> {
+    let mut result = fuse(readings, profile, threshold)?;
+    let q: u128 = readings
+        .iter()
+        .map(|r| {
+            let w = profile
+                .weights
+                .iter()
+                .find(|w| w.source_id == r.source_id)
+                .expect("validated source");
+            u128::from(w.weight_units) * u128::from(r.co2_ppm).pow(2)
+        })
+        .sum();
+    result.exact_review =
+        Some(4 * u128::from(result.weight_sum) * q > 5 * u128::from(result.weighted_sum).pow(2));
+    Ok(result)
 }
 pub fn fuse(
     readings: &[Reading],
@@ -231,5 +254,6 @@ pub fn fuse(
         threshold_class: crate::Classification::from_anomaly(
             weighted_sum >= u64::from(threshold) * weight_sum,
         ),
+        exact_review: None,
     })
 }

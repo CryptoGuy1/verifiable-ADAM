@@ -111,11 +111,19 @@ impl State {
             .active
             .as_ref()
             .ok_or("Decision actor has no authenticated event")?;
-        let expected_fusion = fuse(
-            &input.event.readings,
-            &self.trust.calibration,
-            self.trust.policy.threshold_ppm,
-        )?;
+        let expected_fusion = if self.trust.policy.exact_rule.is_some() {
+            d::calibration::fuse_exact(
+                &input.event.readings,
+                &self.trust.calibration,
+                self.trust.policy.threshold_ppm,
+            )?
+        } else {
+            fuse(
+                &input.event.readings,
+                &self.trust.calibration,
+                self.trust.policy.threshold_ppm,
+            )?
+        };
         if self.role != Role::Decision
             || context.event_id != input.event.event_id
             || context.location_id != input.event.location_id
@@ -390,6 +398,77 @@ pub struct Runtime {
     heads: BTreeMap<String, String>,
 }
 impl Runtime {
+    pub fn register_reuse(
+        &self,
+        prior: &Round,
+        delta: [u32; 2],
+        from_ms: u64,
+        expiry_ms: u64,
+    ) -> Result<
+        (
+            r::Signed<r::warrant::Envelope>,
+            r::Signed<r::warrant::Registration>,
+        ),
+        String,
+    > {
+        let envelope = r::warrant::register_envelope(
+            &self.trust,
+            &self.coordinator,
+            delta,
+            from_ms,
+            expiry_ms,
+        )?;
+        let mut request = prior.request.clone().ok_or("missing prior request")?;
+        request.current = false;
+        let registration = r::warrant::register(
+            prior.record.as_ref().ok_or("missing prior actor record")?,
+            prior
+                .disclosure
+                .as_ref()
+                .ok_or("missing authorized prior disclosure")?,
+            &self.trust,
+            &self.coordinator,
+            &envelope,
+            &request,
+        )?;
+        Ok((envelope, registration))
+    }
+    pub fn certify_reuse(
+        &self,
+        prior: &Round,
+        current: &Round,
+        envelope: &r::Signed<r::warrant::Envelope>,
+        registration: &r::Signed<r::warrant::Registration>,
+        challenge: &r::warrant::Challenge,
+    ) -> Result<r::warrant::Evidence, String> {
+        r::warrant::prove(
+            (
+                prior.record.as_ref().ok_or("missing prior actor record")?,
+                prior
+                    .disclosure
+                    .as_ref()
+                    .ok_or("missing prior authorized witness")?,
+            ),
+            (
+                current
+                    .record
+                    .as_ref()
+                    .ok_or("missing current actor record")?,
+                current
+                    .disclosure
+                    .as_ref()
+                    .ok_or("missing current authorized witness")?,
+            ),
+            &self.trust,
+            envelope,
+            registration,
+            challenge,
+            current
+                .request
+                .as_ref()
+                .ok_or("missing current actor request")?,
+        )
+    }
     pub fn new(
         trust: Trust,
         mut keys: Keyring,
@@ -590,7 +669,12 @@ impl Runtime {
                     return Ok(round);
                 }
             };
-        proposal.proof_statement = PRIVATE_STATEMENT.into();
+        proposal.proof_statement = if self.trust.policy.exact_rule.is_some() {
+            r::EXACT_PRIVATE_STATEMENT
+        } else {
+            PRIVATE_STATEMENT
+        }
+        .into();
         let mut ballots = Vec::new();
         for role in &stage.eligible_roles {
             let id = self.trust.voters[role].clone();
