@@ -113,7 +113,7 @@ fn check_inner(
     let p = &r.proposal.payload;
     p.context.validate()?;
     require(
-        p.protocol_version == 2 && p.context == q.context,
+        p.protocol_version == t.policy.record_version() && p.context == q.context,
         "event/version/challenge mismatch",
     )?;
     require(
@@ -130,13 +130,17 @@ fn check_inner(
         count,
         signatures,
     )?;
+    let supported_statement = if t.policy.exact_rule.is_some() {
+        p.proof_statement == EXACT_PRIVATE_STATEMENT
+    } else {
+        [
+            "weighted-fusion-two-committed-co2/v1:reserved-unimplemented",
+            PRIVATE_STATEMENT,
+        ]
+        .contains(&p.proof_statement.as_str())
+    };
     require(
-        p.quorum_rule == QUORUM_RULE
-            && [
-                "weighted-fusion-two-committed-co2/v1:reserved-unimplemented",
-                PRIVATE_STATEMENT,
-            ]
-            .contains(&p.proof_statement.as_str()),
+        p.quorum_rule == QUORUM_RULE && supported_statement,
         "unsupported quorum/proof statement",
     )?;
     let d = d.ok_or("unconfirmed: disclosure required; private proof path is not implemented")?;
@@ -181,6 +185,19 @@ fn check_inner(
     )?;
     let e = &d.event;
     let s = &d.stage;
+    require(
+        if t.policy.exact_rule.is_some() {
+            p.trigger_source.as_ref() == Some(&e.trigger_source)
+                && p.exact_local_rule
+                    == s.local_recommendation
+                        .as_ref()
+                        .filter(|c| c.backend == "configured-rule-reasoner")
+                        .map(|c| DecisionSummary::from(&c.recommendation))
+        } else {
+            p.trigger_source.is_none() && p.exact_local_rule.is_none()
+        },
+        "arithmetic-version metadata mismatch",
+    )?;
     require(
         s.event_id == e.event_id
             && s.event_nonce == e.nonce
@@ -370,10 +387,29 @@ fn check_inner(
         })
         .sum::<f64>()
         / total as f64;
+    let exact_review = if t.policy.exact_rule.is_some() {
+        let q: u128 = e
+            .readings
+            .iter()
+            .map(|r| {
+                let w = t
+                    .calibration
+                    .weights
+                    .iter()
+                    .find(|w| w.source_id == r.source_id)
+                    .unwrap();
+                u128::from(w.weight_units) * u128::from(r.co2_ppm).pow(2)
+            })
+            .sum();
+        Some(4 * u128::from(total) * q > 5 * u128::from(sum).pow(2))
+    } else {
+        None
+    };
     let mut sources: Vec<_> = source_ids.into_iter().cloned().collect();
     sources.sort();
     require(
-        f.weighted_sum == sum
+        f.exact_review == exact_review
+            && f.weighted_sum == sum
             && f.weight_sum == total
             && f.threshold_class == fused
             && f.contributing_sources == sources
@@ -476,7 +512,7 @@ fn check_inner(
         .local_recommendation
         .as_ref()
         .ok_or("missing local recommendation")?;
-    let fallback = check_reasoner_trace(s, local, fused, mean, variance.sqrt(), t)?;
+    let fallback = check_reasoner_trace(s, local, fused, mean, variance.sqrt(), exact_review, t)?;
     require(
         local.source_event_id == e.event_id && local.event_started_at_ms == e.started_at_ms,
         "local recommendation origin mismatch",
@@ -664,6 +700,7 @@ fn check_reasoner_trace(
     fused: Classification,
     mean: f64,
     dispersion: f64,
+    exact_review: Option<bool>,
     t: &Trust,
 ) -> Result<bool, String> {
     require(
@@ -714,6 +751,22 @@ fn check_reasoner_trace(
             local.recommendation == rec && local.backend == backend,
             "local recommendation differs from recorded reasoner response",
         )?;
+        if backend == "configured-rule-reasoner"
+            && let Some(rule) = &t.policy.exact_rule
+        {
+            let a = t.policy.alignment(fused);
+            require(
+                rec.classification == fused
+                    && rec.confidence == rule.confidence
+                    && rec.severity == a.severity
+                    && rec.recommended_action == a.action
+                    && rec.requires_human_review
+                        == (rule.confidence < 0.6
+                            || exact_review.ok_or("missing exact review")?
+                            || a.severity == Severity::Critical),
+                "exact configured-rule projection mismatch",
+            )?;
+        }
         Ok(false)
     } else {
         let a = match fused {
@@ -731,7 +784,7 @@ fn check_reasoner_trace(
             recommended_action: a.action.clone(),
             contributing_factors: vec!["registered_weighted_concentration".into()],
             requires_human_review: t.policy.fallback_confidence < 0.6
-                || dispersion > mean / 2.0
+                || exact_review.unwrap_or(dispersion > mean / 2.0)
                 || a.severity == Severity::Critical,
         };
         require(

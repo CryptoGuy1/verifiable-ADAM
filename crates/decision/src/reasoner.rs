@@ -23,7 +23,9 @@ pub fn rule_recommendation(c: &ReasoningContext, confidence: f64) -> Recommendat
         recommended_action: alignment.action.clone(),
         contributing_factors: vec!["registered_weighted_concentration".into()],
         requires_human_review: confidence < 0.6
-            || c.fusion.dispersion_ppm > c.fusion.fused_ppm / 2.0
+            || c.fusion
+                .exact_review
+                .unwrap_or(c.fusion.dispersion_ppm > c.fusion.fused_ppm / 2.0)
             || alignment.severity == Severity::Critical,
     }
 }
@@ -37,6 +39,13 @@ impl Reasoner for RuleReasoner {
         _repair: Option<&str>,
         _remaining: u64,
     ) -> Result<ReasonerResponse, String> {
+        if c.application_policy
+            .exact_rule
+            .as_ref()
+            .is_some_and(|r| r.confidence != self.confidence)
+        {
+            return Err("configured exact-rule confidence mismatch".into());
+        }
         let recommendation = rule_recommendation(c, self.confidence);
         recommendation.validate()?;
         Ok(ReasonerResponse {

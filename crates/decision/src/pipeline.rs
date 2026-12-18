@@ -467,7 +467,11 @@ impl DecisionEngine {
             .find(|x| x.source_id == event.trigger_source)
             .ok_or("trigger reading missing")?;
         r.trigger_evidence_id = Some(primary.evidence_id.clone());
-        let fusion = fuse(&event.readings, calibration, p.threshold_ppm)?;
+        let fusion = if p.exact_rule.is_some() {
+            crate::calibration::fuse_exact(&event.readings, calibration, p.threshold_ppm)?
+        } else {
+            fuse(&event.readings, calibration, p.threshold_ppm)?
+        };
         let horizon = event
             .readings
             .iter()

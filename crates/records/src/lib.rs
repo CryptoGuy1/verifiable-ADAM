@@ -7,7 +7,10 @@ pub mod checker;
 pub mod history;
 pub mod private;
 pub mod reuse;
+mod reuse_relation;
 mod seal;
+pub mod warrant;
+pub mod warrant_state;
 pub use seal::{Keyring, attest, commitment, draft, fresh_nonce, prepare_observations};
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
@@ -20,6 +23,7 @@ use veri_adam_protocol::{decode, identifier, validate_public_key};
 pub const COMMITMENT_SCHEME: &str = "ristretto255-pedersen-bulletproofs5/v1";
 pub const QUORUM_RULE: &str = "adam-fixed-eligible-strict-majority/v1";
 pub const PRIVATE_STATEMENT: &str = "weighted-fusion-two-committed-co2/v1";
+pub const EXACT_PRIVATE_STATEMENT: &str = "weighted-fusion-two-committed-co2/exact-p2-v1";
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
@@ -226,6 +230,10 @@ pub struct Proposal {
     pub deadline_ms: u64,
     /// Reserved extension, never treated as verified by this public checker.
     pub proof_statement: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub exact_local_rule: Option<DecisionSummary>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub trigger_source: Option<String>,
 }
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
