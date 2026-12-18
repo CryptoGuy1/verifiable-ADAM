@@ -1,5 +1,11 @@
 # Verifiable ADAM build plan and open concerns
 
+## Review-directed local state corrections — 18 December 2026 (Lagos)
+
+TID-9; REQ-05/07, under the existing pilot authorization and Captain's 00:43Z direction. Frozen independent bounded review VERA-17 at `7edc5511` found F1 medium (historical nonce/event alias) and F2 low (unretained final clock observation); neither demonstrates a false numeric proof or action release. Both were reproduced by failing synthetic regressions before correction. The ledger now pins historical/current nonce/event/record associations while allowing identical historical references and valid forward chains. The final post-consumption time is checkpointed under the same lock; persistence failure keeps a fail-closed lock. Local replay-state schema 1 refuses without history reset; schema 2 is distinct from record versions.
+
+Current correction validation: **148 release workspace tests pass**, all-target warnings-denied Clippy, formatting/whitespace, unchanged exact grid (783,706 calls, zero mismatches), and actual actor/ordinary attempt 04 pass. New cases cover historical aliases, changed historical record identity, legitimate repeat/chain/reopen, final-time rollback and exact-expiry consumption, checkpoint-write failure, and legacy unpaired state refusal. Frozen review/original diagnostics remain unchanged. Focused independent recheck of the new head is pending; provider-narrowed review was not a security audit. No new numeric semantics, novelty criteria, deployment/Pi/publication/access change or advantage claim.
+
 ## Exact-version bounded reuse pilot — 18 December 2026 (Lagos)
 
 TID-9; REQ-01–08 engineering feasibility only. Great Adams's 17 December 10:21Z exception and 11:09Z exact-rule decision authorize protocol-v3/new-policy exact P2, not authenticated client approval or changed novelty criteria. The [complete local contract](specs/private-reuse-exact-v1.md) now covers authenticated old/new pairs, genuine nonlinear P2 binding, configured trigger/floor P3, pinned local-rule P5 determinants, signed active envelopes, actual worker records/fresh ballots and durable single-use advisory verification. Legacy v2 behavior/bytes and frozen disagreement diagnostics remain unchanged; cross-version/configuration reuse refuses. P2 equality=false; touching certificate bounds refuse.

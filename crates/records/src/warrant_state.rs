@@ -16,13 +16,20 @@ struct State {
     latest_time_ms: u64,
     pending: BTreeMap<u64, Challenge>,
     used_events: BTreeSet<String>,
+    event_records: BTreeMap<String, String>,
+    nonce_events: BTreeMap<String, String>,
     source_sequences: BTreeMap<String, u64>,
     active_configuration: Option<String>,
 }
-struct Lock(PathBuf);
+struct Lock {
+    path: PathBuf,
+    release: bool,
+}
 impl Drop for Lock {
     fn drop(&mut self) {
-        let _ = fs::remove_file(&self.0);
+        if self.release {
+            let _ = fs::remove_file(&self.path);
+        }
     }
 }
 pub struct Verifier {
@@ -40,6 +47,14 @@ impl Verifier {
         now: u64,
         action: impl FnOnce(&mut State) -> Result<T, String>,
     ) -> Result<T, String> {
+        self.transaction_with_observation(now, action, None)
+    }
+    fn transaction_with_observation<T>(
+        &self,
+        now: u64,
+        action: impl FnOnce(&mut State) -> Result<T, String>,
+        final_observation: Option<(&dyn veri_adam_decision::Clock, u64)>,
+    ) -> Result<T, String> {
         let lock = self.directory.join("reuse-state.lock");
         OpenOptions::new()
             .write(true)
@@ -48,7 +63,10 @@ impl Verifier {
             .map_err(|e| {
                 format!("exclusive reuse state unavailable; no unsafe lock recovery: {e}")
             })?;
-        let _lock = Lock(lock);
+        let mut lock = Lock {
+            path: lock,
+            release: true,
+        };
         let state_path = self.directory.join("reuse-state.json");
         let mut state: State = if state_path.exists() {
             if fs::metadata(&state_path).map_err(|e| e.to_string())?.len() > 16_000_000 {
@@ -58,15 +76,36 @@ impl Verifier {
                 .map_err(|e| e.to_string())?
         } else {
             State {
-                version: 1,
+                version: 2,
                 ..State::default()
             }
         };
-        if state.version != 1 || now < state.latest_time_ms {
+        if state.version != 2 || now < state.latest_time_ms {
             return Err("reuse state version/time rollback".into());
         }
-        let result = action(&mut state);
+        lock.release = false;
+        let mut result = action(&mut state);
         state.latest_time_ms = state.latest_time_ms.max(now);
+        self.persist(&state)?;
+        if result.is_ok()
+            && let Some((clock, expiry)) = final_observation
+        {
+            let completed = clock.now_ms();
+            let previous = state.latest_time_ms;
+            state.latest_time_ms = previous.max(completed);
+            if completed < previous || completed >= expiry {
+                result = Err(
+                    "warrant expired or clock changed during durable replay-state commit".into(),
+                );
+            }
+            if state.latest_time_ms != previous {
+                self.persist(&state)?;
+            }
+        }
+        lock.release = true;
+        result
+    }
+    fn persist(&self, state: &State) -> Result<(), String> {
         let mut random = [0u8; 16];
         OsRng.fill_bytes(&mut random);
         let temp = self
@@ -77,14 +116,14 @@ impl Verifier {
             .create_new(true)
             .open(&temp)
             .map_err(|e| e.to_string())?;
-        f.write_all(&serde_json::to_vec(&state).map_err(|e| e.to_string())?)
+        f.write_all(&serde_json::to_vec(state).map_err(|e| e.to_string())?)
             .map_err(|e| e.to_string())?;
         f.sync_all().map_err(|e| e.to_string())?;
-        fs::rename(temp, state_path).map_err(|e| e.to_string())?;
+        fs::rename(temp, self.directory.join("reuse-state.json")).map_err(|e| e.to_string())?;
         File::open(&self.directory)
             .and_then(|f| f.sync_all())
             .map_err(|e| e.to_string())?;
-        result
+        Ok(())
     }
     pub fn activate(
         &self,
@@ -179,80 +218,87 @@ impl Verifier {
         }
         let mut current = q.clone();
         current.now_ms = started;
-        let (report, verified_at) = self.transaction(started, |s| {
-            if s.active_configuration.as_ref() != Some(&active_config_id(t, &e.envelope)) {
-                return Err("trusted active envelope/configuration changed".into());
-            }
-            let c = &e.warrant.statement.challenge;
-            if s.pending.get(&c.counter) != Some(c) {
-                return Err("unknown/replayed/mutated relying-party challenge".into());
-            }
-            let event = canonical::id(
-                "reuse-consumed-event",
-                &(&q.context.session_id, &q.context.event_id),
-            );
-            let nonce = canonical::id(
-                "reuse-consumed-nonce",
-                &(&q.context.session_id, &q.context.nonce),
-            );
-            if s.used_events.contains(&event) || s.used_events.contains(&nonce) {
-                return Err("cross-event nonce or event replay".into());
-            }
-            for o in e
-                .current
-                .observations
-                .iter()
-                .filter(|o| o.payload.purpose == crate::Purpose::Fusion)
-            {
-                let sequence = o.payload.sequence.ok_or("missing source sequence")?;
-                if s.source_sequences
-                    .get(&o.payload.source_id)
-                    .is_some_and(|old| sequence <= *old)
-                {
-                    return Err("consumed source sequence replay".into());
+        self.transaction_with_observation(
+            started,
+            |s| {
+                if s.active_configuration.as_ref() != Some(&active_config_id(t, &e.envelope)) {
+                    return Err("trusted active envelope/configuration changed".into());
                 }
-            }
-            let result = super::warrant::verify(e, t, &current)?;
-            let completed = clock.now_ms();
-            s.latest_time_ms = s.latest_time_ms.max(completed);
-            if completed < started || completed >= e.warrant.statement.expires_at_ms {
-                return Err("warrant expired or clock changed during proof verification".into());
-            }
-            s.pending.remove(&c.counter);
-            s.used_events.insert(event);
-            s.used_events.insert(nonce);
-            s.used_events.insert(canonical::id(
-                "reuse-consumed-event",
-                &(
-                    &e.prior.proposal.payload.context.session_id,
-                    &e.prior.proposal.payload.context.event_id,
-                ),
-            ));
-            s.used_events.insert(canonical::id(
-                "reuse-consumed-nonce",
-                &(
-                    &e.prior.proposal.payload.context.session_id,
-                    &e.prior.proposal.payload.context.nonce,
-                ),
-            ));
-            for o in e
-                .current
-                .observations
-                .iter()
-                .filter(|o| o.payload.purpose == crate::Purpose::Fusion)
-            {
-                s.source_sequences
-                    .insert(o.payload.source_id.clone(), o.payload.sequence.unwrap());
-            }
-            Ok((result, completed))
-        })?;
-        let completed = clock.now_ms();
-        if completed < verified_at || completed >= e.warrant.statement.expires_at_ms {
-            return Err(
-                "warrant expired or clock changed during durable replay-state commit".into(),
-            );
-        }
-        Ok(report)
+                let c = &e.warrant.statement.challenge;
+                if s.pending.get(&c.counter) != Some(c) {
+                    return Err("unknown/replayed/mutated relying-party challenge".into());
+                }
+                let event = canonical::id(
+                    "reuse-consumed-event",
+                    &(&q.context.session_id, &q.context.event_id),
+                );
+                let nonce = canonical::id(
+                    "reuse-consumed-nonce",
+                    &(&q.context.session_id, &q.context.nonce),
+                );
+                if s.used_events.contains(&event) || s.used_events.contains(&nonce) {
+                    return Err("cross-event nonce or event replay".into());
+                }
+                let prior = &e.prior.proposal.payload.context;
+                let prior_event = canonical::id(
+                    "reuse-consumed-event",
+                    &(&prior.session_id, &prior.event_id),
+                );
+                let prior_nonce =
+                    canonical::id("reuse-consumed-nonce", &(&prior.session_id, &prior.nonce));
+                let prior_record = record_id(&e.prior);
+                if s.nonce_events
+                    .get(&prior_nonce)
+                    .is_some_and(|id| id != &prior_event)
+                    || s.event_records
+                        .get(&prior_event)
+                        .is_some_and(|id| id != &prior_record)
+                {
+                    return Err(
+                        "historical nonce/event identity conflicts with observed record".into(),
+                    );
+                }
+                for o in e
+                    .current
+                    .observations
+                    .iter()
+                    .filter(|o| o.payload.purpose == crate::Purpose::Fusion)
+                {
+                    let sequence = o.payload.sequence.ok_or("missing source sequence")?;
+                    if s.source_sequences
+                        .get(&o.payload.source_id)
+                        .is_some_and(|old| sequence <= *old)
+                    {
+                        return Err("consumed source sequence replay".into());
+                    }
+                }
+                let result = super::warrant::verify(e, t, &current)?;
+                let completed = clock.now_ms();
+                s.latest_time_ms = s.latest_time_ms.max(completed);
+                if completed < started || completed >= e.warrant.statement.expires_at_ms {
+                    return Err("warrant expired or clock changed during proof verification".into());
+                }
+                s.pending.remove(&c.counter);
+                s.nonce_events.insert(nonce.clone(), event.clone());
+                s.nonce_events
+                    .insert(prior_nonce.clone(), prior_event.clone());
+                s.event_records.insert(event.clone(), record_id(&e.current));
+                s.event_records.insert(prior_event.clone(), prior_record);
+                s.used_events
+                    .extend([event, nonce, prior_event, prior_nonce]);
+                for o in e
+                    .current
+                    .observations
+                    .iter()
+                    .filter(|o| o.payload.purpose == crate::Purpose::Fusion)
+                {
+                    s.source_sequences
+                        .insert(o.payload.source_id.clone(), o.payload.sequence.unwrap());
+                }
+                Ok(result)
+            },
+            Some((clock, e.warrant.statement.expires_at_ms)),
+        )
     }
 }
 

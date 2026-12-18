@@ -1,5 +1,11 @@
 # Project status and remaining work
 
+## Bounded review corrections awaiting independent recheck — 18 December 2026
+
+TID-9 / REQ-05/07: frozen independent review VERA-17 at `7edc5511` verified two surrounding-state discrepancies, F1 medium historical nonce aliasing and F2 low final-time persistence. Both new synthetic regressions failed before correction. Current code associates historical/current session/event/nonces with exact record identities, preserves legitimate repeated historical references and forward chains, and durably checkpoints the post-consumption clock sample before releasing the lock. A checkpoint failure leaves a fail-closed lock; old unpaired local state refuses without erasing history. Exact-P2/legacy record semantics and separate authorization are unchanged.
+
+Validation now passes **148 release workspace tests**, workspace/all-target Clippy with warnings denied, formatting/whitespace, the unchanged exact engine grid (783,706 calls, zero mismatches), and fresh actual actor/ordinary attempt 04. New tests include chain/reopen/record-identity, final-time success/rollback/exact-expiry, durable consumption on refusal, checkpoint I/O failure and schema-1 refusal. These are local correctness results, not independent recheck acceptance, a security audit or a false-proof/action-release finding. VERA-17's provider-narrowed coverage remains partial; frozen evidence is preserved. No Pi/deployment/publication or access changes; repository PR coverage remains blocked. Earlier 144-test evidence below belongs to the preceding milestone.
+
 ## Exact-version private-reuse local pilot — 18 December 2026 (Lagos)
 
 TID-9; REQ-01–08, synthetic/local feasibility only. Under Great Adams's 17 December 10:21Z engineering exception and 11:09Z numerical decision, new policy/configuration and protocol-v3 records use strict exact P2. Legacy v2, signed bytes, verifiers and both frozen failing diagnostics remain historical evidence; no old/new equivalence or authenticated client approval is inferred.

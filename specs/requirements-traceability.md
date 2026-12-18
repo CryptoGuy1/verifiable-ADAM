@@ -13,6 +13,12 @@ When implementation details are absent from the sources, distinguish a routine t
 
 ## Required behaviour and acceptance evidence
 
+### 18 December 2026: review-directed replay/time corrections, TID-9
+
+REQ-05/07; existing engineering authorization and Captain direction at 00:43Z. Frozen independent bounded review VERA-17 found F1 medium historical nonce/event aliasing and F2 low final observed-time persistence at `7edc5511`. Both ordinary synthetic regression expectations failed before correction; neither is a demonstrated numeric-proof or action-release exploit. Current ledger pins historical/current session-scoped nonce/event/record identities, allows repeated identical historical references and valid chains, and retains the final post-consumption observation durably under the exclusive lock. Checkpoint I/O failure leaves a fail-closed lock. Local state schema 1 refuses without resetting history; schema 2 does not change record arithmetic/versions.
+
+Acceptance: **148 release workspace tests pass**, all-target workspace Clippy with warnings denied, formatting/whitespace and unchanged 783,706-call exact grid (zero mismatches). Actual actor/equally capable ordinary attempt 04 succeeds with replay/configuration refusals and no action release. New tests cover alias/record identity versus legitimate history/chain/reopen, durable success/rollback/exact-expiry watermarks, retained consumption, checkpoint-write failure and unpaired legacy-state refusal. Existing legacy tests/expectations and frozen diagnostics/review remain untouched. Build/status and local contract describe the same corrections. Focused independent recheck is pending; partial provider-narrowed construction review is not a security audit. No novelty/kill/threshold or exact-P2 change, Pi/deployment/publication/access action or benefit claim.
+
 ### 18 December 2026 (Lagos): authorized exact-version local pilot, TID-9
 
 **Provenance:** Great Adams, 17 December 10:21Z, authorized bounded engineering feasibility despite the candidate's pre-build stop, retaining novelty/kill/acceptance criteria; at 11:09Z explicitly authorized strict exact P2 for new-version records/configurations, specification updates, legacy isolation/verification and boundary tests. Neither decision is authenticated external-client approval. The [candidate addendum](novelty-candidate-v1.md) and [complete local contract](private-reuse-exact-v1.md) govern this version split; historical numerical failures and dispositions remain unchanged.
