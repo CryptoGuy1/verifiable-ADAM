@@ -48,13 +48,14 @@ impl Verifier {
         action: impl FnOnce(&mut State) -> Result<T, String>,
     ) -> Result<T, String> {
         self.transaction_with_observation(now, action, None)
+            .map(|(result, _)| result)
     }
     fn transaction_with_observation<T>(
         &self,
         now: u64,
         action: impl FnOnce(&mut State) -> Result<T, String>,
         final_observation: Option<(&dyn veri_adam_decision::Clock, u64)>,
-    ) -> Result<T, String> {
+    ) -> Result<(T, u64), String> {
         let lock = self.directory.join("reuse-state.lock");
         OpenOptions::new()
             .write(true)
@@ -103,7 +104,7 @@ impl Verifier {
             }
         }
         lock.release = true;
-        result
+        result.map(|value| (value, state.latest_time_ms))
     }
     fn persist(&self, state: &State) -> Result<(), String> {
         let mut random = [0u8; 16];
@@ -299,6 +300,10 @@ impl Verifier {
             },
             Some((clock, e.warrant.statement.expires_at_ms)),
         )
+        .map(|(mut report, checked_at_ms)| {
+            report.checked_at_ms = checked_at_ms;
+            report
+        })
     }
 }
 

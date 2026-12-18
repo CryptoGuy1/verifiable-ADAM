@@ -1,5 +1,13 @@
 # Project status and remaining work
 
+## Owner-authorized recorded-check validity — 18 December 2026 08:50Z
+
+TID-9 / REQ-05/07: Great Adams explicitly authorizes advisory validity **at the recorded check instant**, durable observation before reporting, consistent contract/tests and separate currentness/authorization before use. This is a local scope change, not authenticated client approval or retrospective evidence that the earlier return-time guarantee passed. Frozen VERA-17 recheck confirms F1/original F2 at `66ca27c9`; its F2-B return-after-expiry observation remains a failure of that older broader guarantee.
+
+Actual advisory/report fields now state `validity="recorded-check-instant-only"`, `checked_at_ms`, exclusive `expires_at_ms`, and `requires_currentness_and_authorization_before_use=true`. Success means the final checked instant preceded expiry and its maximum observation was durable before reporting, **not validity at return, delivery or later use**. No new authorization path; no warrant alone permits action. Identity/history/schema fixes, exact-P2/legacy processing, ballots and separate currentness/authorization remain unchanged.
+
+Validation: **149 release workspace tests**, all-target warnings-denied Clippy, format/whitespace and 783,706-call exact grid (zero mismatches) pass; actual actor/ordinary attempt 05 exposes the new fields. The old counterexample is retained and tested with both interpretations: old return-time guarantee false, new authorized check-time contract true. Serialized-result disclosure is checked. A timestamp-only test-directory collision was corrected with a per-process counter; failed/full-recovery logs retained. Final permitted contract recheck remains pending; partial independent assurance is not a security audit, advantage or deployment/Pi result. Publication access remains blocked, no retry/push. Earlier sections document prior stages only.
+
 ## Bounded review corrections awaiting independent recheck — 18 December 2026
 
 TID-9 / REQ-05/07: frozen independent review VERA-17 at `7edc5511` verified two surrounding-state discrepancies, F1 medium historical nonce aliasing and F2 low final-time persistence. Both new synthetic regressions failed before correction. Current code associates historical/current session/event/nonces with exact record identities, preserves legitimate repeated historical references and forward chains, and durably checkpoints the post-consumption clock sample before releasing the lock. A checkpoint failure leaves a fail-closed lock; old unpaired local state refuses without erasing history. Exact-P2/legacy record semantics and separate authorization are unchanged.

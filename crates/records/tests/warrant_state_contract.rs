@@ -35,6 +35,7 @@ struct Fixture {
 }
 impl Fixture {
     fn new() -> Self {
+        static NEXT_DIRECTORY: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
         let (keys, registry) = Keyring::local().unwrap();
         let trust = Trust {
             registry,
@@ -49,8 +50,9 @@ impl Fixture {
         };
         let envelope = register_envelope(&trust, &keys, [1, 1], 9000, 39000).unwrap();
         let path = std::env::temp_dir().join(format!(
-            "veri-adam-state-contract-{}-{}",
+            "veri-adam-state-contract-{}-{}-{}",
             std::process::id(),
+            NEXT_DIRECTORY.fetch_add(1, std::sync::atomic::Ordering::Relaxed),
             std::time::SystemTime::now()
                 .duration_since(std::time::UNIX_EPOCH)
                 .unwrap()
@@ -211,7 +213,39 @@ fn final_clock_observation_is_durable_for_success_and_expiry() {
             &Script::new([11000, 12000, final_time]),
         );
         if succeeds {
-            assert!(outcome.is_ok());
+            let report = outcome.unwrap();
+            assert_eq!(report.checked_at_ms, final_time);
+            assert_eq!(
+                report.expires_at_ms,
+                evidence.warrant.statement.expires_at_ms
+            );
+            assert_eq!(report.validity, "recorded-check-instant-only");
+            assert!(report.requires_currentness_and_authorization_before_use);
+            assert!(!report.action_released && !report.full_decision_processing_verified);
+            let serialized = serde_json::to_value(&report).unwrap();
+            assert_eq!(serialized["checked_at_ms"], final_time);
+            assert_eq!(serialized["expires_at_ms"], report.expires_at_ms);
+            let fields: std::collections::BTreeSet<_> = serialized
+                .as_object()
+                .unwrap()
+                .keys()
+                .map(String::as_str)
+                .collect();
+            assert_eq!(
+                fields,
+                [
+                    "validity",
+                    "checked_at_ms",
+                    "expires_at_ms",
+                    "requires_currentness_and_authorization_before_use",
+                    "projection",
+                    "authenticated_current_crew",
+                    "full_decision_processing_verified",
+                    "action_released",
+                ]
+                .into_iter()
+                .collect()
+            );
         } else {
             assert!(
                 outcome
@@ -334,4 +368,78 @@ fn legacy_unpaired_state_is_refused_without_erasing_history() {
     std::fs::write(&path, &bytes).unwrap();
     assert!(f.verifier.activate(&f.envelope, &f.trust, 11000).is_err());
     assert_eq!(std::fs::read(path).unwrap(), bytes);
+}
+
+#[test]
+fn old_return_time_guarantee_fails_while_authorized_check_time_contract_holds() {
+    let f = Fixture::new();
+    let a = f.round("check-time-boundary-a", 10000, None);
+    let b = f.round("check-time-boundary-b", 11000, None);
+    let evidence = f.packet(&a, &b);
+    let path = f.path.join("reuse-state.json");
+    let mut state: serde_json::Value =
+        serde_json::from_slice(&std::fs::read(&path).unwrap()).unwrap();
+    let mut used = state["used_events"].as_array().unwrap().clone();
+    for i in 0..20000u64 {
+        let event = format!("{i:064x}");
+        let nonce = format!("{:064x}", i + 100000);
+        state["event_records"][&event] = serde_json::json!(format!("{:064x}", i + 200000));
+        state["nonce_events"][&nonce] = serde_json::json!(event.clone());
+        used.extend([event.into(), nonce.into()]);
+    }
+    state["used_events"] = used.into();
+    let bytes = serde_json::to_vec(&state).unwrap();
+    assert!(bytes.len() < 16_000_000);
+    std::fs::write(&path, bytes).unwrap();
+    struct NearExpiry {
+        index: Cell<usize>,
+        final_sample: Cell<Option<std::time::Instant>>,
+        expiry: u64,
+    }
+    impl Clock for NearExpiry {
+        fn now_ms(&self) -> u64 {
+            let i = self.index.get();
+            self.index.set(i + 1);
+            match i {
+                0 => 11000,
+                1 => 11200,
+                2 => {
+                    self.final_sample.set(Some(std::time::Instant::now()));
+                    self.expiry - 1
+                }
+                _ => {
+                    self.expiry - 1 + self.final_sample.get().unwrap().elapsed().as_millis() as u64
+                }
+            }
+        }
+    }
+    let clock = NearExpiry {
+        index: Cell::new(0),
+        final_sample: Cell::new(None),
+        expiry: evidence.warrant.statement.expires_at_ms,
+    };
+    let report = f
+        .verifier
+        .accept_with_clock(&evidence, &f.trust, &b.request, &clock)
+        .unwrap();
+    let elapsed_at_return_ms = clock.final_sample.get().unwrap().elapsed().as_millis();
+    assert_eq!(clock.index.get(), 3);
+    assert!(
+        elapsed_at_return_ms >= 1,
+        "synthetic state-size fixture did not cross expiry"
+    );
+    let return_time_lower_bound = clock.expiry - 1 + elapsed_at_return_ms as u64;
+    let old_return_time_guarantee_holds = return_time_lower_bound < report.expires_at_ms;
+    assert!(!old_return_time_guarantee_holds);
+    assert_eq!(report.validity, "recorded-check-instant-only");
+    assert_eq!(report.checked_at_ms, clock.expiry - 1);
+    assert!(report.checked_at_ms < report.expires_at_ms);
+    assert!(report.requires_currentness_and_authorization_before_use);
+    assert!(!report.action_released && !report.full_decision_processing_verified);
+    let durable: serde_json::Value = serde_json::from_slice(&std::fs::read(path).unwrap()).unwrap();
+    assert_eq!(durable["latest_time_ms"], report.checked_at_ms);
+    println!(
+        "OLD_RETURN_TIME_GUARANTEE=false; AUTHORIZED_CHECK_TIME_CONTRACT=true; checked_at_ms={}; expires_at_ms={}; return_time_lower_bound={return_time_lower_bound}; elapsed_after_sample_ms={elapsed_at_return_ms}; seeded_association_pairs=20000 (synthetic state-size fixture, not authenticated executions)",
+        report.checked_at_ms, report.expires_at_ms
+    );
 }

@@ -84,6 +84,10 @@ pub struct Evidence {
 }
 #[derive(Debug, Serialize)]
 pub struct Advisory {
+    pub validity: &'static str,
+    pub checked_at_ms: u64,
+    pub expires_at_ms: u64,
+    pub requires_currentness_and_authorization_before_use: bool,
     pub projection: Projection,
     pub authenticated_current_crew: Option<Classification>,
     pub full_decision_processing_verified: bool,
@@ -478,6 +482,10 @@ pub(crate) fn verify(e: &Evidence, t: &Trust, q: &Request) -> Result<Advisory, S
         &canonical::bytes("complete-reuse-statement", &e.warrant.statement),
     )?;
     Ok(Advisory {
+        validity: "recorded-check-instant-only",
+        checked_at_ms: q.now_ms,
+        expires_at_ms: e.warrant.statement.expires_at_ms,
+        requires_currentness_and_authorization_before_use: true,
         projection: e.warrant.statement.projection.clone(),
         authenticated_current_crew: private::crew(&e.current, t)?,
         full_decision_processing_verified: false,

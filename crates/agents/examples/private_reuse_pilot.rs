@@ -168,6 +168,7 @@ fn main() -> Result<(), String> {
     let report = serde_json::json!({
         "kind": "synthetic-local-complete-projection-reuse-feasibility",
         "arithmetic": "exact-p2-v1; protocol-v3",
+        "advisory_temporal_contract": "recorded-check-instant-only",
         "candidate": candidate_report, "ordinary": ordinary_report,
         "replay_refused": replay_refused, "active_envelope_change_refused": configuration_change_refused,
         "ordinary_replay_refused": ordinary_replay_refused,
@@ -187,6 +188,7 @@ fn main() -> Result<(), String> {
         "boolean_proof_bytes": evidence.warrant.proof.boolean_proof.len() / 2,
         "integer_proof_bytes": evidence.warrant.proof.integer_proof.len() / 2,
         "limits": [
+            "owner-authorized 18 Dec 2026 08:50Z: advisory valid at recorded checked_at_ms only, durable observation before reporting; no return/delivery/later-use validity; separate currentness/authorization before use remains mandatory",
             "one local synthetic attempt per path; fixed candidate-first order; not confirmatory or superiority evidence",
             "ordinary receives identical signed records/config/envelope/challenge/initial replay state and the same complete proof relation",
             "state copy is an explicitly synthetic paired offline harness, not independent deployment or rollback custody",
