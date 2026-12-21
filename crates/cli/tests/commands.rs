@@ -61,6 +61,47 @@ fn connected_agents_private_claim_and_durable_authorization_are_real_and_ui_is_a
     }
     assert_eq!(rounds[4]["verification"]["outcome"], "unconfirmed");
     assert!(rounds[5]["record"].is_null());
+    for (index, round) in rounds.as_array().unwrap().iter().enumerate() {
+        let name = round["event"]["event_id"].as_str().unwrap();
+        let case = root.join(name);
+        let capture: serde_json::Value =
+            serde_json::from_slice(&fs::read(case.join("private-check.json")).unwrap()).unwrap();
+        let attempt = &capture["attempt"];
+        assert_eq!(capture["schema_version"], 1);
+        assert!(
+            !root
+                .join("private-export")
+                .join(name)
+                .join("private-check.json")
+                .exists()
+        );
+        let replay = cli(&["adam-private-replay", case.to_str().unwrap()]);
+        if index == 5 {
+            assert_eq!(attempt["stage"], "not_run");
+            assert_eq!(attempt["reason"], round["reason"]);
+            assert!(attempt.get("request").is_none() && attempt.get("result").is_none());
+            assert!(!case.join("advisory-authorization.json").exists());
+            assert_eq!(replay.status.code(), Some(2));
+            assert!(String::from_utf8_lossy(&replay.stderr).contains("unavailable"));
+            continue;
+        }
+        assert_eq!(attempt["stage"], "checked");
+        let mut expected = round["request"].clone();
+        let delta = attempt["clock"]["synthetic_round_base_plus_proof_elapsed_ms"]
+            .as_u64()
+            .unwrap();
+        expected["now_ms"] = expected["now_ms"]
+            .as_u64()
+            .unwrap()
+            .saturating_add(delta)
+            .into();
+        assert_eq!(attempt["request"], expected);
+        assert_eq!(attempt["result"], round["private_verification"]);
+        let output: serde_json::Value = serde_json::from_slice(&replay.stdout).unwrap();
+        assert_eq!(output["exact_replay_matches"], true);
+        assert_eq!(output["result"], attempt["result"]);
+        assert_eq!(replay.status.success(), output["result"]["accepted"]);
+    }
     assert!(
         root.join("weighted-anomaly/advisory-authorization.json")
             .exists()
