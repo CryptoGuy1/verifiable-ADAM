@@ -8,6 +8,9 @@ use veri_adam_decision::{
 };
 use veri_adam_records::{canonical, checker, *};
 
+mod private_capture;
+pub use private_capture::replay as private_replay;
+
 pub fn check(record: &str, disclosure: &str, trust: &str, request: &str) -> Result<bool, String> {
     let record: Record = read(record)?;
     let disclosure: Option<Disclosure> = if disclosure == "-" {
@@ -351,25 +354,7 @@ pub fn agent_run(output: &str, mode: &str, model: Option<&str>) -> Result<bool, 
         }
         let processing = std::time::Instant::now();
         let mut round = runtime.round(event, i == 5)?;
-        if let (Some(record), Some(disclosure), Some(request)) =
-            (&round.record, &round.disclosure, &round.request)
-        {
-            let began = std::time::Instant::now();
-            match private::prove(record, disclosure, &trust, request) {
-                Ok(proof) => {
-                    let mut proof_request = request.clone();
-                    proof_request.now_ms = proof_request
-                        .now_ms
-                        .saturating_add(began.elapsed().as_millis() as u64);
-                    round.private_verification =
-                        Some(private::check(record, &proof, &trust, &proof_request));
-                    round.private_proof = Some(proof);
-                }
-                Err(error) => {
-                    println!("{name}: private predicate withheld: {error}");
-                }
-            }
-        }
+        let private_attempt = private_capture::run(&mut round, &trust);
         println!(
             "{name}: {}",
             round
@@ -519,6 +504,7 @@ pub fn agent_run(output: &str, mode: &str, model: Option<&str>) -> Result<bool, 
         if let Some(report) = &round.private_verification {
             write(&case, "private-verification.json", report)?;
         }
+        private_capture::save(&case, &round, &trust, private_attempt)?;
         if round.private_proof.is_some() {
             let public_case = export.join(name);
             std::fs::create_dir(&public_case).map_err(|e| e.to_string())?;

@@ -17,6 +17,8 @@ cargo run --locked --offline -- adam-agent-run runs/OTHER ollama
 
 This path connects actual inbox-driven workers to the weighted signed pipeline, v2 B1/B2/B3 checks, a real two-reading weighted private proof and a durable advisory-authorization gate. Use `private-export/` for the restricted auditor package; full round/disclosure files contain private readings and model text. See [the runtime contract and remaining gates](specs/weighted-agent-runtime.md), including optional Weaviate/MiniLM history setup. The UI is unchanged at the user’s request. These are synthetic local runs, not deployed Pis, physical actuation or demonstrated novelty.
 
+To reproduce a one-event private check from the first run above, use `cargo run --locked --offline -- adam-private-replay runs/NEW/weighted-normal`. This reads the [internal capture](docs/private-check-replay.md), not the auditor export. `adam-private-check` with `request.json` checks the earlier base request instead. Replay neither establishes current support nor authorizes an action.
+
 ## Pi 5 preferred runtime: llama.cpp (2 December 2026)
 
 Use **one CPU-only `llama-server` process with Qwen3 0.6B Q4_K_M**, instead of installing Ollama for the Pi pilot. This is the user's current runtime choice. Direct execution removes the need for Ollama's service/model management; lower total RAM or faster inference has **not** been demonstrated on the Pi. The model, KV cache and inference still consume resources. No Docker, Python ML framework, GPU accelerator or new equipment is required for inference. The small Python adapter uses only the standard library.
