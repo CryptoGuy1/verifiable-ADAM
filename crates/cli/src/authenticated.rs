@@ -463,12 +463,12 @@ pub fn agent_run(output: &str, mode: &str, model: Option<&str>) -> Result<bool, 
                     .started_at_ms
                     .saturating_add(processing.elapsed().as_millis() as u64),
             );
-            match journal.authorize(record, disclosure, request, &clock) {
+            match journal.authorize_detailed(record, disclosure, request, &clock) {
                 Ok(release) => {
                     write(&case, "advisory-authorization.json", &release)?;
                     println!("{name}: advisory authorization durably recorded");
                 }
-                Err(error) => {
+                Err(audit::AuthorizationError::Refused(error)) => {
                     journal.append(audit::Event {
                         kind: audit::Kind::ReleaseWithheld,
                         context: Context::from(&round.event),
@@ -486,6 +486,7 @@ pub fn agent_run(output: &str, mode: &str, model: Option<&str>) -> Result<bool, 
                         &serde_json::json!({"reason":error}),
                     )?;
                 }
+                Err(error) => return Err(error.to_string()),
             }
         }
         write(&case, "round.json", &round)?;

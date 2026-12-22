@@ -19,6 +19,14 @@ This path connects actual inbox-driven workers to the weighted signed pipeline, 
 
 To reproduce a one-event private check from the first run above, use `cargo run --locked --offline -- adam-private-replay runs/NEW/weighted-normal`. This reads the [internal capture](docs/private-check-replay.md), not the auditor export. `adam-private-check` with `request.json` checks the earlier base request instead. Replay neither establishes current support nor authorizes an action.
 
+### If the reservation checkpoint fails
+
+`adam-agent-run` exits with code 2 and withholds authorization for that attempt. Preserve the internal run directory; the case files, private replay input and latest checkpoint pin may be missing. Do not treat a partial `private-export/` as a completed package.
+
+After a matching acknowledged attempt and a synced reservation, the writer tries once to save a signed `audit/refusal-<reservation_id>.json` beside the journal. `refusal_synced` means the file and its containing directory were synced, not that newly created ancestor directories will survive a crash. `refusal_unconfirmed` means recording could not be confirmed. A signing failure, storage outage or interruption may leave no usable statement.
+
+Use the read-only Rust API [`audit::verify_refusal`](crates/records/src/audit/refusal.rs) with the file path, independently trusted configuration, expected context and proposal ID, and any retained pin or receipt. A missing statement is unknown. A valid statement can refer to an unacknowledged tail or a reservation covered by a visible checkpoint. It does not prove prior sync, repair the journal, replace `adam-audit-check` or authorize release.
+
 ## Pi 5 preferred runtime: llama.cpp (2 December 2026)
 
 Use **one CPU-only `llama-server` process with Qwen3 0.6B Q4_K_M**, instead of installing Ollama for the Pi pilot. This is the user's current runtime choice. Direct execution removes the need for Ollama's service/model management; lower total RAM or faster inference has **not** been demonstrated on the Pi. The model, KV cache and inference still consume resources. No Docker, Python ML framework, GPU accelerator or new equipment is required for inference. The small Python adapter uses only the standard library.
