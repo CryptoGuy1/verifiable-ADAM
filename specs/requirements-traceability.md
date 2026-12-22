@@ -13,6 +13,12 @@ When implementation details are absent from the sources, distinguish a routine t
 
 ## Required behaviour and acceptance evidence
 
+### 22 December 2026 00:59:44Z: v3 temporal context and advisory expiry
+
+REQ-05/06/07 · TID-26. The [owner's prospective local clarification](private-reuse-amendment-v1.md#authorized-v3-observation-expiry--22-december-2026) includes every authenticated observation in both v3 records, including historical temporal context, in the [advisory minimum](private-reuse-exact-v1.md#bindings-state-and-actual-record-integration). Envelope expiry, challenge expiry and the new event deadline also bound it. This is not external-client approval. Historical processing, v2 semantics, temporal metadata head/sequence requirements, the private numeric relation and separate authorization are unchanged.
+
+The [two-case actor regression](../crates/agents/tests/temporal_expiry.rs) matched the prospective rule. A prior temporal capture at 95000 ms plus 30000 ms TTL set the exclusive minimum to 125000 ms. The final check at 124999 succeeded; equality refused. Both paths retained the final observed maximum and consumed challenge, and refused replay on reopen. Earlier ambiguous cases are not evidence for this clarification. This does not resolve the separate durable failure-recording gap under REQ-07.
+
 ### 18 December 2026: current-master integration and separate amendment
 
 TID-12; representation/provenance reconciliation only, retaining REQ-01–10 and every prior scoped authorization. New local integration is rooted at fetched master `89f39918f4a599433ef7df4ad02a7e795d6c612f`; the accepted/public `d076acc` branch and owner edits are preserved. Captain chose **separate amendment** at 16:05Z: canonical candidate, screen, evidence manifest/checker, original document hashes/links and all 645 upstream additions remain byte-identical. Read the [unchanged historical candidate](novelty-candidate-v1.md) with the [active versioned amendment](private-reuse-amendment-v1.md) and [complete contract](private-reuse-exact-v1.md); only dated, already approved numerical/version/check-time exceptions take precedence.

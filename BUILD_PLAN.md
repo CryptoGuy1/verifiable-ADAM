@@ -1,5 +1,11 @@
 # Verifiable ADAM build plan and open concerns
 
+## Temporal-context expiry regression — 22 December 2026
+
+TID-26 · REQ-05/06/07. Under the [22 December 00:59:44Z local decision](specs/private-reuse-amendment-v1.md#authorized-v3-observation-expiry--22-december-2026), enumerate all authenticated observations in both v3 records, including temporal baselines. Isolate the prior baseline as the earliest constraint, ahead of the envelope, challenge, new event deadline and all other observations. Check final time immediately before and at expiry, durable consumption and replay after reopen. Keep the earlier challenge-limited result separate. No runtime, v2 or recovery change is required by this regression.
+
+Verified locally: `cargo test --offline --locked --release -p veri-adam-agents --test temporal_expiry` (one test covering both boundary cases). See the [result and limits](docs/project-status.md#local-v3-temporal-context-expiry--22-december-2026).
+
 ## Current-master integration — 18 December 2026
 
 TID-12 integrates the accepted pilot onto fetched master `89f39918f4a599433ef7df4ad02a7e795d6c612f` in a new local branch, preserving the original reviewed/public `d076acc` branch and the owner's dirty checkout. Captain's 16:05Z representation decision keeps the canonical candidate, original evidence manifest/checker and all 645 upstream additions byte-identical. The [separate versioned amendment](specs/private-reuse-amendment-v1.md) carries the already authorized active numerical/version/check-time wording, read with the unchanged [historical candidate](specs/novelty-candidate-v1.md) and [complete contract](specs/private-reuse-exact-v1.md).

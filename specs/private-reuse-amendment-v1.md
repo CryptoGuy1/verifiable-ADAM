@@ -36,6 +36,12 @@ Successful Advisory results expose `validity="recorded-check-instant-only"`, `ch
 
 Historical F2-B remains a failure of the former broader sentence, “if expiry occurs after consumption, success is withheld.” The frozen Captain-artifact report `reports/VERA-17-state-recheck.md` and its ordinary synthetic counterexample are retained. The owner-authorized check-time meaning does not relabel that old return-time failure as passing. F1 identity, original F2 durable-observation fixes, schema refusal and all separate authorization requirements remain intact.
 
+## Authorized v3 observation expiry — 22 December 2026
+
+At 00:59:44Z Great Adams confirmed `v3-temporal-context-expiry` as a **prospective local requirement**, not external-client approval. Every authenticated observation bound into the prior and current protocol-v3 records contributes its capture time plus the configured observation TTL to the advisory expiry, **including historical temporal context**. Take the minimum across those times, the signed envelope expiry, the challenge expiry and the new event deadline. A final check at equality is too late.
+
+This limits advisory eligibility, not the truth of a historical record. It does not add a head or sequence requirement for temporal metadata, change v2 freshness, change Sensor voting or the private numeric relation, or replace the separate before-use currentness and authorization gate. No earlier record, oracle or experimental result is reinterpreted.
+
 ## Historical integrity and scope
 
 The canonical candidate, screening ledger, evidence manifest, checker and published historical copies remain byte-identical to current master. This amendment is a separate living contract, not a new expected historical digest. The original candidate's §10 kill criteria and the ledger's dispositions are neither edited nor reopened.

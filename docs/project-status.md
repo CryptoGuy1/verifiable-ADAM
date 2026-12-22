@@ -1,5 +1,13 @@
 # Project status and remaining work
 
+## Local v3 temporal-context expiry — 22 December 2026
+
+TID-26 · REQ-05/06/07. At 00:59:44Z the owner [explicitly included authenticated historical temporal observations](../specs/private-reuse-amendment-v1.md#authorized-v3-observation-expiry--22-december-2026) from both records in the v3 advisory minimum. This applies prospectively and only to advisory eligibility. It is not client approval, a new current-head requirement for temporal metadata, or a change to v2, historical processing or authorization.
+
+The [fresh two-case synthetic regression](../crates/agents/tests/temporal_expiry.rs) matched both expectations. The prior baseline expired at 125000 ms, before the 128000 ms challenge. At 124999 the advisory was valid only at the recorded check instant; at 125000 it was withheld. Both persisted the observed maximum and refused replay after reopen. No action was released or full private processing verified.
+
+The original 30/32 controlled matches stand; cases 31 and 32 remain unconfirmed for their intended boundary. The separate two challenge-limited checks did not establish temporal expiry. REQ-07 remains incomplete for durable signed failure reporting under the checkpoint-write fault: authorization was withheld, but the failure append also failed.
+
 ## Current-master integration — 18 December 2026
 
 TID-12 uses actual fetched master `89f39918f4a599433ef7df4ad02a7e795d6c612f`, not the stale local pilot base. A new local integration branch preserves the original public/reviewed `d076acc` branch and owner edits. Per Captain's 16:05Z decision, all 645 upstream additions, including canonical candidate, evidence provenance/checker and original hashes/links, remain unchanged. The active [separate amendment](../specs/private-reuse-amendment-v1.md) and [complete contract](../specs/private-reuse-exact-v1.md) explicitly state precedence over only the authorized numerical/version/check-time portions of the unchanged [historical candidate](../specs/novelty-candidate-v1.md).
