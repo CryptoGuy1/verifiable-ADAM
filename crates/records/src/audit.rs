@@ -9,6 +9,8 @@ use std::{
     path::{Path, PathBuf},
 };
 use veri_adam_decision::Clock;
+mod refusal;
+pub use refusal::*;
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Kind {
@@ -58,6 +60,7 @@ pub struct Journal<'a> {
     trust: &'a Trust,
     keys: &'a Keyring,
     pub checkpoint: Signed<Checkpoint>,
+    last_attempt: Option<Entry>,
     consumed: BTreeSet<(String, String)>,
     poisoned: bool,
 }
@@ -244,12 +247,13 @@ impl<'a> Journal<'a> {
                 coordinator_id: t.coordinator.clone(),
             },
         )?;
-        let mut j = Self {
+        let j = Self {
             dir: dir.into(),
             file,
             trust: t,
             keys,
             checkpoint,
+            last_attempt: None,
             consumed: BTreeSet::new(),
             poisoned: true,
         };
@@ -257,7 +261,7 @@ impl<'a> Journal<'a> {
         if temp.exists() {
             std::fs::remove_file(temp).map_err(io)?;
         }
-        j.persist_checkpoint()
+        j.persist_checkpoint(&j.checkpoint).map_err(io)
     }
     pub fn open(
         dir: &Path,
@@ -304,35 +308,51 @@ impl<'a> Journal<'a> {
                 )
             })
             .collect();
-        let mut j = Self {
+        let j = Self {
             dir: dir.into(),
             file,
             trust: t,
             keys,
             checkpoint,
+            last_attempt: entries
+                .into_iter()
+                .next_back()
+                .filter(|e| e.event.kind == Kind::Attempt),
             consumed,
             poisoned: false,
         };
         if !j.dir.join("checkpoint.json").exists() {
             j.file.sync_all().map_err(io)?;
-            j.persist_checkpoint()?;
+            j.persist_checkpoint(&j.checkpoint).map_err(io)?;
         }
         Ok(j)
     }
-    fn persist_checkpoint(&mut self) -> Result<(), String> {
+    fn persist_checkpoint(&self, candidate: &Signed<Checkpoint>) -> Result<(), AuthorizationError> {
+        use CheckpointStage::*;
+        let bytes = serde_json::to_vec(candidate).map_err(io)?;
         let temp = self.dir.join("checkpoint.next");
         let mut f = OpenOptions::new()
             .write(true)
             .create_new(true)
             .open(&temp)
-            .map_err(io)?;
-        f.write_all(&serde_json::to_vec(&self.checkpoint).map_err(io)?)
-            .map_err(io)?;
-        f.sync_all().map_err(io)?;
-        std::fs::rename(temp, self.dir.join("checkpoint.json")).map_err(io)?;
-        File::open(&self.dir).map_err(io)?.sync_all().map_err(io)
+            .map_err(CheckpointCreate.failure())?;
+        f.write_all(&bytes).map_err(CheckpointWrite.failure())?;
+        f.sync_all().map_err(CheckpointFileSync.failure())?;
+        std::fs::rename(temp, self.dir.join("checkpoint.json"))
+            .map_err(CheckpointRename.failure())?;
+        File::open(&self.dir)
+            .map_err(CheckpointDirOpen.failure())?
+            .sync_all()
+            .map_err(CheckpointDirSync.failure())
     }
     pub fn append(&mut self, event: Event) -> Result<Signed<Checkpoint>, String> {
+        self.append_inner(event, false).map_err(io)
+    }
+    fn append_inner(
+        &mut self,
+        event: Event,
+        gate: bool,
+    ) -> Result<Signed<Checkpoint>, AuthorizationError> {
         if self.poisoned {
             return Err("audit writer failed; restart/recovery required".into());
         }
@@ -360,7 +380,7 @@ impl<'a> Journal<'a> {
         self.poisoned = true;
         self.file.write_all(&bytes).map_err(io)?;
         self.file.sync_all().map_err(io)?;
-        self.checkpoint = self.keys.signed(
+        let candidate = self.keys.signed(
             &self.trust.coordinator,
             "audit-checkpoint",
             Checkpoint {
@@ -370,8 +390,19 @@ impl<'a> Journal<'a> {
                 coordinator_id: self.trust.coordinator.clone(),
             },
         )?;
-        self.persist_checkpoint()?;
+        if let Err(mut error) = self.persist_checkpoint(&candidate) {
+            if gate
+                && let AuthorizationError::Checkpoint {
+                    stage, evidence, ..
+                } = &mut error
+            {
+                *evidence = self.record_refusal(&entry, *stage);
+            }
+            return Err(error);
+        }
+        self.checkpoint = candidate;
         self.poisoned = false;
+        self.last_attempt = (entry.event.kind == Kind::Attempt).then(|| entry.clone());
         if entry.event.kind == Kind::ReleaseReservation {
             self.consumed
                 .insert((entry.event.context.session_id, entry.event.context.event_id));
@@ -388,6 +419,20 @@ impl<'a> Journal<'a> {
         request: &Request,
         clock: &dyn Clock,
     ) -> Result<Signed<Release>, String> {
+        self.authorize_detailed(r, d, request, clock).map_err(io)
+    }
+    pub fn authorize_detailed(
+        &mut self,
+        r: &Record,
+        d: &Disclosure,
+        request: &Request,
+        clock: &dyn Clock,
+    ) -> Result<Signed<Release>, AuthorizationError> {
+        if self.poisoned {
+            return Err(AuthorizationError::Recording(
+                "audit writer failed; restart/recovery required".into(),
+            ));
+        }
         if !request.current {
             return Err("historical processing cannot authorize a current advisory".into());
         }
@@ -417,7 +462,14 @@ impl<'a> Journal<'a> {
             outcome: "advisory_release_reserved".into(),
             at_ms: q.now_ms,
         };
-        let checkpoint = self.append(event.clone())?;
+        let checkpoint = self
+            .append_inner(event.clone(), true)
+            .map_err(|error| match error {
+                AuthorizationError::Refused(reason) if self.poisoned => {
+                    AuthorizationError::Recording(reason)
+                }
+                other => other,
+            })?;
         let reservation = Entry {
             sequence: checkpoint.payload.sequence,
             previous,
